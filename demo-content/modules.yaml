@@ -12,4 +12,5 @@ en:
   - {initials: AraSVD, repo: CrossWire}
   - {initials: StrongsRealGreek, repo: AndBible}
   - {initials: StrongsRealHebrew, repo: AndBible}
+  - {initials: Robinson, repo: CrossWire}
   - {initials: KretzmannMaps, repo: "AndBible Extra"}
