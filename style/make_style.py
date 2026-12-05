@@ -65,8 +65,8 @@ def background(size):
     base = Image.alpha_composite(base, _radial(size, (0.70, 0.40), 0.60, GLOW_A))
     base = Image.alpha_composite(base, _radial(size, (0.15, 0.90), 0.55, GLOW_B))
     rgb = base.convert("RGB")
-    random.seed(4021)
-    noise = Image.frombytes("L", size, bytes(random.randint(126, 130) for _ in range(size[0] * size[1])))
+    rng = random.Random(4021)
+    noise = Image.frombytes("L", size, bytes(rng.randint(126, 130) for _ in range(size[0] * size[1])))
     grain = Image.merge("RGB", (noise, noise, noise))
     return ImageChops.add(rgb, grain, scale=1, offset=-128)
 
