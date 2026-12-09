@@ -441,10 +441,10 @@ hr:
     repo: CrossWire
 hu:
   slots:
-    NASB: HunIMIT
-    BSB: HunIMIT
+    NASB: HunKar
+    BSB: HunKar
   modules:
-  - initials: HunIMIT
+  - initials: HunKar
     repo: CrossWire
   - initials: KJV
     repo: CrossWire

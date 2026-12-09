@@ -19,7 +19,7 @@ Catalog source: `catalog.json` built 2026-11-07 from the mods.d.tar.gz of the re
 | `fr` | fr-FR | fr-FR | 1 | FreJND (CrossWire): Bible J.N. Darby (2024) in French with Strong's numbers | FreSegond1910 (CrossWire): Bible Louis Segond (1910) with Strong's numbers; FreKhan (CrossWire): La Bible de Zadoc Khan | — |
 | `hi` | hi-IN | — | 1 | HinERV (CrossWire): पवित्र बाइबल | hin2017eb (eBible): इंडियन रिवाइज्ड वर्जन (IRV) हिंदी - 2019; hincv2019eb (eBible): Biblica® हिंदी समकालीन संस्करण-स्वतंत्र उपलब्धि | — |
 | `hr` | hr | — | 1 | CroSaric (CrossWire): Hrvatska Biblija Ivana Šarića | hrvbib2000eb (eBible): Biblica® Open Knjiga O Kristu | — |
-| `hu` | hu-HU | — | 1 | HunIMIT (CrossWire): Az Izraelita-Magyar Irodalmi Társaság (IMIT) Bibliája (zsidó) | HunKar (CrossWire): Revideált Károli Biblia 1908; HunKNB (CrossWire): Káldi-Neovulgáta (katolikus) 2013 | — |
+| `hu` | hu-HU | — | 1 | HunKar (CrossWire): Revideált Károli Biblia 1908 | HunIMIT (CrossWire): IMIT Bibliája (zsidó; no NT: rejected by check-modules); HunKNB (CrossWire): Káldi-Neovulgáta (katolikus) 2013 | — |
 | `it` | it-IT | it | 1 | ItaRive (CrossWire): Italian Riveduta Bibbia (1927) | ItaDio (CrossWire): Italian Giovanni Diodati Bibbia 1649; ItaLND (AndBible Extra): La Nuova Diodati | — |
 | `iw` | iw-IL | — | 1 | HebModern (CrossWire): Modern Hebrew Bible | hebmodeb (eBible): תנ ך עברי מודרני; hebwlceb (eBible): Westminster Leningrad Codex | — |
 | `ja` | ja-JP | — | 1 | JapKougo (CrossWire): Japanese Kougo-yaku 口語訳「聖書」(1954/1955年版) | JapDenmo (CrossWire): Japanese Denmo 電網聖書 | — |
