@@ -48,6 +48,7 @@ shots:
     workspace: "Daily reading"
     action: search
     action_arg: love
+    skip_langs: [ja]            # the app disables search for Japanese Bibles (CurrentBiblePage.isSearchable)
     targets: [play-phone, web-phone, play-seven, play-ten, ios-iphone-69, ios-iphone-65, ios-ipad-13]
   - id: rtl-parallel            # Hebrew/Arabic beside English (App Store only)
     workspace: "Hebrew and Arabic"
