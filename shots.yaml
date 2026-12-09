@@ -2,6 +2,10 @@
 # (translated per language in phase 2; the shot id never changes).
 # Each shot is captured once per target it lists; the number NN in the output file name is the
 # shot's position among the shots of that target, in this order.
+# One core set of 8 on every store target (Play phone/7"/10", iPhone 6.9"/6.5", iPad 13", website phone), in the
+# order bookmarks-labels, formatted-note, crossrefs, strongs-parallel, studypad, book-chooser, night-split, search.
+# The App Store allows 10, so its targets add label-assign (after formatted-note) and rtl-parallel (last).
+# `map` is not captured any more (targets: []); its content and workspace stay in demo-content.
 # action: none | verse_menu | note | label_dialog | book_chooser | search | workspaces
 # (action_arg: a bookmark id of demo-content/<lang>/content.yaml for verse_menu/note/label_dialog, the query for search)
 shots:
@@ -14,18 +18,18 @@ shots:
     workspace: "Character of God"
     action: note
     action_arg: jer-9-23
-    targets: [play-phone, web-phone, ios-iphone-69, ios-iphone-65]
-  - id: label-assign
+    targets: [play-phone, web-phone, play-seven, play-ten, ios-iphone-69, ios-iphone-65, ios-ipad-13]
+  - id: label-assign            # App Store only
     workspace: "Character of God"
     action: label_dialog
     action_arg: jer-9-23
-    targets: [play-phone, web-phone, ios-iphone-69, ios-iphone-65]
+    targets: [ios-iphone-69, ios-iphone-65, ios-ipad-13]
   - id: crossrefs               # Psalm 33 with cross references
     workspace: "Psalm 33 sermon"
-    targets: [play-phone, web-phone, play-ten, ios-iphone-69, ios-iphone-65, ios-ipad-13]
-  - id: map                     # a commentary map
+    targets: [play-phone, web-phone, play-seven, play-ten, ios-iphone-69, ios-iphone-65, ios-ipad-13]
+  - id: map                     # a commentary map (not captured)
     workspace: "Bible maps"
-    targets: [play-phone, web-phone]
+    targets: []
   - id: strongs-parallel        # John 2 KJV with Strong's beside another translation, dictionary in a lower split
     workspace: "Greek word study"
     targets: [play-phone, web-phone, play-seven, play-ten, ios-iphone-69, ios-iphone-65, ios-ipad-13, web-desktop]
@@ -35,20 +39,20 @@ shots:
   - id: book-chooser
     workspace: "Daily reading"
     action: book_chooser
-    targets: [play-phone, web-phone, ios-iphone-69, ios-iphone-65, ios-ipad-13]
-  - id: rtl-parallel            # Hebrew/Arabic beside English
-    workspace: "Hebrew and Arabic"
-    targets: [play-seven, play-ten, ios-iphone-69, ios-iphone-65, ios-ipad-13]
+    targets: [play-phone, web-phone, play-seven, play-ten, ios-iphone-69, ios-iphone-65, ios-ipad-13]
   - id: night-split             # split windows in dark mode
     workspace: "Gospel of John"
     night: true
-    targets: [play-seven, play-ten, ios-iphone-69, ios-iphone-65, ios-ipad-13]
-  - id: workspaces              # workspace switcher (6.0)
-    workspace: "Daily reading"
-    action: workspaces
-    targets: []
+    targets: [play-phone, web-phone, play-seven, play-ten, ios-iphone-69, ios-iphone-65, ios-ipad-13]
   - id: search                  # search results (6.0)
     workspace: "Daily reading"
     action: search
     action_arg: love
+    targets: [play-phone, web-phone, play-seven, play-ten, ios-iphone-69, ios-iphone-65, ios-ipad-13]
+  - id: rtl-parallel            # Hebrew/Arabic beside English (App Store only)
+    workspace: "Hebrew and Arabic"
     targets: [ios-iphone-69, ios-iphone-65, ios-ipad-13]
+  - id: workspaces              # workspace switcher (6.0)
+    workspace: "Daily reading"
+    action: workspaces
+    targets: []
