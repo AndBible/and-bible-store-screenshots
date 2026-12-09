@@ -1,0 +1,14 @@
+# Marketing captions, in (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: "Sorot dengan label buatan sendiri"
+  formatted-note: "Catatan dengan format sungguhan"
+  label-assign: "Atur ayat dengan label"
+  crossrefs: "Ikuti referensi silang"
+  map: "Peta dan tafsiran sekaligus"
+  strongs-parallel: "Bahasa asli di ujung jari"
+  studypad: "Belajar dengan Lembar Studi"
+  book-chooser: "Setiap kitab Alkitab sekali ketuk"
+  rtl-parallel: "Banyak aksara berdampingan"
+  night-split: "Mode gelap untuk baca malam"
+  workspaces: "Ruang kerja untuk setiap studi"
+  search: "Cari di semua Alkitab Anda"

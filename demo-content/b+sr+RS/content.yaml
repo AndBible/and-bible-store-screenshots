@@ -1,0 +1,230 @@
+# b+sr+RS demo content for the AndBible 6.0 store screenshots (translated from ../en/content.yaml).
+search_query: љубав
+bookmarks:
+- id: jer-9-23
+  labels:
+  - character
+  - knowing
+  module: NASB
+  note: <p>Овај одломак описује Божји карактер кроз <i>три битна својства</i>:</p> <ol><li><b>Милост</b></li><li><b>Правда</b></li><li><b>Праведност</b></li></ol> <p>Ако свако од њих има <i>подједнаку вредност</i>, онда је Божја правда једнако важна као и Његова љубав. Хвалисање мудрошћу, снагом или богатством замењује се <b>познавањем Њега</b>.</p>
+  primaryLabel: character
+  ref: Jer.9.23-Jer.9.24
+- id: jer-9-24-love
+  labels:
+  - love
+  module: NASB
+  note: '<p>Хебрејски <i>хесед</i>: верност савезу, постојана љубав која не пушта.</p>'
+  ref: Jer.9.24
+- id: jer-9-24-justice
+  labels:
+  - justice
+  - righteousness
+  module: NASB
+  note: <p>Упореди <b>Мих 6:8</b> и <b>Пс 89:14</b>.</p>
+  primaryLabel: justice
+  ref: Jer.9.24
+- id: jer-9-25
+  labels:
+  - promises
+  module: NASB
+  ref: Jer.9.25
+- id: ps-33-6
+  labels:
+  - sermon
+  module: NASB
+  note: '<p>Стварање Његовом <b>речју</b>: упореди Пост 1:3 и Јн 1:1-3.</p>'
+  ref: Ps.33.6
+- id: ps-33-18
+  labels:
+  - sermon
+  - promises
+  module: NASB
+  note: <p>Око Господње бди над онима који се <i>уздају у Његову милост</i>.</p>
+  primaryLabel: sermon
+  ref: Ps.33.18
+- id: ps-33-20
+  labels:
+  - prayer
+  - sermon
+  module: NASB
+  primaryLabel: prayer
+  ref: Ps.33.20-Ps.33.22
+- id: ps-89-14
+  labels:
+  - justice
+  - righteousness
+  - love
+  module: NASB
+  note: <p>Правда и суд су <b>темељ</b> Његовог престола.</p>
+  primaryLabel: righteousness
+  ref: Ps.89.14
+- id: mic-6-8
+  labels:
+  - justice
+  module: NASB
+  note: <ul><li>чинити правду</li><li>волети милосрђе</li><li>смерно ходити са својим Богом</li></ul>
+  ref: Mic.6.8
+- id: amos-5-24
+  labels:
+  - justice
+  module: NASB
+  ref: Amos.5.24
+- id: isa-40-31
+  labels:
+  - promises
+  module: NASB
+  ref: Isa.40.31
+- id: john-3-16
+  labels:
+  - love
+  module: NASB
+  note: <p>Цело Јеванђеље у једном стиху.</p>
+  ref: John.3.16
+- id: rom-5-8
+  labels:
+  - love
+  module: NASB
+  ref: Rom.5.8
+- id: 1john-4-8
+  labels:
+  - love
+  - character
+  module: NASB
+  note: '<p><b>Бог је љубав</b>: не само да воли, него је љубав Његова природа.</p>'
+  primaryLabel: love
+  ref: 1John.4.8
+- id: phil-4-6
+  labels:
+  - prayer
+  - promises
+  module: NASB
+  primaryLabel: prayer
+  ref: Phil.4.6-Phil.4.7
+- id: matt-13-3
+  labels:
+  - sower
+  module: NASB
+  note: '<p>Четири врсте тла: <i>пут, камените стене, трње, добра земља</i>.</p>'
+  ref: Matt.13.3-Matt.13.9
+- id: matt-13-18
+  labels:
+  - sower
+  module: NASB
+  note: '<p>Исус објашњава причу: семе је <b>реч о царству</b>.</p>'
+  ref: Matt.13.18-Matt.13.23
+- id: luke-8-11
+  labels:
+  - sower
+  module: NASB
+  note: '<p>Лука додаје: рађају род <i>са стрпљењем</i>.</p>'
+  ref: Luke.8.11-Luke.8.15
+labels:
+- color: '#FB8C00'
+  favourite: true
+  id: character
+  name: Божји карактер
+- color: '#E91E63'
+  favourite: true
+  id: love
+  name: Љубав
+- color: '#3F51B5'
+  id: justice
+  name: Правда
+- color: '#43A047'
+  id: righteousness
+  name: Праведност
+- color: '#8E24AA'
+  id: knowing
+  name: Познавање Бога
+- color: '#00ACC1'
+  id: promises
+  name: Обећања
+- color: '#FDD835'
+  id: prayer
+  name: Молитва
+- color: '#6D4C41'
+  id: sermon
+  name: 'Проповед: Псалам 33'
+- color: '#7CB342'
+  favourite: true
+  id: sower
+  name: Прича о сејачу
+studypads:
+- entries:
+  - text: <h3>Прича о сејачу</h3> <p>Проучавање Матеја 13, Марка 4 и Луке 8. <b>Питање:</b> какво сам тло данас?</p>
+  - bookmark: matt-13-3
+  - text: <p>Исто семе пада на свако тло. Разлика <i>није у семену</i>, него у земљи која га прима.</p>
+  - bookmark: matt-13-18
+  - text: <p><b>Четири одговора на реч:</b></p> <ol><li>Узима се пре него што се разуме.</li> <li>Прима се с радошћу, али нема корена.</li> <li>Гуше је бриге и обмана богатства.</li> <li>Чује се, разуме и <b>рађа род</b>.</li></ol>
+  - bookmark: luke-8-11
+  - text: '<p>За малу групу: подели једно "трње" које ове недеље гуши реч.</p>'
+  label: sower
+workspaces:
+- name: Божји карактер
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Jer.9.23
+- name: Проповед о Псалму 33
+  textDisplaySettings:
+    expandXrefs: true
+    showXrefs: true
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Ps.33.6
+    weight: 1.2
+  - category: COMMENTARY
+    document: TSK
+    key: Ps.33.6
+- name: Библијске мапе
+  windows:
+  - category: MAPS
+    document: KretzmannMaps
+    key: Palestine
+- name: Проучавање грчких речи
+  textDisplaySettings:
+    strongsMode: 2
+  windows:
+  - category: BIBLE
+    document: KJV
+    key: John.2.23
+  - category: BIBLE
+    document: BSB
+    key: John.2.23
+  - category: DICTIONARY
+    document: StrongsRealGreek
+    key: 03957
+    weight: 0.8
+- name: Прича о сејачу
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Matt.13.3
+  - category: STUDYPAD
+    label: sower
+    weight: 1.3
+- name: Хебрејски и арапски
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Ps.23.1
+  - category: BIBLE
+    document: OSHB
+    key: Ps.23.1
+  - category: BIBLE
+    document: AraSVD
+    key: Ps.23.1
+- name: Јеванђеље по Јовану
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: John.1.1
+  - category: COMMENTARY
+    document: MHC
+    key: John.1.1
+- name: Дневно читање
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Ps.89.14

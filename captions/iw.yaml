@@ -1,0 +1,14 @@
+# Marketing captions, English source (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: "סמנו עם התוויות שלכם"
+  formatted-note: "הערות עם עיצוב אמיתי"
+  label-assign: "ארגנו פסוקים בעזרת תוויות"
+  crossrefs: "עקבו אחר מראי מקום"
+  map: "מפות ופירוש יחד"
+  strongs-parallel: "השפה המקורית בהישג יד"
+  studypad: "למדו עם StudyPad"
+  book-chooser: "כל ספר במקרא במרחק נגיעה"
+  rtl-parallel: "כתבים רבים, זה לצד זה"
+  night-split: "מצב כהה לקריאה בלילה"
+  workspaces: "סביבות עבודה לכל לימוד"
+  search: "חיפוש בכל התרגומים שלכם"

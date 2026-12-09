@@ -1,0 +1,14 @@
+# Marketing captions, Traditional Chinese (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: 用自訂標籤標示經文
+  formatted-note: 筆記支援真正的格式設定
+  label-assign: 用標籤整理經文
+  crossrefs: 追蹤交叉對照
+  map: 地圖與註釋並列
+  strongs-parallel: 原文一目了然
+  studypad: 用學習筆記研讀
+  book-chooser: 每卷聖經一點即達
+  rtl-parallel: 多種文字並排顯示
+  night-split: 深色模式，夜間閱讀更舒適
+  workspaces: 每項研讀都有專屬工作區
+  search: 搜尋所有聖經版本

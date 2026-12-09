@@ -1,0 +1,186 @@
+# hu demo content for the AndBible 6.0 store screenshots (translation of the English file).
+# Every workspace is one screenshot scene (see ../../shots.yaml, field `workspace`).
+# Modules: see ../modules.yaml (en). All are freely installable from the app's own repositories.
+search_query: "szeretet"
+labels:
+  - id: character
+    name: "Isten jelleme"
+    color: "#FB8C00"
+    favourite: true
+  - id: love
+    name: "Szeretet"
+    color: "#E91E63"
+    favourite: true
+  - id: justice
+    name: "Igazságosság"
+    color: "#3F51B5"
+  - id: righteousness
+    name: "Igazság"
+    color: "#43A047"
+  - id: knowing
+    name: "Isten megismerése"
+    color: "#8E24AA"
+  - id: promises
+    name: "Ígéretek"
+    color: "#00ACC1"
+  - id: prayer
+    name: "Imádság"
+    color: "#FDD835"
+  - id: sermon
+    name: "Igehirdetés: 33. zsoltár"
+    color: "#6D4C41"
+  - id: sower
+    name: "A magvető példázata"
+    color: "#7CB342"
+    favourite: true
+bookmarks:
+  - id: jer-9-23
+    module: NASB
+    ref: "Jer.9.23-Jer.9.24"
+    labels: [character, knowing]
+    primaryLabel: character
+    note: >-
+      <p>Ez a szakasz Isten jellemét <i>három lényeges tulajdonságával</i> írja le:</p>
+      <ol><li><b>Kegyelem</b></li><li><b>Igazságosság</b></li><li><b>Igazság</b></li></ol>
+      <p>Ha mindhárom <i>egyformán értékes</i>, akkor Isten igazságossága éppoly fontos, mint a szeretete.
+      A bölcsességgel, erővel vagy gazdagsággal való dicsekvést <b>Isten ismerete</b> váltja fel.</p>
+  - id: jer-9-24-love
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [love]
+    note: "<p>A héber <i>chesed</i>: szövetségi hűség, kitartó szeretet, amely nem enged el.</p>"
+  - id: jer-9-24-justice
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [justice, righteousness]
+    primaryLabel: justice
+    note: "<p>Vesd össze: <b>Mik 6,8</b> és <b>Zsolt 89,15</b>.</p>"
+  - id: jer-9-25
+    module: NASB
+    ref: "Jer.9.25"
+    labels: [promises]
+  - id: ps-33-6
+    module: NASB
+    ref: "Ps.33.6"
+    labels: [sermon]
+    note: "<p>A teremtés az Ő <b>igéje</b> által: vesd össze 1Móz 1,3 és Jn 1,1-3.</p>"
+  - id: ps-33-18
+    module: NASB
+    ref: "Ps.33.18"
+    labels: [sermon, promises]
+    primaryLabel: sermon
+    note: "<p>Az Úr szeme azokon van, akik <i>az Ő kegyelmében reménykednek</i>.</p>"
+  - id: ps-33-20
+    module: NASB
+    ref: "Ps.33.20-Ps.33.22"
+    labels: [prayer, sermon]
+    primaryLabel: prayer
+  - id: ps-89-14
+    module: NASB
+    ref: "Ps.89.14"
+    labels: [justice, righteousness, love]
+    primaryLabel: righteousness
+    note: "<p>Az igazság és az igazságosság trónjának <b>alapja</b>.</p>"
+  - id: mic-6-8
+    module: NASB
+    ref: "Mic.6.8"
+    labels: [justice]
+    note: "<ul><li>igazságot cselekedni</li><li>szeretni a kegyelmet</li><li>alázatosan járni Istenünkkel</li></ul>"
+  - id: amos-5-24
+    module: NASB
+    ref: "Amos.5.24"
+    labels: [justice]
+  - id: isa-40-31
+    module: NASB
+    ref: "Isa.40.31"
+    labels: [promises]
+  - id: john-3-16
+    module: NASB
+    ref: "John.3.16"
+    labels: [love]
+    note: "<p>Az egész evangélium egyetlen versben.</p>"
+  - id: rom-5-8
+    module: NASB
+    ref: "Rom.5.8"
+    labels: [love]
+  - id: 1john-4-8
+    module: NASB
+    ref: "1John.4.8"
+    labels: [love, character]
+    primaryLabel: love
+    note: "<p><b>Isten szeretet</b>: nem csupán szeret, hanem a szeretet az Ő lényege.</p>"
+  - id: phil-4-6
+    module: NASB
+    ref: "Phil.4.6-Phil.4.7"
+    labels: [prayer, promises]
+    primaryLabel: prayer
+  - id: matt-13-3
+    module: NASB
+    ref: "Matt.13.3-Matt.13.9"
+    labels: [sower]
+    note: "<p>Négyféle talaj: <i>az út, a köves hely, a tövisek, a jó föld</i>.</p>"
+  - id: matt-13-18
+    module: NASB
+    ref: "Matt.13.18-Matt.13.23"
+    labels: [sower]
+    note: "<p>Jézus megmagyarázza a példázatot: a mag <b>az országról szóló ige</b>.</p>"
+  - id: luke-8-11
+    module: NASB
+    ref: "Luke.8.11-Luke.8.15"
+    labels: [sower]
+    note: "<p>Lukács hozzáteszi: gyümölcsöt hoznak <i>kitartással</i>.</p>"
+studypads:
+  - label: sower
+    entries:
+      - text: >-
+          <h3>A magvető példázata</h3>
+          <p>Tanulmány Máté 13, Márk 4 és Lukács 8 alapján. <b>Kérdés:</b> milyen talaj vagyok ma?</p>
+      - bookmark: matt-13-3
+      - text: >-
+          <p>Ugyanaz a mag hullik minden talajra. A különbség <i>nem a mag</i>, hanem a befogadó föld.</p>
+      - bookmark: matt-13-18
+      - text: >-
+          <p><b>Az igére adott négy válasz:</b></p>
+          <ol><li>Elragadják, mielőtt megértenék.</li>
+          <li>Örömmel fogadják, de nincs gyökere.</li>
+          <li>Elfojtják a gondok és a gazdagság csábítása.</li>
+          <li>Meghallják, megértik, és <b>termést hoz</b>.</li></ol>
+      - bookmark: luke-8-11
+      - text: "<p>A kiscsoport számára: ossz meg egy \"tövist\", amely az idén elfojtja az igét a heteden.</p>"
+workspaces:
+  - name: "Isten jelleme"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Jer.9.23"}
+  - name: "Igehirdetés a 33. zsoltárról"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.33.6", weight: 1.2}
+      - {document: TSK, category: COMMENTARY, key: "Ps.33.6"}
+    textDisplaySettings:
+      showXrefs: true
+      expandXrefs: true
+  - name: "Bibliai térképek"
+    windows:
+      - {document: KretzmannMaps, category: MAPS, key: "Palestine"}
+  - name: "Görög szótanulmány"
+    windows:
+      - {document: KJV, category: BIBLE, key: "John.2.23"}
+      - {document: BSB, category: BIBLE, key: "John.2.23"}
+      - {document: StrongsRealGreek, category: DICTIONARY, key: "03957", weight: 0.8}
+    textDisplaySettings:
+      strongsMode: 2
+  - name: "A magvető példázata"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Matt.13.3"}
+      - {category: STUDYPAD, label: sower, weight: 1.3}
+  - name: "Héber és arab"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.23.1"}
+      - {document: OSHB, category: BIBLE, key: "Ps.23.1"}
+      - {document: AraSVD, category: BIBLE, key: "Ps.23.1"}
+  - name: "János evangéliuma"
+    windows:
+      - {document: NASB, category: BIBLE, key: "John.1.1"}
+      - {document: MHC, category: COMMENTARY, key: "John.1.1"}
+  - name: "Napi olvasás"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.89.14"}

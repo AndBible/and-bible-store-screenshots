@@ -1,0 +1,14 @@
+# Marketing captions, vi (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: Đánh dấu bằng nhãn của riêng bạn
+  formatted-note: Ghi chú với định dạng đầy đủ
+  label-assign: Sắp xếp câu Kinh Thánh bằng nhãn
+  crossrefs: Theo dõi tham chiếu chéo
+  map: Bản đồ và chú giải cùng lúc
+  strongs-parallel: Ngôn ngữ gốc trong tầm tay
+  studypad: Nghiên cứu với Sổ tay nghiên cứu
+  book-chooser: Mọi sách Kinh Thánh chỉ một chạm
+  rtl-parallel: Nhiều hệ chữ, cạnh nhau
+  night-split: Chế độ tối để đọc ban đêm
+  workspaces: Không gian làm việc cho mọi nghiên cứu
+  search: Tìm kiếm trong mọi bản Kinh Thánh

@@ -1,0 +1,230 @@
+# ja demo content for the AndBible 6.0 store screenshots (translated from ../en/content.yaml).
+search_query: 愛
+bookmarks:
+- id: jer-9-23
+  labels:
+  - character
+  - knowing
+  module: NASB
+  note: <p>この箇所は神の性質を<i>三つの本質的な属性</i>で示しています。</p> <ol><li><b>いつくしみ</b></li><li><b>公義</b></li><li><b>義</b></li></ol> <p>これらがそれぞれ<i>同じ重み</i>を持つなら、神の公義は神の愛と同じように大切です。知恵や力や富を誇ることは、<b>主を知ること</b>に置き換えられます。</p>
+  primaryLabel: character
+  ref: Jer.9.23-Jer.9.24
+- id: jer-9-24-love
+  labels:
+  - love
+  module: NASB
+  note: <p>ヘブライ語の<i>ヘセド</i>:契約への忠実、決して手放さない変わらぬ愛。</p>
+  ref: Jer.9.24
+- id: jer-9-24-justice
+  labels:
+  - justice
+  - righteousness
+  module: NASB
+  note: <p><b>ミカ書6:8</b>と<b>詩篇89:14</b>を参照。</p>
+  primaryLabel: justice
+  ref: Jer.9.24
+- id: jer-9-25
+  labels:
+  - promises
+  module: NASB
+  ref: Jer.9.25
+- id: ps-33-6
+  labels:
+  - sermon
+  module: NASB
+  note: <p>神の<b>言葉</b>による創造:創世記1:3とヨハネ1:1-3を参照。</p>
+  ref: Ps.33.6
+- id: ps-33-18
+  labels:
+  - sermon
+  - promises
+  module: NASB
+  note: <p>主の目は、<i>そのいつくしみを待ち望む者</i>に注がれる。</p>
+  primaryLabel: sermon
+  ref: Ps.33.18
+- id: ps-33-20
+  labels:
+  - prayer
+  - sermon
+  module: NASB
+  primaryLabel: prayer
+  ref: Ps.33.20-Ps.33.22
+- id: ps-89-14
+  labels:
+  - justice
+  - righteousness
+  - love
+  module: NASB
+  note: <p>義と公平は主の御座の<b>基</b>。</p>
+  primaryLabel: righteousness
+  ref: Ps.89.14
+- id: mic-6-8
+  labels:
+  - justice
+  module: NASB
+  note: <ul><li>公義を行うこと</li><li>誠実を愛すること</li><li>へりくだってあなたの神と共に歩むこと</li></ul>
+  ref: Mic.6.8
+- id: amos-5-24
+  labels:
+  - justice
+  module: NASB
+  ref: Amos.5.24
+- id: isa-40-31
+  labels:
+  - promises
+  module: NASB
+  ref: Isa.40.31
+- id: john-3-16
+  labels:
+  - love
+  module: NASB
+  note: <p>福音のすべてが一つの節に。</p>
+  ref: John.3.16
+- id: rom-5-8
+  labels:
+  - love
+  module: NASB
+  ref: Rom.5.8
+- id: 1john-4-8
+  labels:
+  - love
+  - character
+  module: NASB
+  note: <p><b>神は愛です</b>:神が愛するというだけでなく、愛が神の本質なのです。</p>
+  primaryLabel: love
+  ref: 1John.4.8
+- id: phil-4-6
+  labels:
+  - prayer
+  - promises
+  module: NASB
+  primaryLabel: prayer
+  ref: Phil.4.6-Phil.4.7
+- id: matt-13-3
+  labels:
+  - sower
+  module: NASB
+  note: <p>四種類の土地:<i>道ばた、石地、いばら、良い地</i>。</p>
+  ref: Matt.13.3-Matt.13.9
+- id: matt-13-18
+  labels:
+  - sower
+  module: NASB
+  note: <p>イエスがたとえを説明します。種は<b>御国の言葉</b>です。</p>
+  ref: Matt.13.18-Matt.13.23
+- id: luke-8-11
+  labels:
+  - sower
+  module: NASB
+  note: <p>ルカはこう付け加えます。<i>忍耐して</i>実を結ぶ。</p>
+  ref: Luke.8.11-Luke.8.15
+labels:
+- color: '#FB8C00'
+  favourite: true
+  id: character
+  name: 神の性質
+- color: '#E91E63'
+  favourite: true
+  id: love
+  name: 愛
+- color: '#3F51B5'
+  id: justice
+  name: 公義
+- color: '#43A047'
+  id: righteousness
+  name: 義
+- color: '#8E24AA'
+  id: knowing
+  name: 神を知る
+- color: '#00ACC1'
+  id: promises
+  name: 約束
+- color: '#FDD835'
+  id: prayer
+  name: 祈り
+- color: '#6D4C41'
+  id: sermon
+  name: 説教:詩篇33篇
+- color: '#7CB342'
+  favourite: true
+  id: sower
+  name: 種まきのたとえ
+studypads:
+- entries:
+  - text: <h3>種まきのたとえ</h3> <p>マタイ13章、マルコ4章、ルカ8章の学び。<b>問い:</b>今日の私はどんな土地だろうか。</p>
+  - bookmark: matt-13-3
+  - text: <p>同じ種がどの土地にも落ちます。違いは<i>種ではなく</i>、それを受け入れる土地にあります。</p>
+  - bookmark: matt-13-18
+  - text: <p><b>みことばへの四つの応答:</b></p> <ol><li>理解される前に奪い去られる。</li> <li>喜んで受け入れるが、根がない。</li> <li>思い煩いと富の惑わしにふさがれる。</li> <li>聞いて悟り、<b>実を結ぶ</b>。</li></ol>
+  - bookmark: luke-8-11
+  - text: <p>小グループのために:今週、みことばをふさいでいる「いばら」を一つ分かち合いましょう。</p>
+  label: sower
+workspaces:
+- name: 神の性質
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Jer.9.23
+- name: 詩篇33篇の説教
+  textDisplaySettings:
+    expandXrefs: true
+    showXrefs: true
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Ps.33.6
+    weight: 1.2
+  - category: COMMENTARY
+    document: TSK
+    key: Ps.33.6
+- name: 聖書の地図
+  windows:
+  - category: MAPS
+    document: KretzmannMaps
+    key: Palestine
+- name: ギリシア語の語句研究
+  textDisplaySettings:
+    strongsMode: 2
+  windows:
+  - category: BIBLE
+    document: KJV
+    key: John.2.23
+  - category: BIBLE
+    document: BSB
+    key: John.2.23
+  - category: DICTIONARY
+    document: StrongsRealGreek
+    key: 03957
+    weight: 0.8
+- name: 種まきのたとえ
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Matt.13.3
+  - category: STUDYPAD
+    label: sower
+    weight: 1.3
+- name: ヘブライ語とアラビア語
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Ps.23.1
+  - category: BIBLE
+    document: OSHB
+    key: Ps.23.1
+  - category: BIBLE
+    document: AraSVD
+    key: Ps.23.1
+- name: ヨハネによる福音書
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: John.1.1
+  - category: COMMENTARY
+    document: MHC
+    key: John.1.1
+- name: 毎日の読書
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Ps.89.14

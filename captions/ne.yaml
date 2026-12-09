@@ -1,0 +1,14 @@
+# Marketing captions, ne (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: "आफ्नै लेबलले हाइलाइट गर्नुहोस्"
+  formatted-note: "ढाँचासहित टिप्पणीहरू"
+  label-assign: "लेबलले पदहरू व्यवस्थित गर्नुहोस्"
+  crossrefs: "अन्तरसन्दर्भ पछ्याउनुहोस्"
+  map: "नक्सा र टिप्पणी सँगै"
+  strongs-parallel: "मूल भाषा तपाईंको हातमा"
+  studypad: "StudyPad सँग अध्ययन गर्नुहोस्"
+  book-chooser: "बाइबलका सबै पुस्तक एक ट्यापमा"
+  rtl-parallel: "थुप्रै लिपि, छेउछाउ"
+  night-split: "रात्रि पढाइका लागि रात्रि मोड"
+  workspaces: "हरेक अध्ययनका लागि कार्यक्षेत्र"
+  search: "आफ्ना सबै बाइबलमा खोज्नुहोस्"

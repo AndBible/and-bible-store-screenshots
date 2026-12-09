@@ -1,0 +1,14 @@
+# Marketing captions, bn (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: "নিজের লেবেল দিয়ে হাইলাইট করুন"
+  formatted-note: "আসল ফরম্যাটিংসহ নোট"
+  label-assign: "লেবেল দিয়ে পদ সাজান"
+  crossrefs: "ক্রস রেফারেন্স অনুসরণ করুন"
+  map: "মানচিত্র ও ব্যাখ্যা একসাথে"
+  strongs-parallel: "মূল ভাষা হাতের মুঠোয়"
+  studypad: "StudyPad দিয়ে অধ্যয়ন করুন"
+  book-chooser: "প্রতিটি পুস্তক এক ট্যাপেই"
+  rtl-parallel: "নানা লিপি পাশাপাশি"
+  night-split: "রাতে পড়ার জন্য নাইট মোড"
+  workspaces: "প্রতিটি অধ্যয়নের জন্য ওয়ার্কস্পেস"
+  search: "আপনার সব বাইবেলে অনুসন্ধান"

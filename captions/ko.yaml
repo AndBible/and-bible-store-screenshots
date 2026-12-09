@@ -1,0 +1,14 @@
+# Marketing captions, ko (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: "나만의 레이블로 구절 강조"
+  formatted-note: "서식이 살아 있는 메모"
+  label-assign: "레이블로 구절 정리하기"
+  crossrefs: "상호 참조 따라가기"
+  map: "지도와 주석을 함께"
+  strongs-parallel: "원어를 손끝에서"
+  studypad: "StudyPad로 성경 공부"
+  book-chooser: "모든 성경책이 한 번의 탭으로"
+  rtl-parallel: "다양한 문자를 나란히"
+  night-split: "밤에 읽기 좋은 야간 모드"
+  workspaces: "공부마다 워크스페이스"
+  search: "모든 성경을 한 번에 검색"

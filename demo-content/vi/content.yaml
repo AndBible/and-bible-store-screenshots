@@ -1,0 +1,186 @@
+# English demo content for the AndBible 6.0 store screenshots.
+# Every workspace is one screenshot scene (see ../../shots.yaml, field `workspace`).
+# Modules: see ../modules.yaml (en). All are freely installable from the app's own repositories.
+search_query: "yêu"
+labels:
+  - id: character
+    name: "Bản tính của Đức Chúa Trời"
+    color: "#FB8C00"
+    favourite: true
+  - id: love
+    name: "Tình yêu"
+    color: "#E91E63"
+    favourite: true
+  - id: justice
+    name: "Công lý"
+    color: "#3F51B5"
+  - id: righteousness
+    name: "Sự công chính"
+    color: "#43A047"
+  - id: knowing
+    name: "Biết Đức Chúa Trời"
+    color: "#8E24AA"
+  - id: promises
+    name: "Lời hứa"
+    color: "#00ACC1"
+  - id: prayer
+    name: "Cầu nguyện"
+    color: "#FDD835"
+  - id: sermon
+    name: "Bài giảng: Thi thiên 33"
+    color: "#6D4C41"
+  - id: sower
+    name: "Ví dụ người gieo giống"
+    color: "#7CB342"
+    favourite: true
+bookmarks:
+  - id: jer-9-23
+    module: NASB
+    ref: "Jer.9.23-Jer.9.24"
+    labels: [character, knowing]
+    primaryLabel: character
+    note: >-
+      <p>Đoạn này mô tả bản tính của Đức Chúa Trời qua <i>ba thuộc tính thiết yếu</i>:</p>
+      <ol><li><b>Tình thương nhân từ</b></li><li><b>Công lý</b></li><li><b>Sự công chính</b></li></ol>
+      <p>Nếu mỗi điều này có <i>giá trị ngang nhau</i>, thì công lý của Đức Chúa Trời quan trọng như tình yêu của Ngài.
+      Việc khoe khoang về khôn ngoan, sức mạnh hay giàu sang được thay bằng <b>sự biết Ngài</b>.</p>
+  - id: jer-9-24-love
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [love]
+    note: "<p>Tiếng Hê-bơ-rơ <i>chesed</i>: lòng trung tín với giao ước, tình yêu bền vững không buông bỏ.</p>"
+  - id: jer-9-24-justice
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [justice, righteousness]
+    primaryLabel: justice
+    note: "<p>So sánh <b>Mi-ca 6:8</b> và <b>Thi 89:14</b>.</p>"
+  - id: jer-9-25
+    module: NASB
+    ref: "Jer.9.25"
+    labels: [promises]
+  - id: ps-33-6
+    module: NASB
+    ref: "Ps.33.6"
+    labels: [sermon]
+    note: "<p>Sự sáng tạo bởi <b>lời</b> Ngài: so sánh Sáng 1:3 và Giăng 1:1-3.</p>"
+  - id: ps-33-18
+    module: NASB
+    ref: "Ps.33.18"
+    labels: [sermon, promises]
+    primaryLabel: sermon
+    note: "<p>Mắt của Đức Giê-hô-va đoái xem những người <i>trông cậy nơi tình thương nhân từ Ngài</i>.</p>"
+  - id: ps-33-20
+    module: NASB
+    ref: "Ps.33.20-Ps.33.22"
+    labels: [prayer, sermon]
+    primaryLabel: prayer
+  - id: ps-89-14
+    module: NASB
+    ref: "Ps.89.14"
+    labels: [justice, righteousness, love]
+    primaryLabel: righteousness
+    note: "<p>Sự công chính và công lý là <b>nền</b> của ngai Ngài.</p>"
+  - id: mic-6-8
+    module: NASB
+    ref: "Mic.6.8"
+    labels: [justice]
+    note: "<ul><li>làm điều công bình</li><li>yêu sự nhân từ</li><li>khiêm nhường bước đi với Đức Chúa Trời của con</li></ul>"
+  - id: amos-5-24
+    module: NASB
+    ref: "Amos.5.24"
+    labels: [justice]
+  - id: isa-40-31
+    module: NASB
+    ref: "Isa.40.31"
+    labels: [promises]
+  - id: john-3-16
+    module: NASB
+    ref: "John.3.16"
+    labels: [love]
+    note: "<p>Cả Tin Lành trong một câu.</p>"
+  - id: rom-5-8
+    module: NASB
+    ref: "Rom.5.8"
+    labels: [love]
+  - id: 1john-4-8
+    module: NASB
+    ref: "1John.4.8"
+    labels: [love, character]
+    primaryLabel: love
+    note: "<p><b>Đức Chúa Trời là tình yêu</b>: không chỉ là Ngài yêu thương, mà tình yêu chính là bản chất của Ngài.</p>"
+  - id: phil-4-6
+    module: NASB
+    ref: "Phil.4.6-Phil.4.7"
+    labels: [prayer, promises]
+    primaryLabel: prayer
+  - id: matt-13-3
+    module: NASB
+    ref: "Matt.13.3-Matt.13.9"
+    labels: [sower]
+    note: "<p>Bốn loại đất: <i>ven đường, đất đá sỏi, bụi gai, đất tốt</i>.</p>"
+  - id: matt-13-18
+    module: NASB
+    ref: "Matt.13.18-Matt.13.23"
+    labels: [sower]
+    note: "<p>Chúa Giê-su giải thích ví dụ: hạt giống là <b>lời của nước Trời</b>.</p>"
+  - id: luke-8-11
+    module: NASB
+    ref: "Luke.8.11-Luke.8.15"
+    labels: [sower]
+    note: "<p>Lu-ca bổ sung: họ sinh bông trái <i>nhờ kiên trì</i>.</p>"
+studypads:
+  - label: sower
+    entries:
+      - text: >-
+          <h3>Ví dụ người gieo giống</h3>
+          <p>Nghiên cứu Ma-thi-ơ 13, Mác 4 và Lu-ca 8. <b>Câu hỏi:</b> hôm nay tôi là loại đất nào?</p>
+      - bookmark: matt-13-3
+      - text: >-
+          <p>Cùng một hạt giống rơi trên mọi loại đất. Sự khác biệt <i>không ở hạt giống</i> mà ở mảnh đất đón nhận nó.</p>
+      - bookmark: matt-13-18
+      - text: >-
+          <p><b>Bốn cách đáp lại lời:</b></p>
+          <ol><li>Bị cướp mất trước khi được hiểu.</li>
+          <li>Được đón nhận với niềm vui, nhưng không có rễ.</li>
+          <li>Bị nghẹt bởi lo lắng và sự lừa dối của giàu sang.</li>
+          <li>Được nghe, được hiểu và <b>sinh bông trái</b>.</li></ol>
+      - bookmark: luke-8-11
+      - text: "<p>Cho nhóm nhỏ: hãy chia sẻ một \"bụi gai\" đang làm nghẹt lời trong tuần của bạn.</p>"
+workspaces:
+  - name: "Bản tính của Đức Chúa Trời"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Jer.9.23"}
+  - name: "Bài giảng Thi thiên 33"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.33.6", weight: 1.2}
+      - {document: TSK, category: COMMENTARY, key: "Ps.33.6"}
+    textDisplaySettings:
+      showXrefs: true
+      expandXrefs: true
+  - name: "Bản đồ Kinh Thánh"
+    windows:
+      - {document: KretzmannMaps, category: MAPS, key: "Palestine"}
+  - name: "Nghiên cứu từ Hy Lạp"
+    windows:
+      - {document: KJV, category: BIBLE, key: "John.2.23"}
+      - {document: BSB, category: BIBLE, key: "John.2.23"}
+      - {document: StrongsRealGreek, category: DICTIONARY, key: "03957", weight: 0.8}
+    textDisplaySettings:
+      strongsMode: 2
+  - name: "Ví dụ người gieo giống"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Matt.13.3"}
+      - {category: STUDYPAD, label: sower, weight: 1.3}
+  - name: "Hê-bơ-rơ và Ả Rập"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.23.1"}
+      - {document: OSHB, category: BIBLE, key: "Ps.23.1"}
+      - {document: AraSVD, category: BIBLE, key: "Ps.23.1"}
+  - name: "Tin Lành Giăng"
+    windows:
+      - {document: NASB, category: BIBLE, key: "John.1.1"}
+      - {document: MHC, category: COMMENTARY, key: "John.1.1"}
+  - name: "Đọc hằng ngày"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.89.14"}

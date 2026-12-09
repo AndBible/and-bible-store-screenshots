@@ -1,0 +1,186 @@
+# English demo content for the AndBible 6.0 store screenshots.
+# Every workspace is one screenshot scene (see ../../shots.yaml, field `workspace`).
+# Modules: see ../modules.yaml (en). All are freely installable from the app's own repositories.
+search_query: "upendo"
+labels:
+  - id: character
+    name: "Tabia ya Mungu"
+    color: "#FB8C00"
+    favourite: true
+  - id: love
+    name: "Upendo"
+    color: "#E91E63"
+    favourite: true
+  - id: justice
+    name: "Haki"
+    color: "#3F51B5"
+  - id: righteousness
+    name: "Uadilifu"
+    color: "#43A047"
+  - id: knowing
+    name: "Kumjua Mungu"
+    color: "#8E24AA"
+  - id: promises
+    name: "Ahadi"
+    color: "#00ACC1"
+  - id: prayer
+    name: "Maombi"
+    color: "#FDD835"
+  - id: sermon
+    name: "Mahubiri: Zaburi 33"
+    color: "#6D4C41"
+  - id: sower
+    name: "Mfano wa Mpanzi"
+    color: "#7CB342"
+    favourite: true
+bookmarks:
+  - id: jer-9-23
+    module: NASB
+    ref: "Jer.9.23-Jer.9.24"
+    labels: [character, knowing]
+    primaryLabel: character
+    note: >-
+      <p>Kifungu hiki kinaeleza tabia ya Mungu kwa <i>sifa tatu muhimu</i>:</p>
+      <ol><li><b>Fadhili</b></li><li><b>Haki</b></li><li><b>Uadilifu</b></li></ol>
+      <p>Ikiwa kila moja ina <i>thamani sawa</i>, basi haki ya Mungu ni muhimu kama upendo Wake.
+      Kujivunia hekima, nguvu au utajiri kunabadilishwa na <b>kumjua Yeye</b>.</p>
+  - id: jer-9-24-love
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [love]
+    note: "<p>Kiebrania <i>chesed</i>: uaminifu wa agano, upendo thabiti usioachilia.</p>"
+  - id: jer-9-24-justice
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [justice, righteousness]
+    primaryLabel: justice
+    note: "<p>Linganisha <b>Mik 6:8</b> na <b>Zab 89:14</b>.</p>"
+  - id: jer-9-25
+    module: NASB
+    ref: "Jer.9.25"
+    labels: [promises]
+  - id: ps-33-6
+    module: NASB
+    ref: "Ps.33.6"
+    labels: [sermon]
+    note: "<p>Uumbaji kwa <b>neno</b> Lake: linganisha Mwa 1:3 na Yoh 1:1-3.</p>"
+  - id: ps-33-18
+    module: NASB
+    ref: "Ps.33.18"
+    labels: [sermon, promises]
+    primaryLabel: sermon
+    note: "<p>Jicho la BWANA li juu ya wale <i>wanaotumaini fadhili Zake</i>.</p>"
+  - id: ps-33-20
+    module: NASB
+    ref: "Ps.33.20-Ps.33.22"
+    labels: [prayer, sermon]
+    primaryLabel: prayer
+  - id: ps-89-14
+    module: NASB
+    ref: "Ps.89.14"
+    labels: [justice, righteousness, love]
+    primaryLabel: righteousness
+    note: "<p>Uadilifu na haki ndio <b>msingi</b> wa kiti Chake cha enzi.</p>"
+  - id: mic-6-8
+    module: NASB
+    ref: "Mic.6.8"
+    labels: [justice]
+    note: "<ul><li>tenda haki</li><li>penda fadhili</li><li>enenda kwa unyenyekevu na Mungu wako</li></ul>"
+  - id: amos-5-24
+    module: NASB
+    ref: "Amos.5.24"
+    labels: [justice]
+  - id: isa-40-31
+    module: NASB
+    ref: "Isa.40.31"
+    labels: [promises]
+  - id: john-3-16
+    module: NASB
+    ref: "John.3.16"
+    labels: [love]
+    note: "<p>Injili nzima katika mstari mmoja.</p>"
+  - id: rom-5-8
+    module: NASB
+    ref: "Rom.5.8"
+    labels: [love]
+  - id: 1john-4-8
+    module: NASB
+    ref: "1John.4.8"
+    labels: [love, character]
+    primaryLabel: love
+    note: "<p><b>Mungu ni upendo</b>: si tu kwamba Yeye hupenda, bali upendo ndio asili Yake.</p>"
+  - id: phil-4-6
+    module: NASB
+    ref: "Phil.4.6-Phil.4.7"
+    labels: [prayer, promises]
+    primaryLabel: prayer
+  - id: matt-13-3
+    module: NASB
+    ref: "Matt.13.3-Matt.13.9"
+    labels: [sower]
+    note: "<p>Aina nne za udongo: <i>njia, mahali penye miamba, miiba, udongo mzuri</i>.</p>"
+  - id: matt-13-18
+    module: NASB
+    ref: "Matt.13.18-Matt.13.23"
+    labels: [sower]
+    note: "<p>Yesu anafafanua mfano: mbegu ni <b>neno la ufalme</b>.</p>"
+  - id: luke-8-11
+    module: NASB
+    ref: "Luke.8.11-Luke.8.15"
+    labels: [sower]
+    note: "<p>Luka anaongeza: huzaa matunda <i>kwa uvumilivu</i>.</p>"
+studypads:
+  - label: sower
+    entries:
+      - text: >-
+          <h3>Mfano wa Mpanzi</h3>
+          <p>Funzo la Mathayo 13, Marko 4 na Luka 8. <b>Swali:</b> mimi ni udongo wa aina gani leo?</p>
+      - bookmark: matt-13-3
+      - text: >-
+          <p>Mbegu ile ile huanguka kwenye kila udongo. Tofauti <i>si mbegu</i> bali ardhi inayoipokea.</p>
+      - bookmark: matt-13-18
+      - text: >-
+          <p><b>Majibu manne kwa neno:</b></p>
+          <ol><li>Hunyakuliwa kabla ya kueleweka.</li>
+          <li>Hupokelewa kwa furaha, lakini haina mizizi.</li>
+          <li>Husongwa na wasiwasi na udanganyifu wa mali.</li>
+          <li>Husikiwa, huelweka na <b>huzaa matunda</b>.</li></ol>
+      - bookmark: luke-8-11
+      - text: "<p>Kwa kikundi kidogo: shiriki \"mwiba\" mmoja unaosonga neno katika wiki yako.</p>"
+workspaces:
+  - name: "Tabia ya Mungu"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Jer.9.23"}
+  - name: "Mahubiri ya Zaburi 33"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.33.6", weight: 1.2}
+      - {document: TSK, category: COMMENTARY, key: "Ps.33.6"}
+    textDisplaySettings:
+      showXrefs: true
+      expandXrefs: true
+  - name: "Ramani za Biblia"
+    windows:
+      - {document: KretzmannMaps, category: MAPS, key: "Palestine"}
+  - name: "Funzo la neno la Kigiriki"
+    windows:
+      - {document: KJV, category: BIBLE, key: "John.2.23"}
+      - {document: BSB, category: BIBLE, key: "John.2.23"}
+      - {document: StrongsRealGreek, category: DICTIONARY, key: "03957", weight: 0.8}
+    textDisplaySettings:
+      strongsMode: 2
+  - name: "Mfano wa Mpanzi"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Matt.13.3"}
+      - {category: STUDYPAD, label: sower, weight: 1.3}
+  - name: "Kiebrania na Kiarabu"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.23.1"}
+      - {document: OSHB, category: BIBLE, key: "Ps.23.1"}
+      - {document: AraSVD, category: BIBLE, key: "Ps.23.1"}
+  - name: "Injili ya Yohana"
+    windows:
+      - {document: NASB, category: BIBLE, key: "John.1.1"}
+      - {document: MHC, category: COMMENTARY, key: "John.1.1"}
+  - name: "Usomaji wa kila siku"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.89.14"}

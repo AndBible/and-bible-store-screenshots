@@ -1,0 +1,14 @@
+# Marketing captions, zh-rCN (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: "用自己的标签标示经文"
+  formatted-note: "真正有格式的笔记"
+  label-assign: "用标签整理经文"
+  crossrefs: "跟随交叉引用"
+  map: "地图与注释一起看"
+  strongs-parallel: "原文尽在指尖"
+  studypad: "用学习笔记查经"
+  book-chooser: "每卷圣经一点即达"
+  rtl-parallel: "多种文字并排对照"
+  night-split: "夜间读经的深色模式"
+  workspaces: "每项查经都有工作区"
+  search: "搜索你所有的圣经"

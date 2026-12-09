@@ -1,0 +1,14 @@
+# Marketing captions, ta (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: "உங்கள் சொந்த லேபிள்களால் குறிக்கவும்"
+  formatted-note: "உண்மையான வடிவமைப்புடன் குறிப்புகள்"
+  label-assign: "லேபிள்களால் வசனங்களை ஒழுங்குபடுத்துங்கள்"
+  crossrefs: "குறுக்கு குறிப்புகளைப் பின்தொடருங்கள்"
+  map: "வரைபடமும் விளக்கவுரையும் ஒன்றாக"
+  strongs-parallel: "மூல மொழி உங்கள் விரல்நுனியில்"
+  studypad: "ஸ்டடி பேடுகளுடன் படியுங்கள்"
+  book-chooser: "எல்லா வேதாகம நூலும் ஒரு தொடுதலில்"
+  rtl-parallel: "பல எழுத்துகள் அருகருகே"
+  night-split: "இரவு வாசிப்புக்கு இருண்ட பயன்முறை"
+  workspaces: "ஒவ்வொரு படிப்புக்கும் பணியிடங்கள்"
+  search: "உங்கள் எல்லா வேதாகமங்களிலும் தேடுங்கள்"

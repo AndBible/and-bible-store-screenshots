@@ -1,0 +1,186 @@
+# ru demo content (translated from English) for the AndBible 6.0 store screenshots.
+# Every workspace is one screenshot scene (see ../../shots.yaml, field `workspace`).
+# Modules: see ../modules.yaml (en). All are freely installable from the app's own repositories.
+search_query: "любовь"
+labels:
+  - id: character
+    name: "Характер Бога"
+    color: "#FB8C00"
+    favourite: true
+  - id: love
+    name: "Любовь"
+    color: "#E91E63"
+    favourite: true
+  - id: justice
+    name: "Правосудие"
+    color: "#3F51B5"
+  - id: righteousness
+    name: "Праведность"
+    color: "#43A047"
+  - id: knowing
+    name: "Познание Бога"
+    color: "#8E24AA"
+  - id: promises
+    name: "Обетования"
+    color: "#00ACC1"
+  - id: prayer
+    name: "Молитва"
+    color: "#FDD835"
+  - id: sermon
+    name: "Проповедь: Псалом 33"
+    color: "#6D4C41"
+  - id: sower
+    name: "Притча о сеятеле"
+    color: "#7CB342"
+    favourite: true
+bookmarks:
+  - id: jer-9-23
+    module: NASB
+    ref: "Jer.9.23-Jer.9.24"
+    labels: [character, knowing]
+    primaryLabel: character
+    note: >-
+      <p>Этот отрывок описывает характер Бога через <i>три главных свойства</i>:</p>
+      <ol><li><b>Милость</b></li><li><b>Правосудие</b></li><li><b>Праведность</b></li></ol>
+      <p>Если каждое из них <i>равноценно</i>, то правосудие Бога так же важно, как Его любовь.
+      Хвастовство мудростью, силой или богатством уступает место <b>познанию Его</b>.</p>
+  - id: jer-9-24-love
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [love]
+    note: "<p>Ивр. <i>хесед</i>: верность завету, неизменная любовь, которая не отпускает.</p>"
+  - id: jer-9-24-justice
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [justice, righteousness]
+    primaryLabel: justice
+    note: "<p>Сравните <b>Мих 6:8</b> и <b>Пс 89:14</b>.</p>"
+  - id: jer-9-25
+    module: NASB
+    ref: "Jer.9.25"
+    labels: [promises]
+  - id: ps-33-6
+    module: NASB
+    ref: "Ps.33.6"
+    labels: [sermon]
+    note: "<p>Творение Его <b>словом</b>: сравните Быт 1:3 и Ин 1:1-3.</p>"
+  - id: ps-33-18
+    module: NASB
+    ref: "Ps.33.18"
+    labels: [sermon, promises]
+    primaryLabel: sermon
+    note: "<p>Око Господне над теми, кто <i>уповает на Его милость</i>.</p>"
+  - id: ps-33-20
+    module: NASB
+    ref: "Ps.33.20-Ps.33.22"
+    labels: [prayer, sermon]
+    primaryLabel: prayer
+  - id: ps-89-14
+    module: NASB
+    ref: "Ps.89.14"
+    labels: [justice, righteousness, love]
+    primaryLabel: righteousness
+    note: "<p>Правда и правосудие &mdash; <b>основание</b> Его престола.</p>"
+  - id: mic-6-8
+    module: NASB
+    ref: "Mic.6.8"
+    labels: [justice]
+    note: "<ul><li>действовать справедливо</li><li>любить милосердие</li><li>смиренно ходить пред Богом твоим</li></ul>"
+  - id: amos-5-24
+    module: NASB
+    ref: "Amos.5.24"
+    labels: [justice]
+  - id: isa-40-31
+    module: NASB
+    ref: "Isa.40.31"
+    labels: [promises]
+  - id: john-3-16
+    module: NASB
+    ref: "John.3.16"
+    labels: [love]
+    note: "<p>Всё Евангелие в одном стихе.</p>"
+  - id: rom-5-8
+    module: NASB
+    ref: "Rom.5.8"
+    labels: [love]
+  - id: 1john-4-8
+    module: NASB
+    ref: "1John.4.8"
+    labels: [love, character]
+    primaryLabel: love
+    note: "<p><b>Бог есть любовь</b>: не только то, что Он любит, но то, что любовь &mdash; Его природа.</p>"
+  - id: phil-4-6
+    module: NASB
+    ref: "Phil.4.6-Phil.4.7"
+    labels: [prayer, promises]
+    primaryLabel: prayer
+  - id: matt-13-3
+    module: NASB
+    ref: "Matt.13.3-Matt.13.9"
+    labels: [sower]
+    note: "<p>Четыре вида почвы: <i>дорога, каменистые места, терние, добрая земля</i>.</p>"
+  - id: matt-13-18
+    module: NASB
+    ref: "Matt.13.18-Matt.13.23"
+    labels: [sower]
+    note: "<p>Иисус объясняет притчу: семя &mdash; это <b>слово о Царстве</b>.</p>"
+  - id: luke-8-11
+    module: NASB
+    ref: "Luke.8.11-Luke.8.15"
+    labels: [sower]
+    note: "<p>Лука добавляет: они приносят плод <i>с терпением</i>.</p>"
+studypads:
+  - label: sower
+    entries:
+      - text: >-
+          <h3>Притча о сеятеле</h3>
+          <p>Изучение Матфея 13, Марка 4 и Луки 8. <b>Вопрос:</b> какой почвой я являюсь сегодня?</p>
+      - bookmark: matt-13-3
+      - text: >-
+          <p>Одно и то же семя падает на любую почву. Разница не <i>в семени</i>, а в земле, которая его принимает.</p>
+      - bookmark: matt-13-18
+      - text: >-
+          <p><b>Четыре ответа на слово:</b></p>
+          <ol><li>Его похищают, пока оно не понято.</li>
+          <li>Его принимают с радостью, но у него нет корня.</li>
+          <li>Его заглушают заботы и обольщение богатством.</li>
+          <li>Его слышат, понимают, и оно <b>приносит плод</b>.</li></ol>
+      - bookmark: luke-8-11
+      - text: "<p>Для малой группы: поделитесь одним «тернием», которое заглушает слово в вашей неделе.</p>"
+workspaces:
+  - name: "Характер Бога"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Jer.9.23"}
+  - name: "Проповедь по Псалму 33"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.33.6", weight: 1.2}
+      - {document: TSK, category: COMMENTARY, key: "Ps.33.6"}
+    textDisplaySettings:
+      showXrefs: true
+      expandXrefs: true
+  - name: "Библейские карты"
+    windows:
+      - {document: KretzmannMaps, category: MAPS, key: "Palestine"}
+  - name: "Изучение греческих слов"
+    windows:
+      - {document: KJV, category: BIBLE, key: "John.2.23"}
+      - {document: BSB, category: BIBLE, key: "John.2.23"}
+      - {document: StrongsRealGreek, category: DICTIONARY, key: "03957", weight: 0.8}
+    textDisplaySettings:
+      strongsMode: 2
+  - name: "Притча о сеятеле"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Matt.13.3"}
+      - {category: STUDYPAD, label: sower, weight: 1.3}
+  - name: "Иврит и арабский"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.23.1"}
+      - {document: OSHB, category: BIBLE, key: "Ps.23.1"}
+      - {document: AraSVD, category: BIBLE, key: "Ps.23.1"}
+  - name: "Евангелие от Иоанна"
+    windows:
+      - {document: NASB, category: BIBLE, key: "John.1.1"}
+      - {document: MHC, category: COMMENTARY, key: "John.1.1"}
+  - name: "Ежедневное чтение"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.89.14"}

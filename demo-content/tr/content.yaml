@@ -1,0 +1,230 @@
+# Demo content for the AndBible 6.0 store screenshots (tr); translated from ../en/content.yaml.
+labels:
+- id: character
+  name: Tanrı'nın Karakteri
+  color: '#FB8C00'
+  favourite: true
+- id: love
+  name: Sevgi
+  color: '#E91E63'
+  favourite: true
+- id: justice
+  name: Adalet
+  color: '#3F51B5'
+- id: righteousness
+  name: Doğruluk
+  color: '#43A047'
+- id: knowing
+  name: Tanrı'yı Tanımak
+  color: '#8E24AA'
+- id: promises
+  name: Vaatler
+  color: '#00ACC1'
+- id: prayer
+  name: Dua
+  color: '#FDD835'
+- id: sermon
+  name: 'Vaaz: Mezmur 33'
+  color: '#6D4C41'
+- id: sower
+  name: Ekin Ekenin Benzetmesi
+  color: '#7CB342'
+  favourite: true
+bookmarks:
+- id: jer-9-23
+  module: NASB
+  ref: Jer.9.23-Jer.9.24
+  labels:
+  - character
+  - knowing
+  primaryLabel: character
+  note: <p>Bu bölüm Tanrı'nın karakterini <i>üç temel nitelikle</i> anlatır:</p><ol><li><b>Sevgi dolu iyilik</b></li><li><b>Adalet</b></li><li><b>Doğruluk</b></li></ol><p>Bunların her biri <i>eşit değerdeyse</i>, Tanrı'nın adaleti de sevgisi kadar önemlidir. Bilgelikle, güçle ya da zenginlikle övünmenin yerini <b>O'nu tanımak</b> alır.</p>
+- id: jer-9-24-love
+  module: NASB
+  ref: Jer.9.24
+  labels:
+  - love
+  note: '<p>İbranice <i>hesed</i>: antlaşma sadakati, bırakmayan, değişmez sevgi.</p>'
+- id: jer-9-24-justice
+  module: NASB
+  ref: Jer.9.24
+  labels:
+  - justice
+  - righteousness
+  primaryLabel: justice
+  note: <p><b>Mik 6:8</b> ve <b>Mez 89:14</b> ile karşılaştırın.</p>
+- id: jer-9-25
+  module: NASB
+  ref: Jer.9.25
+  labels:
+  - promises
+- id: ps-33-6
+  module: NASB
+  ref: Ps.33.6
+  labels:
+  - sermon
+  note: '<p>O''nun <b>sözüyle</b> yaratılış: Yar 1:3 ve Yu 1:1-3 ile karşılaştırın.</p>'
+- id: ps-33-18
+  module: NASB
+  ref: Ps.33.18
+  labels:
+  - sermon
+  - promises
+  primaryLabel: sermon
+  note: <p>RAB'bin gözü <i>O'nun sevgi dolu iyiliğine umut bağlayanların</i> üzerindedir.</p>
+- id: ps-33-20
+  module: NASB
+  ref: Ps.33.20-Ps.33.22
+  labels:
+  - prayer
+  - sermon
+  primaryLabel: prayer
+- id: ps-89-14
+  module: NASB
+  ref: Ps.89.14
+  labels:
+  - justice
+  - righteousness
+  - love
+  primaryLabel: righteousness
+  note: <p>Doğruluk ve adalet O'nun tahtının <b>temelidir</b>.</p>
+- id: mic-6-8
+  module: NASB
+  ref: Mic.6.8
+  labels:
+  - justice
+  note: <ul><li>adaleti uygulamak</li><li>iyilik sevmek</li><li>Tanrın'la alçakgönüllülükle yürümek</li></ul>
+- id: amos-5-24
+  module: NASB
+  ref: Amos.5.24
+  labels:
+  - justice
+- id: isa-40-31
+  module: NASB
+  ref: Isa.40.31
+  labels:
+  - promises
+- id: john-3-16
+  module: NASB
+  ref: John.3.16
+  labels:
+  - love
+  note: <p>Bütün Müjde tek bir ayette.</p>
+- id: rom-5-8
+  module: NASB
+  ref: Rom.5.8
+  labels:
+  - love
+- id: 1john-4-8
+  module: NASB
+  ref: 1John.4.8
+  labels:
+  - love
+  - character
+  primaryLabel: love
+  note: '<p><b>Tanrı sevgidir</b>: yalnızca sevmesi değil, sevginin O''nun doğası olması.</p>'
+- id: phil-4-6
+  module: NASB
+  ref: Phil.4.6-Phil.4.7
+  labels:
+  - prayer
+  - promises
+  primaryLabel: prayer
+- id: matt-13-3
+  module: NASB
+  ref: Matt.13.3-Matt.13.9
+  labels:
+  - sower
+  note: '<p>Dört tür toprak: <i>yol kenarı, kayalık yerler, dikenler, iyi toprak</i>.</p>'
+- id: matt-13-18
+  module: NASB
+  ref: Matt.13.18-Matt.13.23
+  labels:
+  - sower
+  note: '<p>İsa benzetmeyi açıklar: tohum <b>egemenliğin sözüdür</b>.</p>'
+- id: luke-8-11
+  module: NASB
+  ref: Luke.8.11-Luke.8.15
+  labels:
+  - sower
+  note: '<p>Luka ekler: <i>sabırla</i> meyve verirler.</p>'
+studypads:
+- label: sower
+  entries:
+  - text: <h3>Ekin Ekenin Benzetmesi</h3><p>Matta 13, Markos 4 ve Luka 8 üzerine bir çalışma. <b>Soru:</b> bugün ben nasıl bir toprağım?</p>
+  - bookmark: matt-13-3
+  - text: <p>Aynı tohum her toprağa düşer. Fark <i>tohumda değil</i>, onu karşılayan topraktadır.</p>
+  - bookmark: matt-13-18
+  - text: <p><b>Söze verilen dört karşılık:</b></p><ol><li>Anlaşılmadan önce kapılıp götürülür.</li><li>Sevinçle karşılanır, ama kök salmaz.</li><li>Kaygılar ve zenginliğin aldatıcılığı tarafından boğulur.</li><li>Duyulur, anlaşılır ve <b>meyve verir</b>.</li></ol>
+  - bookmark: luke-8-11
+  - text: '<p>Küçük grup için: haftanızda sözü boğan bir "dikeni" paylaşın.</p>'
+workspaces:
+- name: Tanrı'nın Karakteri
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Jer.9.23
+- name: Mezmur 33 vaazı
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Ps.33.6
+    weight: 1.2
+  - document: TSK
+    category: COMMENTARY
+    key: Ps.33.6
+  textDisplaySettings:
+    showXrefs: true
+    expandXrefs: true
+- name: Kutsal Kitap haritaları
+  windows:
+  - document: KretzmannMaps
+    category: MAPS
+    key: Palestine
+- name: Yunanca sözcük çalışması
+  windows:
+  - document: KJV
+    category: BIBLE
+    key: John.2.23
+  - document: BSB
+    category: BIBLE
+    key: John.2.23
+  - document: StrongsRealGreek
+    category: DICTIONARY
+    key: 03957
+    weight: 0.8
+  textDisplaySettings:
+    strongsMode: 2
+- name: Ekin Ekenin Benzetmesi
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Matt.13.3
+  - category: STUDYPAD
+    label: sower
+    weight: 1.3
+- name: İbranice ve Arapça
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Ps.23.1
+  - document: OSHB
+    category: BIBLE
+    key: Ps.23.1
+  - document: AraSVD
+    category: BIBLE
+    key: Ps.23.1
+- name: Yuhanna İncili
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: John.1.1
+  - document: MHC
+    category: COMMENTARY
+    key: John.1.1
+- name: Günlük okuma
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Ps.89.14
+search_query: sevgi

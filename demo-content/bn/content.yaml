@@ -1,0 +1,148 @@
+# bn demo content for the AndBible 6.0 store screenshots (translation of ../en/content.yaml).
+search_query: ভালবাসা
+labels:
+- {id: character, name: ঈশ্বরের চরিত্র, color: '#FB8C00', favourite: true}
+- {id: love, name: ভালবাসা, color: '#E91E63', favourite: true}
+- {id: justice, name: ন্যায়বিচার, color: '#3F51B5'}
+- {id: righteousness, name: ধার্মিকতা, color: '#43A047'}
+- {id: knowing, name: ঈশ্বরকে জানা, color: '#8E24AA'}
+- {id: promises, name: প্রতিজ্ঞা, color: '#00ACC1'}
+- {id: prayer, name: প্রার্থনা, color: '#FDD835'}
+- {id: sermon, name: 'ধর্মোপদেশ: গীতসংহিতা ৩৩', color: '#6D4C41'}
+- {id: sower, name: বীজবপকের দৃষ্টান্ত, color: '#7CB342', favourite: true}
+bookmarks:
+- id: jer-9-23
+  module: NASB
+  ref: Jer.9.23-Jer.9.24
+  labels: [character, knowing]
+  primaryLabel: character
+  note: <p>এই অংশে ঈশ্বরের চরিত্র <i>তিনটি মৌলিক গুণে</i> বর্ণিত হয়েছে:</p><ol><li><b>অটল প্রেম</b></li><li><b>ন্যায়বিচার</b></li><li><b>ধার্মিকতা</b></li></ol><p>এগুলোর প্রতিটি যদি <i>সমান মূল্যবান</i> হয়, তবে ঈশ্বরের ন্যায়বিচার তাঁর প্রেমের মতোই গুরুত্বপূর্ণ। প্রজ্ঞা, শক্তি বা ধনের গর্বের জায়গায় আসে <b>তাঁকে জানা</b>।</p>
+- id: jer-9-24-love
+  module: NASB
+  ref: Jer.9.24
+  labels: [love]
+  note: '<p>ইব্রীয় <i>chesed</i>: নিয়মের প্রতি বিশ্বস্ততা, অটল প্রেম যা কখনও ছাড়ে না।</p>'
+- id: jer-9-24-justice
+  module: NASB
+  ref: Jer.9.24
+  labels: [justice, righteousness]
+  primaryLabel: justice
+  note: <p>তুলনা করুন <b>মীখা ৬:৮</b> ও <b>গীত ৮৯:১৪</b>।</p>
+- id: jer-9-25
+  module: NASB
+  ref: Jer.9.25
+  labels: [promises]
+- id: ps-33-6
+  module: NASB
+  ref: Ps.33.6
+  labels: [sermon]
+  note: '<p>তাঁর <b>বাক্যে</b> সৃষ্টি: তুলনা করুন আদিপুস্তক ১:৩ ও যোহন ১:১-৩।</p>'
+- id: ps-33-18
+  module: NASB
+  ref: Ps.33.18
+  labels: [sermon, promises]
+  primaryLabel: sermon
+  note: <p>সদাপ্রভুর দৃষ্টি তাদের উপর যারা <i>তাঁর অটল প্রেমে আশা রাখে</i>।</p>
+- id: ps-33-20
+  module: NASB
+  ref: Ps.33.20-Ps.33.22
+  labels: [prayer, sermon]
+  primaryLabel: prayer
+- id: ps-89-14
+  module: NASB
+  ref: Ps.89.14
+  labels: [justice, righteousness, love]
+  primaryLabel: righteousness
+  note: <p>ধার্মিকতা ও ন্যায়বিচার তাঁর সিংহাসনের <b>ভিত্তি</b>।</p>
+- id: mic-6-8
+  module: NASB
+  ref: Mic.6.8
+  labels: [justice]
+  note: <ul><li>ন্যায় আচরণ করা</li><li>দয়া ভালবাসা</li><li>নম্রভাবে তোমার ঈশ্বরের সঙ্গে চলা</li></ul>
+- id: amos-5-24
+  module: NASB
+  ref: Amos.5.24
+  labels: [justice]
+- id: isa-40-31
+  module: NASB
+  ref: Isa.40.31
+  labels: [promises]
+- id: john-3-16
+  module: NASB
+  ref: John.3.16
+  labels: [love]
+  note: <p>একটি পদেই সমস্ত সুসমাচার।</p>
+- id: rom-5-8
+  module: NASB
+  ref: Rom.5.8
+  labels: [love]
+- id: 1john-4-8
+  module: NASB
+  ref: 1John.4.8
+  labels: [love, character]
+  primaryLabel: love
+  note: '<p><b>ঈশ্বর প্রেম</b>: শুধু এই নয় যে তিনি ভালবাসেন, বরং প্রেমই তাঁর স্বভাব।</p>'
+- id: phil-4-6
+  module: NASB
+  ref: Phil.4.6-Phil.4.7
+  labels: [prayer, promises]
+  primaryLabel: prayer
+- id: matt-13-3
+  module: NASB
+  ref: Matt.13.3-Matt.13.9
+  labels: [sower]
+  note: '<p>চার রকম মাটি: <i>পথের ধার, পাথুরে জায়গা, কাঁটাঝোপ, উত্তম মাটি</i>।</p>'
+- id: matt-13-18
+  module: NASB
+  ref: Matt.13.18-Matt.13.23
+  labels: [sower]
+  note: '<p>যীশু দৃষ্টান্তটি ব্যাখ্যা করেন: বীজ হল <b>রাজ্যের বাক্য</b>।</p>'
+- id: luke-8-11
+  module: NASB
+  ref: Luke.8.11-Luke.8.15
+  labels: [sower]
+  note: '<p>লূক যোগ করেন: তারা <i>ধৈর্যের সঙ্গে</i> ফল দেয়।</p>'
+studypads:
+- label: sower
+  entries:
+  - {text: '<h3>বীজবপকের দৃষ্টান্ত</h3><p>মথি ১৩, মার্ক ৪ ও লূক ৮ অধ্যায়ের অধ্যয়ন। <b>প্রশ্ন:</b> আজ আমি কোন ধরনের মাটি?</p>'}
+  - {bookmark: matt-13-3}
+  - {text: '<p>একই বীজ সব মাটিতে পড়ে। পার্থক্য <i>বীজে নয়</i>, বরং যে মাটি তা গ্রহণ করে তাতে।</p>'}
+  - {bookmark: matt-13-18}
+  - {text: '<p><b>বাক্যের প্রতি চার রকম সাড়া:</b></p><ol><li>বোঝার আগেই তা কেড়ে নেওয়া হয়।</li><li>আনন্দে গ্রহণ করা হয়, কিন্তু শিকড় থাকে না।</li><li>দুশ্চিন্তা ও ধনের মায়ায় তা চাপা পড়ে।</li><li>শোনা হয়, বোঝা হয় এবং তা <b>ফল দেয়</b>।</li></ol>'}
+  - {bookmark: luke-8-11}
+  - {text: '<p>ছোট দলের জন্য: এই সপ্তাহে বাক্যকে চাপা দেয় এমন একটি "কাঁটা" ভাগ করে নিন।</p>'}
+workspaces:
+- name: ঈশ্বরের চরিত্র
+  windows:
+  - {document: NASB, category: BIBLE, key: Jer.9.23}
+- name: গীতসংহিতা ৩৩ ধর্মোপদেশ
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.33.6, weight: 1.2}
+  - {document: TSK, category: COMMENTARY, key: Ps.33.6}
+  textDisplaySettings: {showXrefs: true, expandXrefs: true}
+- name: বাইবেলের মানচিত্র
+  windows:
+  - {document: KretzmannMaps, category: MAPS, key: Palestine}
+- name: গ্রীক শব্দ অধ্যয়ন
+  windows:
+  - {document: KJV, category: BIBLE, key: John.2.23}
+  - {document: BSB, category: BIBLE, key: John.2.23}
+  - {document: StrongsRealGreek, category: DICTIONARY, key: 03957, weight: 0.8}
+  textDisplaySettings: {strongsMode: 2}
+- name: বীজবপকের দৃষ্টান্ত
+  windows:
+  - {document: NASB, category: BIBLE, key: Matt.13.3}
+  - {category: STUDYPAD, label: sower, weight: 1.3}
+- name: ইব্রীয় ও আরবি
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.23.1}
+  - {document: OSHB, category: BIBLE, key: Ps.23.1}
+  - {document: AraSVD, category: BIBLE, key: Ps.23.1}
+- name: যোহনের সুসমাচার
+  windows:
+  - {document: NASB, category: BIBLE, key: John.1.1}
+  - {document: MHC, category: COMMENTARY, key: John.1.1}
+- name: দৈনিক পাঠ
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.89.14}

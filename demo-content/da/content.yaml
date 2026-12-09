@@ -1,0 +1,186 @@
+# da demo content for the AndBible 6.0 store screenshots (translation of the English file).
+# Every workspace is one screenshot scene (see ../../shots.yaml, field `workspace`).
+# Modules: see ../modules.yaml (en). All are freely installable from the app's own repositories.
+search_query: "kærlighed"
+labels:
+  - id: character
+    name: "Guds karakter"
+    color: "#FB8C00"
+    favourite: true
+  - id: love
+    name: "Kærlighed"
+    color: "#E91E63"
+    favourite: true
+  - id: justice
+    name: "Retfærdighed"
+    color: "#3F51B5"
+  - id: righteousness
+    name: "Retskaffenhed"
+    color: "#43A047"
+  - id: knowing
+    name: "At kende Gud"
+    color: "#8E24AA"
+  - id: promises
+    name: "Løfter"
+    color: "#00ACC1"
+  - id: prayer
+    name: "Bøn"
+    color: "#FDD835"
+  - id: sermon
+    name: "Prædiken: Salme 33"
+    color: "#6D4C41"
+  - id: sower
+    name: "Lignelsen om sædemanden"
+    color: "#7CB342"
+    favourite: true
+bookmarks:
+  - id: jer-9-23
+    module: NASB
+    ref: "Jer.9.23-Jer.9.24"
+    labels: [character, knowing]
+    primaryLabel: character
+    note: >-
+      <p>Denne tekst beskriver Guds karakter i <i>tre væsentlige egenskaber</i>:</p>
+      <ol><li><b>Miskunnelighed</b></li><li><b>Ret</b></li><li><b>Retfærdighed</b></li></ol>
+      <p>Hvis hver af dem har <i>lige stor værdi</i>, er Guds ret lige så vigtig som hans kærlighed.
+      At rose sig af visdom, styrke eller rigdom afløses af at <b>kende ham</b>.</p>
+  - id: jer-9-24-love
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [love]
+    note: "<p>Hebraisk <i>chesed</i>: pagtstrofasthed, en trofast kærlighed, der ikke giver slip.</p>"
+  - id: jer-9-24-justice
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [justice, righteousness]
+    primaryLabel: justice
+    note: "<p>Sammenlign <b>Mika 6,8</b> og <b>Sl 89,15</b>.</p>"
+  - id: jer-9-25
+    module: NASB
+    ref: "Jer.9.25"
+    labels: [promises]
+  - id: ps-33-6
+    module: NASB
+    ref: "Ps.33.6"
+    labels: [sermon]
+    note: "<p>Skabelse ved hans <b>ord</b>: sammenlign 1 Mos 1,3 og Joh 1,1-3.</p>"
+  - id: ps-33-18
+    module: NASB
+    ref: "Ps.33.18"
+    labels: [sermon, promises]
+    primaryLabel: sermon
+    note: "<p>Herrens øje er rettet mod dem, der <i>håber på hans miskunnelighed</i>.</p>"
+  - id: ps-33-20
+    module: NASB
+    ref: "Ps.33.20-Ps.33.22"
+    labels: [prayer, sermon]
+    primaryLabel: prayer
+  - id: ps-89-14
+    module: NASB
+    ref: "Ps.89.14"
+    labels: [justice, righteousness, love]
+    primaryLabel: righteousness
+    note: "<p>Retfærdighed og ret er <b>grundvolden</b> for hans trone.</p>"
+  - id: mic-6-8
+    module: NASB
+    ref: "Mic.6.8"
+    labels: [justice]
+    note: "<ul><li>øve ret</li><li>elske miskunnelighed</li><li>vandre ydmygt med din Gud</li></ul>"
+  - id: amos-5-24
+    module: NASB
+    ref: "Amos.5.24"
+    labels: [justice]
+  - id: isa-40-31
+    module: NASB
+    ref: "Isa.40.31"
+    labels: [promises]
+  - id: john-3-16
+    module: NASB
+    ref: "John.3.16"
+    labels: [love]
+    note: "<p>Hele evangeliet i ét vers.</p>"
+  - id: rom-5-8
+    module: NASB
+    ref: "Rom.5.8"
+    labels: [love]
+  - id: 1john-4-8
+    module: NASB
+    ref: "1John.4.8"
+    labels: [love, character]
+    primaryLabel: love
+    note: "<p><b>Gud er kærlighed</b>: ikke blot at han elsker, men at kærlighed er hans væsen.</p>"
+  - id: phil-4-6
+    module: NASB
+    ref: "Phil.4.6-Phil.4.7"
+    labels: [prayer, promises]
+    primaryLabel: prayer
+  - id: matt-13-3
+    module: NASB
+    ref: "Matt.13.3-Matt.13.9"
+    labels: [sower]
+    note: "<p>Fire slags jord: <i>vejen, stengrunden, tornene, den gode jord</i>.</p>"
+  - id: matt-13-18
+    module: NASB
+    ref: "Matt.13.18-Matt.13.23"
+    labels: [sower]
+    note: "<p>Jesus forklarer lignelsen: sæden er <b>ordet om riget</b>.</p>"
+  - id: luke-8-11
+    module: NASB
+    ref: "Luke.8.11-Luke.8.15"
+    labels: [sower]
+    note: "<p>Lukas tilføjer: de bærer frugt <i>med udholdenhed</i>.</p>"
+studypads:
+  - label: sower
+    entries:
+      - text: >-
+          <h3>Lignelsen om sædemanden</h3>
+          <p>Et studie af Matthæus 13, Markus 4 og Lukas 8. <b>Spørgsmål:</b> hvilken slags jord er jeg i dag?</p>
+      - bookmark: matt-13-3
+      - text: >-
+          <p>Den samme sæd falder på al slags jord. Forskellen er <i>ikke sæden</i>, men jorden, der modtager den.</p>
+      - bookmark: matt-13-18
+      - text: >-
+          <p><b>Fire reaktioner på ordet:</b></p>
+          <ol><li>Det rives bort, før det bliver forstået.</li>
+          <li>Det modtages med glæde, men har ingen rod.</li>
+          <li>Det kvæles af bekymringer og rigdommens forførelse.</li>
+          <li>Det høres, forstås og <b>bærer frugt</b>.</li></ol>
+      - bookmark: luke-8-11
+      - text: "<p>Til bibelgruppen: del ét \"tornekrat\", der kvæler ordet i din uge.</p>"
+workspaces:
+  - name: "Guds karakter"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Jer.9.23"}
+  - name: "Prædiken over Salme 33"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.33.6", weight: 1.2}
+      - {document: TSK, category: COMMENTARY, key: "Ps.33.6"}
+    textDisplaySettings:
+      showXrefs: true
+      expandXrefs: true
+  - name: "Bibelkort"
+    windows:
+      - {document: KretzmannMaps, category: MAPS, key: "Palestine"}
+  - name: "Studie af græske ord"
+    windows:
+      - {document: KJV, category: BIBLE, key: "John.2.23"}
+      - {document: BSB, category: BIBLE, key: "John.2.23"}
+      - {document: StrongsRealGreek, category: DICTIONARY, key: "03957", weight: 0.8}
+    textDisplaySettings:
+      strongsMode: 2
+  - name: "Lignelsen om sædemanden"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Matt.13.3"}
+      - {category: STUDYPAD, label: sower, weight: 1.3}
+  - name: "Hebraisk og arabisk"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.23.1"}
+      - {document: OSHB, category: BIBLE, key: "Ps.23.1"}
+      - {document: AraSVD, category: BIBLE, key: "Ps.23.1"}
+  - name: "Johannesevangeliet"
+    windows:
+      - {document: NASB, category: BIBLE, key: "John.1.1"}
+      - {document: MHC, category: COMMENTARY, key: "John.1.1"}
+  - name: "Daglig læsning"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.89.14"}

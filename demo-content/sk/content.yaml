@@ -1,0 +1,230 @@
+# Demo content for the AndBible 6.0 store screenshots (sk); translated from ../en/content.yaml.
+labels:
+- id: character
+  name: Boží charakter
+  color: '#FB8C00'
+  favourite: true
+- id: love
+  name: Láska
+  color: '#E91E63'
+  favourite: true
+- id: justice
+  name: Spravodlivosť
+  color: '#3F51B5'
+- id: righteousness
+  name: Spravodlivosť a pravda
+  color: '#43A047'
+- id: knowing
+  name: Poznať Boha
+  color: '#8E24AA'
+- id: promises
+  name: Zasľúbenia
+  color: '#00ACC1'
+- id: prayer
+  name: Modlitba
+  color: '#FDD835'
+- id: sermon
+  name: 'Kázeň: Žalm 33'
+  color: '#6D4C41'
+- id: sower
+  name: Podobenstvo o rozsievačovi
+  color: '#7CB342'
+  favourite: true
+bookmarks:
+- id: jer-9-23
+  module: NASB
+  ref: Jer.9.23-Jer.9.24
+  labels:
+  - character
+  - knowing
+  primaryLabel: character
+  note: <p>Tento text opisuje Boží charakter v <i>troch podstatných vlastnostiach</i>:</p><ol><li><b>Milosrdenstvo</b></li><li><b>Spravodlivosť</b></li><li><b>Pravda</b></li></ol><p>Ak má každá z nich <i>rovnakú hodnotu</i>, potom je Božia spravodlivosť rovnako dôležitá ako Jeho láska. Chvastanie sa múdrosťou, silou či bohatstvom ustupuje <b>poznaniu Jeho</b>.</p>
+- id: jer-9-24-love
+  module: NASB
+  ref: Jer.9.24
+  labels:
+  - love
+  note: '<p>Hebrejské <i>chesed</i>: vernosť zmluve, vytrvalá láska, ktorá nepúšťa.</p>'
+- id: jer-9-24-justice
+  module: NASB
+  ref: Jer.9.24
+  labels:
+  - justice
+  - righteousness
+  primaryLabel: justice
+  note: <p>Porovnajte <b>Mich 6:8</b> a <b>Ž 89:14</b>.</p>
+- id: jer-9-25
+  module: NASB
+  ref: Jer.9.25
+  labels:
+  - promises
+- id: ps-33-6
+  module: NASB
+  ref: Ps.33.6
+  labels:
+  - sermon
+  note: '<p>Stvorenie Jeho <b>slovom</b>: porovnajte Gn 1:3 a Jn 1:1-3.</p>'
+- id: ps-33-18
+  module: NASB
+  ref: Ps.33.18
+  labels:
+  - sermon
+  - promises
+  primaryLabel: sermon
+  note: <p>Oko PÁNA je upreté na tých, ktorí <i>dúfajú v Jeho milosrdenstvo</i>.</p>
+- id: ps-33-20
+  module: NASB
+  ref: Ps.33.20-Ps.33.22
+  labels:
+  - prayer
+  - sermon
+  primaryLabel: prayer
+- id: ps-89-14
+  module: NASB
+  ref: Ps.89.14
+  labels:
+  - justice
+  - righteousness
+  - love
+  primaryLabel: righteousness
+  note: <p>Spravodlivosť a právo sú <b>základom</b> Jeho trónu.</p>
+- id: mic-6-8
+  module: NASB
+  ref: Mic.6.8
+  labels:
+  - justice
+  note: <ul><li>konať spravodlivosť</li><li>milovať milosrdenstvo</li><li>pokorne kráčať so svojím Bohom</li></ul>
+- id: amos-5-24
+  module: NASB
+  ref: Amos.5.24
+  labels:
+  - justice
+- id: isa-40-31
+  module: NASB
+  ref: Isa.40.31
+  labels:
+  - promises
+- id: john-3-16
+  module: NASB
+  ref: John.3.16
+  labels:
+  - love
+  note: <p>Celé evanjelium v jednom verši.</p>
+- id: rom-5-8
+  module: NASB
+  ref: Rom.5.8
+  labels:
+  - love
+- id: 1john-4-8
+  module: NASB
+  ref: 1John.4.8
+  labels:
+  - love
+  - character
+  primaryLabel: love
+  note: '<p><b>Boh je láska</b>: nielen že miluje, ale že láska je Jeho podstata.</p>'
+- id: phil-4-6
+  module: NASB
+  ref: Phil.4.6-Phil.4.7
+  labels:
+  - prayer
+  - promises
+  primaryLabel: prayer
+- id: matt-13-3
+  module: NASB
+  ref: Matt.13.3-Matt.13.9
+  labels:
+  - sower
+  note: '<p>Štyri druhy pôdy: <i>cesta, skalnatá pôda, tŕnie, dobrá zem</i>.</p>'
+- id: matt-13-18
+  module: NASB
+  ref: Matt.13.18-Matt.13.23
+  labels:
+  - sower
+  note: '<p>Ježiš vysvetľuje podobenstvo: semeno je <b>slovo o kráľovstve</b>.</p>'
+- id: luke-8-11
+  module: NASB
+  ref: Luke.8.11-Luke.8.15
+  labels:
+  - sower
+  note: '<p>Lukáš dodáva: prinášajú ovocie <i>vytrvalosťou</i>.</p>'
+studypads:
+- label: sower
+  entries:
+  - text: <h3>Podobenstvo o rozsievačovi</h3><p>Štúdium Matúša 13, Marka 4 a Lukáša 8. <b>Otázka:</b> aká pôda som dnes?</p>
+  - bookmark: matt-13-3
+  - text: <p>To isté semeno padá na každú pôdu. Rozdiel nie je <i>v semene</i>, ale v zemi, ktorá ho prijíma.</p>
+  - bookmark: matt-13-18
+  - text: <p><b>Štyri odpovede na slovo:</b></p><ol><li>Je uchmatnuté skôr, než mu porozumieme.</li><li>Prijíma sa s radosťou, ale nemá koreň.</li><li>Dusia ho starosti a zvodnosť bohatstva.</li><li>Počuje sa, rozumie sa mu a <b>prináša ovocie</b>.</li></ol>
+  - bookmark: luke-8-11
+  - text: '<p>Pre malú skupinu: podeľte sa o jedno "tŕnie", ktoré vo vašom týždni dusí slovo.</p>'
+workspaces:
+- name: Boží charakter
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Jer.9.23
+- name: Kázeň k Žalmu 33
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Ps.33.6
+    weight: 1.2
+  - document: TSK
+    category: COMMENTARY
+    key: Ps.33.6
+  textDisplaySettings:
+    showXrefs: true
+    expandXrefs: true
+- name: Biblické mapy
+  windows:
+  - document: KretzmannMaps
+    category: MAPS
+    key: Palestine
+- name: Štúdium gréckeho slova
+  windows:
+  - document: KJV
+    category: BIBLE
+    key: John.2.23
+  - document: BSB
+    category: BIBLE
+    key: John.2.23
+  - document: StrongsRealGreek
+    category: DICTIONARY
+    key: 03957
+    weight: 0.8
+  textDisplaySettings:
+    strongsMode: 2
+- name: Podobenstvo o rozsievačovi
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Matt.13.3
+  - category: STUDYPAD
+    label: sower
+    weight: 1.3
+- name: Hebrejčina a arabčina
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Ps.23.1
+  - document: OSHB
+    category: BIBLE
+    key: Ps.23.1
+  - document: AraSVD
+    category: BIBLE
+    key: Ps.23.1
+- name: Evanjelium podľa Jána
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: John.1.1
+  - document: MHC
+    category: COMMENTARY
+    key: John.1.1
+- name: Denné čítanie
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Ps.89.14
+search_query: láska

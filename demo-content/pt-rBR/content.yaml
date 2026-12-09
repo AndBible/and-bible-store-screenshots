@@ -1,0 +1,186 @@
+# pt-rBR demo content for the AndBible 6.0 store screenshots (translation of the English file).
+# Every workspace is one screenshot scene (see ../../shots.yaml, field `workspace`).
+# Modules: see ../modules.yaml (en). All are freely installable from the app's own repositories.
+search_query: "amor"
+labels:
+  - id: character
+    name: "Caráter de Deus"
+    color: "#FB8C00"
+    favourite: true
+  - id: love
+    name: "Amor"
+    color: "#E91E63"
+    favourite: true
+  - id: justice
+    name: "Justiça"
+    color: "#3F51B5"
+  - id: righteousness
+    name: "Retidão"
+    color: "#43A047"
+  - id: knowing
+    name: "Conhecer a Deus"
+    color: "#8E24AA"
+  - id: promises
+    name: "Promessas"
+    color: "#00ACC1"
+  - id: prayer
+    name: "Oração"
+    color: "#FDD835"
+  - id: sermon
+    name: "Sermão: Salmo 33"
+    color: "#6D4C41"
+  - id: sower
+    name: "Parábola do Semeador"
+    color: "#7CB342"
+    favourite: true
+bookmarks:
+  - id: jer-9-23
+    module: NASB
+    ref: "Jer.9.23-Jer.9.24"
+    labels: [character, knowing]
+    primaryLabel: character
+    note: >-
+      <p>Esta passagem descreve o caráter de Deus em <i>três atributos essenciais</i>:</p>
+      <ol><li><b>Bondade</b></li><li><b>Justiça</b></li><li><b>Retidão</b></li></ol>
+      <p>Se cada um deles tem <i>igual valor</i>, então a justiça de Deus é tão importante quanto o Seu amor.
+      O orgulho na sabedoria, na força ou nas riquezas dá lugar a <b>conhecê-Lo</b>.</p>
+  - id: jer-9-24-love
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [love]
+    note: "<p>Hebraico <i>chesed</i>: lealdade da aliança, amor fiel que não larga.</p>"
+  - id: jer-9-24-justice
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [justice, righteousness]
+    primaryLabel: justice
+    note: "<p>Compare <b>Mq 6:8</b> e <b>Sl 89:14</b>.</p>"
+  - id: jer-9-25
+    module: NASB
+    ref: "Jer.9.25"
+    labels: [promises]
+  - id: ps-33-6
+    module: NASB
+    ref: "Ps.33.6"
+    labels: [sermon]
+    note: "<p>A criação por Sua <b>palavra</b>: compare Gn 1:3 e Jo 1:1-3.</p>"
+  - id: ps-33-18
+    module: NASB
+    ref: "Ps.33.18"
+    labels: [sermon, promises]
+    primaryLabel: sermon
+    note: "<p>Os olhos do SENHOR estão sobre os que <i>esperam na Sua bondade</i>.</p>"
+  - id: ps-33-20
+    module: NASB
+    ref: "Ps.33.20-Ps.33.22"
+    labels: [prayer, sermon]
+    primaryLabel: prayer
+  - id: ps-89-14
+    module: NASB
+    ref: "Ps.89.14"
+    labels: [justice, righteousness, love]
+    primaryLabel: righteousness
+    note: "<p>A retidão e a justiça são o <b>fundamento</b> do Seu trono.</p>"
+  - id: mic-6-8
+    module: NASB
+    ref: "Mic.6.8"
+    labels: [justice]
+    note: "<ul><li>praticar a justiça</li><li>amar a bondade</li><li>andar humildemente com o seu Deus</li></ul>"
+  - id: amos-5-24
+    module: NASB
+    ref: "Amos.5.24"
+    labels: [justice]
+  - id: isa-40-31
+    module: NASB
+    ref: "Isa.40.31"
+    labels: [promises]
+  - id: john-3-16
+    module: NASB
+    ref: "John.3.16"
+    labels: [love]
+    note: "<p>Todo o Evangelho em um versículo.</p>"
+  - id: rom-5-8
+    module: NASB
+    ref: "Rom.5.8"
+    labels: [love]
+  - id: 1john-4-8
+    module: NASB
+    ref: "1John.4.8"
+    labels: [love, character]
+    primaryLabel: love
+    note: "<p><b>Deus é amor</b>: não apenas que Ele ama, mas que o amor é a Sua natureza.</p>"
+  - id: phil-4-6
+    module: NASB
+    ref: "Phil.4.6-Phil.4.7"
+    labels: [prayer, promises]
+    primaryLabel: prayer
+  - id: matt-13-3
+    module: NASB
+    ref: "Matt.13.3-Matt.13.9"
+    labels: [sower]
+    note: "<p>Quatro tipos de solo: <i>o caminho, o terreno pedregoso, os espinhos, a terra boa</i>.</p>"
+  - id: matt-13-18
+    module: NASB
+    ref: "Matt.13.18-Matt.13.23"
+    labels: [sower]
+    note: "<p>Jesus explica a parábola: a semente é <b>a palavra do reino</b>.</p>"
+  - id: luke-8-11
+    module: NASB
+    ref: "Luke.8.11-Luke.8.15"
+    labels: [sower]
+    note: "<p>Lucas acrescenta: eles dão fruto <i>com perseverança</i>.</p>"
+studypads:
+  - label: sower
+    entries:
+      - text: >-
+          <h3>A Parábola do Semeador</h3>
+          <p>Um estudo de Mateus 13, Marcos 4 e Lucas 8. <b>Pergunta:</b> que tipo de solo sou eu hoje?</p>
+      - bookmark: matt-13-3
+      - text: >-
+          <p>A mesma semente cai em todo tipo de solo. A diferença <i>não está na semente</i>, mas na terra que a recebe.</p>
+      - bookmark: matt-13-18
+      - text: >-
+          <p><b>Quatro respostas à palavra:</b></p>
+          <ol><li>É arrebatada antes de ser entendida.</li>
+          <li>É recebida com alegria, mas não tem raiz.</li>
+          <li>É sufocada pelas preocupações e pelo engano das riquezas.</li>
+          <li>É ouvida, entendida e <b>dá fruto</b>.</li></ol>
+      - bookmark: luke-8-11
+      - text: "<p>Para o pequeno grupo: compartilhe um \"espinho\" que sufoca a palavra na sua semana.</p>"
+workspaces:
+  - name: "Caráter de Deus"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Jer.9.23"}
+  - name: "Sermão sobre o Salmo 33"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.33.6", weight: 1.2}
+      - {document: TSK, category: COMMENTARY, key: "Ps.33.6"}
+    textDisplaySettings:
+      showXrefs: true
+      expandXrefs: true
+  - name: "Mapas bíblicos"
+    windows:
+      - {document: KretzmannMaps, category: MAPS, key: "Palestine"}
+  - name: "Estudo de palavras gregas"
+    windows:
+      - {document: KJV, category: BIBLE, key: "John.2.23"}
+      - {document: BSB, category: BIBLE, key: "John.2.23"}
+      - {document: StrongsRealGreek, category: DICTIONARY, key: "03957", weight: 0.8}
+    textDisplaySettings:
+      strongsMode: 2
+  - name: "Parábola do Semeador"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Matt.13.3"}
+      - {category: STUDYPAD, label: sower, weight: 1.3}
+  - name: "Hebraico e árabe"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.23.1"}
+      - {document: OSHB, category: BIBLE, key: "Ps.23.1"}
+      - {document: AraSVD, category: BIBLE, key: "Ps.23.1"}
+  - name: "Evangelho de João"
+    windows:
+      - {document: NASB, category: BIBLE, key: "John.1.1"}
+      - {document: MHC, category: COMMENTARY, key: "John.1.1"}
+  - name: "Leitura diária"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.89.14"}

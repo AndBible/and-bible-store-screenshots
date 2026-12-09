@@ -1,0 +1,230 @@
+# sv demo content for the AndBible 6.0 store screenshots (translated from ../en/content.yaml).
+search_query: kärlek
+bookmarks:
+- id: jer-9-23
+  labels:
+  - character
+  - knowing
+  module: NASB
+  note: <p>Det här avsnittet beskriver Guds karaktär genom <i>tre grundläggande egenskaper</i>:</p> <ol><li><b>Nåd</b></li><li><b>Rättvisa</b></li><li><b>Rättfärdighet</b></li></ol> <p>Om var och en av dem har <i>lika stort värde</i>, är Guds rättvisa lika viktig som hans kärlek. Att berömma sig av vishet, makt eller rikedom ersätts av att <b>känna honom</b>.</p>
+  primaryLabel: character
+  ref: Jer.9.23-Jer.9.24
+- id: jer-9-24-love
+  labels:
+  - love
+  module: NASB
+  note: '<p>Hebreiska <i>chesed</i>: trohet mot förbundet, en orubblig kärlek som inte släpper taget.</p>'
+  ref: Jer.9.24
+- id: jer-9-24-justice
+  labels:
+  - justice
+  - righteousness
+  module: NASB
+  note: <p>Jämför <b>Mik 6:8</b> och <b>Ps 89:14</b>.</p>
+  primaryLabel: justice
+  ref: Jer.9.24
+- id: jer-9-25
+  labels:
+  - promises
+  module: NASB
+  ref: Jer.9.25
+- id: ps-33-6
+  labels:
+  - sermon
+  module: NASB
+  note: '<p>Skapelsen genom hans <b>ord</b>: jämför 1 Mos 1:3 och Joh 1:1-3.</p>'
+  ref: Ps.33.6
+- id: ps-33-18
+  labels:
+  - sermon
+  - promises
+  module: NASB
+  note: <p>Herrens öga vakar över dem som <i>hoppas på hans nåd</i>.</p>
+  primaryLabel: sermon
+  ref: Ps.33.18
+- id: ps-33-20
+  labels:
+  - prayer
+  - sermon
+  module: NASB
+  primaryLabel: prayer
+  ref: Ps.33.20-Ps.33.22
+- id: ps-89-14
+  labels:
+  - justice
+  - righteousness
+  - love
+  module: NASB
+  note: <p>Rättfärdighet och rätt är <b>grunden</b> för hans tron.</p>
+  primaryLabel: righteousness
+  ref: Ps.89.14
+- id: mic-6-8
+  labels:
+  - justice
+  module: NASB
+  note: <ul><li>öva rätt</li><li>älska nåd</li><li>vandra ödmjukt med din Gud</li></ul>
+  ref: Mic.6.8
+- id: amos-5-24
+  labels:
+  - justice
+  module: NASB
+  ref: Amos.5.24
+- id: isa-40-31
+  labels:
+  - promises
+  module: NASB
+  ref: Isa.40.31
+- id: john-3-16
+  labels:
+  - love
+  module: NASB
+  note: <p>Hela evangeliet i en enda vers.</p>
+  ref: John.3.16
+- id: rom-5-8
+  labels:
+  - love
+  module: NASB
+  ref: Rom.5.8
+- id: 1john-4-8
+  labels:
+  - love
+  - character
+  module: NASB
+  note: '<p><b>Gud är kärlek</b>: inte bara att han älskar, utan att kärleken är hans väsen.</p>'
+  primaryLabel: love
+  ref: 1John.4.8
+- id: phil-4-6
+  labels:
+  - prayer
+  - promises
+  module: NASB
+  primaryLabel: prayer
+  ref: Phil.4.6-Phil.4.7
+- id: matt-13-3
+  labels:
+  - sower
+  module: NASB
+  note: '<p>Fyra slags jordmån: <i>vägen, stenig mark, törnen, god jord</i>.</p>'
+  ref: Matt.13.3-Matt.13.9
+- id: matt-13-18
+  labels:
+  - sower
+  module: NASB
+  note: '<p>Jesus förklarar liknelsen: sädet är <b>ordet om riket</b>.</p>'
+  ref: Matt.13.18-Matt.13.23
+- id: luke-8-11
+  labels:
+  - sower
+  module: NASB
+  note: '<p>Lukas tillägger: de bär frukt <i>med uthållighet</i>.</p>'
+  ref: Luke.8.11-Luke.8.15
+labels:
+- color: '#FB8C00'
+  favourite: true
+  id: character
+  name: Guds karaktär
+- color: '#E91E63'
+  favourite: true
+  id: love
+  name: Kärlek
+- color: '#3F51B5'
+  id: justice
+  name: Rättvisa
+- color: '#43A047'
+  id: righteousness
+  name: Rättfärdighet
+- color: '#8E24AA'
+  id: knowing
+  name: Att känna Gud
+- color: '#00ACC1'
+  id: promises
+  name: Löften
+- color: '#FDD835'
+  id: prayer
+  name: Bön
+- color: '#6D4C41'
+  id: sermon
+  name: 'Predikan: Psaltaren 33'
+- color: '#7CB342'
+  favourite: true
+  id: sower
+  name: Liknelsen om sådden
+studypads:
+- entries:
+  - text: <h3>Liknelsen om sådden</h3> <p>En studie av Matteus 13, Markus 4 och Lukas 8. <b>Fråga:</b> vilken sorts jordmån är jag i dag?</p>
+  - bookmark: matt-13-3
+  - text: <p>Samma säd faller på all slags jord. Skillnaden är <i>inte sädet</i> utan marken som tar emot det.</p>
+  - bookmark: matt-13-18
+  - text: <p><b>Fyra svar på ordet:</b></p> <ol><li>Det rycks bort innan det blivit förstått.</li> <li>Det tas emot med glädje, men saknar rot.</li> <li>Det kvävs av bekymmer och rikedomens svek.</li> <li>Det hörs, förstås och <b>bär frukt</b>.</li></ol>
+  - bookmark: luke-8-11
+  - text: '<p>Till smågruppen: dela ett "törne" som tränger undan ordet i din vecka.</p>'
+  label: sower
+workspaces:
+- name: Guds karaktär
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Jer.9.23
+- name: Predikan över Psaltaren 33
+  textDisplaySettings:
+    expandXrefs: true
+    showXrefs: true
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Ps.33.6
+    weight: 1.2
+  - category: COMMENTARY
+    document: TSK
+    key: Ps.33.6
+- name: Bibelkartor
+  windows:
+  - category: MAPS
+    document: KretzmannMaps
+    key: Palestine
+- name: Studium av grekiska ord
+  textDisplaySettings:
+    strongsMode: 2
+  windows:
+  - category: BIBLE
+    document: KJV
+    key: John.2.23
+  - category: BIBLE
+    document: BSB
+    key: John.2.23
+  - category: DICTIONARY
+    document: StrongsRealGreek
+    key: 03957
+    weight: 0.8
+- name: Liknelsen om sådden
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Matt.13.3
+  - category: STUDYPAD
+    label: sower
+    weight: 1.3
+- name: Hebreiska och arabiska
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Ps.23.1
+  - category: BIBLE
+    document: OSHB
+    key: Ps.23.1
+  - category: BIBLE
+    document: AraSVD
+    key: Ps.23.1
+- name: Johannesevangeliet
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: John.1.1
+  - category: COMMENTARY
+    document: MHC
+    key: John.1.1
+- name: Daglig läsning
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Ps.89.14

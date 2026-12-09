@@ -1,0 +1,14 @@
+# Marketing captions, German (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: Markieren mit eigenen Kategorien
+  formatted-note: Notizen mit echter Formatierung
+  label-assign: Verse mit Kategorien ordnen
+  crossrefs: Querverweisen folgen
+  map: Karten und Kommentar vereint
+  strongs-parallel: Grundsprache auf einen Blick
+  studypad: Lernen mit Studienmappen
+  book-chooser: Jedes Bibelbuch mit einem Tipp
+  rtl-parallel: Viele Schriften nebeneinander
+  night-split: Dunkelmodus für nächtliches Lesen
+  workspaces: Arbeitsbereiche für jedes Studium
+  search: Alle Bibeln durchsuchen

@@ -1,0 +1,186 @@
+# Demo content (ro) for the AndBible 6.0 store screenshots.
+# Every workspace is one screenshot scene (see ../../shots.yaml, field `workspace`).
+# Modules: see ../modules.yaml (en). All are freely installable from the app's own repositories.
+labels:
+  - id: character
+    name: "Caracterul lui Dumnezeu"
+    color: "#FB8C00"
+    favourite: true
+  - id: love
+    name: "Dragoste"
+    color: "#E91E63"
+    favourite: true
+  - id: justice
+    name: "Dreptate"
+    color: "#3F51B5"
+  - id: righteousness
+    name: "Neprihănire"
+    color: "#43A047"
+  - id: knowing
+    name: "Cunoașterea lui Dumnezeu"
+    color: "#8E24AA"
+  - id: promises
+    name: "Promisiuni"
+    color: "#00ACC1"
+  - id: prayer
+    name: "Rugăciune"
+    color: "#FDD835"
+  - id: sermon
+    name: "Predică: Psalmul 33"
+    color: "#6D4C41"
+  - id: sower
+    name: "Pilda semănătorului"
+    color: "#7CB342"
+    favourite: true
+bookmarks:
+  - id: jer-9-23
+    module: NASB
+    ref: "Jer.9.23-Jer.9.24"
+    labels: [character, knowing]
+    primaryLabel: character
+    note: >-
+      <p>Acest pasaj descrie caracterul lui Dumnezeu prin <i>trei însușiri esențiale</i>:</p>
+      <ol><li><b>Bunătatea</b></li><li><b>Judecata</b></li><li><b>Dreptatea</b></li></ol>
+      <p>Dacă fiecare dintre ele are <i>aceeași valoare</i>, atunci dreptatea lui Dumnezeu este la fel de importantă ca dragostea Lui.
+      Lauda în înțelepciune, putere sau bogăție este înlocuită de <b>cunoașterea Lui</b>.</p>
+  - id: jer-9-24-love
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [love]
+    note: "<p>Ebraică <i>chesed</i>: credincioșie față de legământ, dragoste statornică care nu renunță.</p>"
+  - id: jer-9-24-justice
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [justice, righteousness]
+    primaryLabel: justice
+    note: "<p>Compară cu <b>Mic 6:8</b> și <b>Ps 89:14</b>.</p>"
+  - id: jer-9-25
+    module: NASB
+    ref: "Jer.9.25"
+    labels: [promises]
+  - id: ps-33-6
+    module: NASB
+    ref: "Ps.33.6"
+    labels: [sermon]
+    note: "<p>Crearea prin <b>cuvântul</b> Lui: compară cu Gen 1:3 și Ioan 1:1-3.</p>"
+  - id: ps-33-18
+    module: NASB
+    ref: "Ps.33.18"
+    labels: [sermon, promises]
+    primaryLabel: sermon
+    note: "<p>Ochiul DOMNULUI este peste cei care <i>nădăjduiesc în bunătatea Lui</i>.</p>"
+  - id: ps-33-20
+    module: NASB
+    ref: "Ps.33.20-Ps.33.22"
+    labels: [prayer, sermon]
+    primaryLabel: prayer
+  - id: ps-89-14
+    module: NASB
+    ref: "Ps.89.14"
+    labels: [justice, righteousness, love]
+    primaryLabel: righteousness
+    note: "<p>Dreptatea și judecata sunt <b>temelia</b> tronului Lui.</p>"
+  - id: mic-6-8
+    module: NASB
+    ref: "Mic.6.8"
+    labels: [justice]
+    note: "<ul><li>să faci dreptate</li><li>să iubești bunătatea</li><li>să umbli smerit cu Dumnezeul tău</li></ul>"
+  - id: amos-5-24
+    module: NASB
+    ref: "Amos.5.24"
+    labels: [justice]
+  - id: isa-40-31
+    module: NASB
+    ref: "Isa.40.31"
+    labels: [promises]
+  - id: john-3-16
+    module: NASB
+    ref: "John.3.16"
+    labels: [love]
+    note: "<p>Toată Evanghelia într-un singur verset.</p>"
+  - id: rom-5-8
+    module: NASB
+    ref: "Rom.5.8"
+    labels: [love]
+  - id: 1john-4-8
+    module: NASB
+    ref: "1John.4.8"
+    labels: [love, character]
+    primaryLabel: love
+    note: "<p><b>Dumnezeu este dragoste</b>: nu doar că iubește, ci că dragostea este firea Lui.</p>"
+  - id: phil-4-6
+    module: NASB
+    ref: "Phil.4.6-Phil.4.7"
+    labels: [prayer, promises]
+    primaryLabel: prayer
+  - id: matt-13-3
+    module: NASB
+    ref: "Matt.13.3-Matt.13.9"
+    labels: [sower]
+    note: "<p>Patru feluri de pământ: <i>drumul, locurile stâncoase, spinii, pământul bun</i>.</p>"
+  - id: matt-13-18
+    module: NASB
+    ref: "Matt.13.18-Matt.13.23"
+    labels: [sower]
+    note: "<p>Isus explică pilda: sămânța este <b>cuvântul Împărăției</b>.</p>"
+  - id: luke-8-11
+    module: NASB
+    ref: "Luke.8.11-Luke.8.15"
+    labels: [sower]
+    note: "<p>Luca adaugă: ei aduc roade <i>prin răbdare</i>.</p>"
+studypads:
+  - label: sower
+    entries:
+      - text: >-
+          <h3>Pilda semănătorului</h3>
+          <p>Un studiu al capitolelor Matei 13, Marcu 4 și Luca 8. <b>Întrebare:</b> ce fel de pământ sunt astăzi?</p>
+      - bookmark: matt-13-3
+      - text: >-
+          <p>Aceeași sămânță cade pe orice fel de pământ. Diferența <i>nu e sămânța</i>, ci pământul care o primește.</p>
+      - bookmark: matt-13-18
+      - text: >-
+          <p><b>Patru reacții față de cuvânt:</b></p>
+          <ol><li>Este luat înainte de a fi înțeles.</li>
+          <li>Este primit cu bucurie, dar nu prinde rădăcini.</li>
+          <li>Este înăbușit de griji și de înșelăciunea bogăției.</li>
+          <li>Este auzit, înțeles și <b>aduce roade</b>.</li></ol>
+      - bookmark: luke-8-11
+      - text: "<p>Pentru grupa mică: împărtășește un „spin\" care îneacă cuvântul în săptămâna ta.</p>"
+workspaces:
+  - name: "Caracterul lui Dumnezeu"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Jer.9.23"}
+  - name: "Predică la Psalmul 33"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.33.6", weight: 1.2}
+      - {document: TSK, category: COMMENTARY, key: "Ps.33.6"}
+    textDisplaySettings:
+      showXrefs: true
+      expandXrefs: true
+  - name: "Hărți biblice"
+    windows:
+      - {document: KretzmannMaps, category: MAPS, key: "Palestine"}
+  - name: "Studiu de cuvinte grecești"
+    windows:
+      - {document: KJV, category: BIBLE, key: "John.2.23"}
+      - {document: BSB, category: BIBLE, key: "John.2.23"}
+      - {document: StrongsRealGreek, category: DICTIONARY, key: "03957", weight: 0.8}
+    textDisplaySettings:
+      strongsMode: 2
+  - name: "Pilda semănătorului"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Matt.13.3"}
+      - {category: STUDYPAD, label: sower, weight: 1.3}
+  - name: "Ebraică și arabă"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.23.1"}
+      - {document: OSHB, category: BIBLE, key: "Ps.23.1"}
+      - {document: AraSVD, category: BIBLE, key: "Ps.23.1"}
+  - name: "Evanghelia după Ioan"
+    windows:
+      - {document: NASB, category: BIBLE, key: "John.1.1"}
+      - {document: MHC, category: COMMENTARY, key: "John.1.1"}
+  - name: "Citire zilnică"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.89.14"}
+search_query: "dragoste"

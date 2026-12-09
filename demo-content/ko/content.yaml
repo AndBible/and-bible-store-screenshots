@@ -1,0 +1,148 @@
+# ko demo content for the AndBible 6.0 store screenshots (translation of ../en/content.yaml).
+search_query: 사랑
+labels:
+- {id: character, name: 하나님의 성품, color: '#FB8C00', favourite: true}
+- {id: love, name: 사랑, color: '#E91E63', favourite: true}
+- {id: justice, name: 공의, color: '#3F51B5'}
+- {id: righteousness, name: 의, color: '#43A047'}
+- {id: knowing, name: 하나님을 앎, color: '#8E24AA'}
+- {id: promises, name: 약속, color: '#00ACC1'}
+- {id: prayer, name: 기도, color: '#FDD835'}
+- {id: sermon, name: '설교: 시편 33편', color: '#6D4C41'}
+- {id: sower, name: 씨 뿌리는 자의 비유, color: '#7CB342', favourite: true}
+bookmarks:
+- id: jer-9-23
+  module: NASB
+  ref: Jer.9.23-Jer.9.24
+  labels: [character, knowing]
+  primaryLabel: character
+  note: <p>이 본문은 하나님의 성품을 <i>세 가지 본질적인 속성</i>으로 설명합니다.</p><ol><li><b>인애</b></li><li><b>공의</b></li><li><b>의</b></li></ol><p>이 속성들이 각각 <i>똑같이 귀하다면</i> 하나님의 공의는 그분의 사랑만큼 중요합니다. 지혜나 용맹이나 부를 자랑하는 것은 <b>그분을 아는 것</b>으로 대체됩니다.</p>
+- id: jer-9-24-love
+  module: NASB
+  ref: Jer.9.24
+  labels: [love]
+  note: '<p>히브리어 <i>헤세드</i>: 언약에 대한 신실함, 놓지 않는 변함없는 사랑.</p>'
+- id: jer-9-24-justice
+  module: NASB
+  ref: Jer.9.24
+  labels: [justice, righteousness]
+  primaryLabel: justice
+  note: <p><b>미 6:8</b>과 <b>시 89:14</b>을 비교해 보세요.</p>
+- id: jer-9-25
+  module: NASB
+  ref: Jer.9.25
+  labels: [promises]
+- id: ps-33-6
+  module: NASB
+  ref: Ps.33.6
+  labels: [sermon]
+  note: '<p>그분의 <b>말씀</b>으로 이루어진 창조: 창 1:3과 요 1:1-3을 비교해 보세요.</p>'
+- id: ps-33-18
+  module: NASB
+  ref: Ps.33.18
+  labels: [sermon, promises]
+  primaryLabel: sermon
+  note: <p>여호와의 눈은 <i>그분의 인애를 바라는 자</i>를 살피십니다.</p>
+- id: ps-33-20
+  module: NASB
+  ref: Ps.33.20-Ps.33.22
+  labels: [prayer, sermon]
+  primaryLabel: prayer
+- id: ps-89-14
+  module: NASB
+  ref: Ps.89.14
+  labels: [justice, righteousness, love]
+  primaryLabel: righteousness
+  note: <p>의와 공평은 그분의 보좌의 <b>기초</b>입니다.</p>
+- id: mic-6-8
+  module: NASB
+  ref: Mic.6.8
+  labels: [justice]
+  note: <ul><li>공의를 행하며</li><li>인자를 사랑하며</li><li>겸손히 네 하나님과 함께 행하는 것</li></ul>
+- id: amos-5-24
+  module: NASB
+  ref: Amos.5.24
+  labels: [justice]
+- id: isa-40-31
+  module: NASB
+  ref: Isa.40.31
+  labels: [promises]
+- id: john-3-16
+  module: NASB
+  ref: John.3.16
+  labels: [love]
+  note: <p>복음 전체가 한 구절에 담겨 있습니다.</p>
+- id: rom-5-8
+  module: NASB
+  ref: Rom.5.8
+  labels: [love]
+- id: 1john-4-8
+  module: NASB
+  ref: 1John.4.8
+  labels: [love, character]
+  primaryLabel: love
+  note: '<p><b>하나님은 사랑이시라</b>: 사랑하신다는 것을 넘어 사랑이 그분의 본성이라는 뜻입니다.</p>'
+- id: phil-4-6
+  module: NASB
+  ref: Phil.4.6-Phil.4.7
+  labels: [prayer, promises]
+  primaryLabel: prayer
+- id: matt-13-3
+  module: NASB
+  ref: Matt.13.3-Matt.13.9
+  labels: [sower]
+  note: '<p>네 가지 토양: <i>길가, 돌밭, 가시떨기, 좋은 땅</i>.</p>'
+- id: matt-13-18
+  module: NASB
+  ref: Matt.13.18-Matt.13.23
+  labels: [sower]
+  note: '<p>예수님이 비유를 설명하십니다: 씨는 <b>천국 말씀</b>입니다.</p>'
+- id: luke-8-11
+  module: NASB
+  ref: Luke.8.11-Luke.8.15
+  labels: [sower]
+  note: '<p>누가는 덧붙입니다: 그들은 <i>인내로</i> 열매를 맺습니다.</p>'
+studypads:
+- label: sower
+  entries:
+  - {text: '<h3>씨 뿌리는 자의 비유</h3><p>마태복음 13장, 마가복음 4장, 누가복음 8장 연구. <b>질문:</b> 오늘 나는 어떤 토양인가?</p>'}
+  - {bookmark: matt-13-3}
+  - {text: <p>같은 씨가 모든 토양에 떨어집니다. 차이는 <i>씨가 아니라</i> 그것을 받는 땅에 있습니다.</p>}
+  - {bookmark: matt-13-18}
+  - {text: '<p><b>말씀에 대한 네 가지 반응:</b></p><ol><li>깨닫기도 전에 빼앗깁니다.</li><li>기쁨으로 받지만 뿌리가 없습니다.</li><li>염려와 재물의 유혹에 막힙니다.</li><li>듣고 깨달아 <b>열매를 맺습니다</b>.</li></ol>'}
+  - {bookmark: luke-8-11}
+  - {text: '<p>소그룹을 위해: 이번 주에 말씀을 막는 "가시" 하나를 나눠 보세요.</p>'}
+workspaces:
+- name: 하나님의 성품
+  windows:
+  - {document: NASB, category: BIBLE, key: Jer.9.23}
+- name: 시편 33편 설교
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.33.6, weight: 1.2}
+  - {document: TSK, category: COMMENTARY, key: Ps.33.6}
+  textDisplaySettings: {showXrefs: true, expandXrefs: true}
+- name: 성경 지도
+  windows:
+  - {document: KretzmannMaps, category: MAPS, key: Palestine}
+- name: 헬라어 단어 연구
+  windows:
+  - {document: KJV, category: BIBLE, key: John.2.23}
+  - {document: BSB, category: BIBLE, key: John.2.23}
+  - {document: StrongsRealGreek, category: DICTIONARY, key: 03957, weight: 0.8}
+  textDisplaySettings: {strongsMode: 2}
+- name: 씨 뿌리는 자의 비유
+  windows:
+  - {document: NASB, category: BIBLE, key: Matt.13.3}
+  - {category: STUDYPAD, label: sower, weight: 1.3}
+- name: 히브리어와 아랍어
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.23.1}
+  - {document: OSHB, category: BIBLE, key: Ps.23.1}
+  - {document: AraSVD, category: BIBLE, key: Ps.23.1}
+- name: 요한복음
+  windows:
+  - {document: NASB, category: BIBLE, key: John.1.1}
+  - {document: MHC, category: COMMENTARY, key: John.1.1}
+- name: 매일 읽기
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.89.14}

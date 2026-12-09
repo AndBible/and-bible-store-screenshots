@@ -1,0 +1,186 @@
+# Demo content (translated from English) for the AndBible 6.0 store screenshots.
+# Every workspace is one screenshot scene (see ../../shots.yaml, field `workspace`).
+# Modules: see ../modules.yaml (en). All are freely installable from the app's own repositories.
+labels:
+  - id: character
+    name: "परमेश्वर का चरित्र"
+    color: "#FB8C00"
+    favourite: true
+  - id: love
+    name: "प्रेम"
+    color: "#E91E63"
+    favourite: true
+  - id: justice
+    name: "न्याय"
+    color: "#3F51B5"
+  - id: righteousness
+    name: "धार्मिकता"
+    color: "#43A047"
+  - id: knowing
+    name: "परमेश्वर को जानना"
+    color: "#8E24AA"
+  - id: promises
+    name: "प्रतिज्ञाएँ"
+    color: "#00ACC1"
+  - id: prayer
+    name: "प्रार्थना"
+    color: "#FDD835"
+  - id: sermon
+    name: "उपदेश: भजन 33"
+    color: "#6D4C41"
+  - id: sower
+    name: "बोनेवाले का दृष्टांत"
+    color: "#7CB342"
+    favourite: true
+bookmarks:
+  - id: jer-9-23
+    module: NASB
+    ref: "Jer.9.23-Jer.9.24"
+    labels: [character, knowing]
+    primaryLabel: character
+    note: >-
+      <p>यह अंश परमेश्वर के चरित्र को <i>तीन मूल गुणों</i> में बताता है:</p>
+      <ol><li><b>करुणामय प्रेम</b></li><li><b>न्याय</b></li><li><b>धार्मिकता</b></li></ol>
+      <p>यदि इनमें से हर एक का <i>समान मूल्य</i> है, तो परमेश्वर का न्याय उसके प्रेम जितना ही महत्वपूर्ण है।
+      बुद्धि, शक्ति या धन पर घमंड करने की जगह <b>उसे जानना</b> आ जाता है।</p>
+  - id: jer-9-24-love
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [love]
+    note: "<p>इब्रानी <i>चेसेद</i>: वाचा की निष्ठा, अटल प्रेम जो कभी साथ नहीं छोड़ता।</p>"
+  - id: jer-9-24-justice
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [justice, righteousness]
+    primaryLabel: justice
+    note: "<p>तुलना करें <b>मीका 6:8</b> और <b>भजन 89:14</b>।</p>"
+  - id: jer-9-25
+    module: NASB
+    ref: "Jer.9.25"
+    labels: [promises]
+  - id: ps-33-6
+    module: NASB
+    ref: "Ps.33.6"
+    labels: [sermon]
+    note: "<p>उसके <b>वचन</b> से सृष्टि: तुलना करें उत्पत्ति 1:3 और यूहन्ना 1:1-3।</p>"
+  - id: ps-33-18
+    module: NASB
+    ref: "Ps.33.18"
+    labels: [sermon, promises]
+    primaryLabel: sermon
+    note: "<p>यहोवा की दृष्टि उन पर है जो <i>उसकी करुणा की आशा रखते हैं</i>।</p>"
+  - id: ps-33-20
+    module: NASB
+    ref: "Ps.33.20-Ps.33.22"
+    labels: [prayer, sermon]
+    primaryLabel: prayer
+  - id: ps-89-14
+    module: NASB
+    ref: "Ps.89.14"
+    labels: [justice, righteousness, love]
+    primaryLabel: righteousness
+    note: "<p>धर्म और न्याय उसके सिंहासन की <b>नींव</b> हैं।</p>"
+  - id: mic-6-8
+    module: NASB
+    ref: "Mic.6.8"
+    labels: [justice]
+    note: "<ul><li>न्याय करना</li><li>कृपा से प्रीति रखना</li><li>अपने परमेश्वर के साथ नम्रता से चलना</li></ul>"
+  - id: amos-5-24
+    module: NASB
+    ref: "Amos.5.24"
+    labels: [justice]
+  - id: isa-40-31
+    module: NASB
+    ref: "Isa.40.31"
+    labels: [promises]
+  - id: john-3-16
+    module: NASB
+    ref: "John.3.16"
+    labels: [love]
+    note: "<p>पूरा सुसमाचार एक ही पद में।</p>"
+  - id: rom-5-8
+    module: NASB
+    ref: "Rom.5.8"
+    labels: [love]
+  - id: 1john-4-8
+    module: NASB
+    ref: "1John.4.8"
+    labels: [love, character]
+    primaryLabel: love
+    note: "<p><b>परमेश्वर प्रेम है</b>: केवल यह नहीं कि वह प्रेम करता है, बल्कि प्रेम ही उसका स्वभाव है।</p>"
+  - id: phil-4-6
+    module: NASB
+    ref: "Phil.4.6-Phil.4.7"
+    labels: [prayer, promises]
+    primaryLabel: prayer
+  - id: matt-13-3
+    module: NASB
+    ref: "Matt.13.3-Matt.13.9"
+    labels: [sower]
+    note: "<p>चार प्रकार की भूमि: <i>मार्ग, पथरीली भूमि, झाड़ियाँ, अच्छी भूमि</i>।</p>"
+  - id: matt-13-18
+    module: NASB
+    ref: "Matt.13.18-Matt.13.23"
+    labels: [sower]
+    note: "<p>यीशु दृष्टांत समझाता है: बीज <b>राज्य का वचन</b> है।</p>"
+  - id: luke-8-11
+    module: NASB
+    ref: "Luke.8.11-Luke.8.15"
+    labels: [sower]
+    note: "<p>लूका जोड़ता है: वे <i>धीरज के साथ</i> फल लाते हैं।</p>"
+studypads:
+  - label: sower
+    entries:
+      - text: >-
+          <h3>बोनेवाले का दृष्टांत</h3>
+          <p>मत्ती 13, मरकुस 4 और लूका 8 का अध्ययन। <b>प्रश्न:</b> आज मैं किस प्रकार की भूमि हूँ?</p>
+      - bookmark: matt-13-3
+      - text: >-
+          <p>वही बीज हर प्रकार की भूमि पर गिरता है। अंतर <i>बीज में नहीं</i>, बल्कि उसे ग्रहण करनेवाली भूमि में है।</p>
+      - bookmark: matt-13-18
+      - text: >-
+          <p><b>वचन के प्रति चार प्रतिक्रियाएँ:</b></p>
+          <ol><li>समझने से पहले ही वह छीन लिया जाता है।</li>
+          <li>वह आनंद से ग्रहण होता है, पर जड़ नहीं पकड़ता।</li>
+          <li>चिंताएँ और धन का धोखा उसे दबा देते हैं।</li>
+          <li>वह सुना जाता है, समझा जाता है और <b>फल लाता है</b>।</li></ol>
+      - bookmark: luke-8-11
+      - text: "<p>छोटे समूह के लिए: अपने सप्ताह का एक \"काँटा\" साझा करें जो वचन को दबा देता है।</p>"
+workspaces:
+  - name: "परमेश्वर का चरित्र"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Jer.9.23"}
+  - name: "भजन 33 का उपदेश"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.33.6", weight: 1.2}
+      - {document: TSK, category: COMMENTARY, key: "Ps.33.6"}
+    textDisplaySettings:
+      showXrefs: true
+      expandXrefs: true
+  - name: "बाइबल के नक्शे"
+    windows:
+      - {document: KretzmannMaps, category: MAPS, key: "Palestine"}
+  - name: "यूनानी शब्द अध्ययन"
+    windows:
+      - {document: KJV, category: BIBLE, key: "John.2.23"}
+      - {document: BSB, category: BIBLE, key: "John.2.23"}
+      - {document: StrongsRealGreek, category: DICTIONARY, key: "03957", weight: 0.8}
+    textDisplaySettings:
+      strongsMode: 2
+  - name: "बोनेवाले का दृष्टांत"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Matt.13.3"}
+      - {category: STUDYPAD, label: sower, weight: 1.3}
+  - name: "इब्रानी और अरबी"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.23.1"}
+      - {document: OSHB, category: BIBLE, key: "Ps.23.1"}
+      - {document: AraSVD, category: BIBLE, key: "Ps.23.1"}
+  - name: "यूहन्ना का सुसमाचार"
+    windows:
+      - {document: NASB, category: BIBLE, key: "John.1.1"}
+      - {document: MHC, category: COMMENTARY, key: "John.1.1"}
+  - name: "दैनिक पठन"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.89.14"}
+search_query: "प्रेम"

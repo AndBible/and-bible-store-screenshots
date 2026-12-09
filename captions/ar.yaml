@@ -1,0 +1,14 @@
+# Marketing captions, ar (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: "ميّز النصوص بتسمياتك الخاصة"
+  formatted-note: "ملاحظات بتنسيق حقيقي"
+  label-assign: "نظّم الآيات بالتسميات"
+  crossrefs: "تتبّع المراجع المتقاطعة"
+  map: "الخرائط والتفسير معًا"
+  strongs-parallel: "اللغات الأصلية بين يديك"
+  studypad: "ادرس مع StudyPad"
+  book-chooser: "أي سفر بنقرة واحدة"
+  rtl-parallel: "لغات وخطوط عديدة جنبًا إلى جنب"
+  night-split: "الوضع الليلي للقراءة ليلًا"
+  workspaces: "مساحة عمل لكل دراسة"
+  search: "ابحث في كل كتبك المقدسة"

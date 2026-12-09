@@ -1,0 +1,148 @@
+# fi demo content for the AndBible 6.0 store screenshots (translation of ../en/content.yaml).
+search_query: rakkaus
+labels:
+- {id: character, name: Jumalan luonne, color: '#FB8C00', favourite: true}
+- {id: love, name: Rakkaus, color: '#E91E63', favourite: true}
+- {id: justice, name: Oikeudenmukaisuus, color: '#3F51B5'}
+- {id: righteousness, name: Vanhurskaus, color: '#43A047'}
+- {id: knowing, name: Jumalan tunteminen, color: '#8E24AA'}
+- {id: promises, name: Lupaukset, color: '#00ACC1'}
+- {id: prayer, name: Rukous, color: '#FDD835'}
+- {id: sermon, name: 'Saarna: Psalmi 33', color: '#6D4C41'}
+- {id: sower, name: Kylväjävertaus, color: '#7CB342', favourite: true}
+bookmarks:
+- id: jer-9-23
+  module: NASB
+  ref: Jer.9.23-Jer.9.24
+  labels: [character, knowing]
+  primaryLabel: character
+  note: <p>Tämä kohta kuvaa Jumalan luonnetta <i>kolmen olennaisen ominaisuuden</i> kautta:</p><ol><li><b>Armollinen rakkaus</b></li><li><b>Oikeudenmukaisuus</b></li><li><b>Vanhurskaus</b></li></ol><p>Jos jokainen näistä on <i>yhtä arvokas</i>, Jumalan oikeudenmukaisuus on yhtä tärkeää kuin Hänen rakkautensa. Kerskaaminen viisaudesta, voimasta tai rikkaudesta korvautuu <b>Hänen tuntemisellaan</b>.</p>
+- id: jer-9-24-love
+  module: NASB
+  ref: Jer.9.24
+  labels: [love]
+  note: '<p>Heprean <i>chesed</i>: liittouskollisuus, horjumaton rakkaus, joka ei päästä irti.</p>'
+- id: jer-9-24-justice
+  module: NASB
+  ref: Jer.9.24
+  labels: [justice, righteousness]
+  primaryLabel: justice
+  note: <p>Vertaa <b>Miika 6:8</b> ja <b>Ps. 89:14</b>.</p>
+- id: jer-9-25
+  module: NASB
+  ref: Jer.9.25
+  labels: [promises]
+- id: ps-33-6
+  module: NASB
+  ref: Ps.33.6
+  labels: [sermon]
+  note: '<p>Luominen Hänen <b>sanallaan</b>: vertaa 1. Moos. 1:3 ja Joh. 1:1-3.</p>'
+- id: ps-33-18
+  module: NASB
+  ref: Ps.33.18
+  labels: [sermon, promises]
+  primaryLabel: sermon
+  note: <p>Herran silmä valvoo niitä, jotka <i>panevat toivonsa Hänen armoonsa</i>.</p>
+- id: ps-33-20
+  module: NASB
+  ref: Ps.33.20-Ps.33.22
+  labels: [prayer, sermon]
+  primaryLabel: prayer
+- id: ps-89-14
+  module: NASB
+  ref: Ps.89.14
+  labels: [justice, righteousness, love]
+  primaryLabel: righteousness
+  note: <p>Vanhurskaus ja oikeus ovat Hänen valtaistuimensa <b>perustus</b>.</p>
+- id: mic-6-8
+  module: NASB
+  ref: Mic.6.8
+  labels: [justice]
+  note: <ul><li>tee oikeutta</li><li>rakasta armeliaisuutta</li><li>vaella nöyrästi Jumalasi edessä</li></ul>
+- id: amos-5-24
+  module: NASB
+  ref: Amos.5.24
+  labels: [justice]
+- id: isa-40-31
+  module: NASB
+  ref: Isa.40.31
+  labels: [promises]
+- id: john-3-16
+  module: NASB
+  ref: John.3.16
+  labels: [love]
+  note: <p>Koko evankeliumi yhdessä jakeessa.</p>
+- id: rom-5-8
+  module: NASB
+  ref: Rom.5.8
+  labels: [love]
+- id: 1john-4-8
+  module: NASB
+  ref: 1John.4.8
+  labels: [love, character]
+  primaryLabel: love
+  note: '<p><b>Jumala on rakkaus</b>: ei vain niin, että Hän rakastaa, vaan että rakkaus on Hänen olemuksensa.</p>'
+- id: phil-4-6
+  module: NASB
+  ref: Phil.4.6-Phil.4.7
+  labels: [prayer, promises]
+  primaryLabel: prayer
+- id: matt-13-3
+  module: NASB
+  ref: Matt.13.3-Matt.13.9
+  labels: [sower]
+  note: '<p>Neljä maalajia: <i>tien vieri, kallioinen maa, orjantappurat, hyvä maa</i>.</p>'
+- id: matt-13-18
+  module: NASB
+  ref: Matt.13.18-Matt.13.23
+  labels: [sower]
+  note: '<p>Jeesus selittää vertauksen: siemen on <b>valtakunnan sana</b>.</p>'
+- id: luke-8-11
+  module: NASB
+  ref: Luke.8.11-Luke.8.15
+  labels: [sower]
+  note: '<p>Luukas lisää: ne tuottavat hedelmää <i>kestävyydellä</i>.</p>'
+studypads:
+- label: sower
+  entries:
+  - {text: '<h3>Kylväjävertaus</h3><p>Tutkielma Matt. 13, Mark. 4 ja Luuk. 8. <b>Kysymys:</b> millainen maa minä olen tänään?</p>'}
+  - {bookmark: matt-13-3}
+  - {text: '<p>Sama siemen putoaa jokaiseen maahan. Ero ei ole <i>siemenessä</i> vaan maassa, joka sen vastaanottaa.</p>'}
+  - {bookmark: matt-13-18}
+  - {text: '<p><b>Neljä vastausta sanaan:</b></p><ol><li>Se temmataan pois ennen kuin se ymmärretään.</li><li>Se otetaan ilolla vastaan, mutta sillä ei ole juurta.</li><li>Huolet ja rikkauden petollisuus tukahduttavat sen.</li><li>Se kuullaan, ymmärretään ja se <b>kantaa hedelmää</b>.</li></ol>'}
+  - {bookmark: luke-8-11}
+  - {text: '<p>Pienryhmälle: jaa yksi "orjantappura", joka tukahduttaa sanan viikossasi.</p>'}
+workspaces:
+- name: Jumalan luonne
+  windows:
+  - {document: NASB, category: BIBLE, key: Jer.9.23}
+- name: Psalmin 33 saarna
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.33.6, weight: 1.2}
+  - {document: TSK, category: COMMENTARY, key: Ps.33.6}
+  textDisplaySettings: {showXrefs: true, expandXrefs: true}
+- name: Raamatun kartat
+  windows:
+  - {document: KretzmannMaps, category: MAPS, key: Palestine}
+- name: Kreikan sanatutkimus
+  windows:
+  - {document: KJV, category: BIBLE, key: John.2.23}
+  - {document: BSB, category: BIBLE, key: John.2.23}
+  - {document: StrongsRealGreek, category: DICTIONARY, key: 03957, weight: 0.8}
+  textDisplaySettings: {strongsMode: 2}
+- name: Kylväjävertaus
+  windows:
+  - {document: NASB, category: BIBLE, key: Matt.13.3}
+  - {category: STUDYPAD, label: sower, weight: 1.3}
+- name: Heprea ja arabia
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.23.1}
+  - {document: OSHB, category: BIBLE, key: Ps.23.1}
+  - {document: AraSVD, category: BIBLE, key: Ps.23.1}
+- name: Johanneksen evankeliumi
+  windows:
+  - {document: NASB, category: BIBLE, key: John.1.1}
+  - {document: MHC, category: COMMENTARY, key: John.1.1}
+- name: Päivittäinen lukeminen
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.89.14}

@@ -1,0 +1,148 @@
+# ar demo content for the AndBible 6.0 store screenshots (translation of ../en/content.yaml).
+search_query: محبة
+labels:
+- {id: character, name: صفات الله, color: '#FB8C00', favourite: true}
+- {id: love, name: المحبة, color: '#E91E63', favourite: true}
+- {id: justice, name: العدل, color: '#3F51B5'}
+- {id: righteousness, name: البر, color: '#43A047'}
+- {id: knowing, name: معرفة الله, color: '#8E24AA'}
+- {id: promises, name: المواعيد, color: '#00ACC1'}
+- {id: prayer, name: الصلاة, color: '#FDD835'}
+- {id: sermon, name: 'عظة: مزمور 33', color: '#6D4C41'}
+- {id: sower, name: مثل الزارع, color: '#7CB342', favourite: true}
+bookmarks:
+- id: jer-9-23
+  module: NASB
+  ref: Jer.9.23-Jer.9.24
+  labels: [character, knowing]
+  primaryLabel: character
+  note: <p>يصف هذا المقطع صفات الله في <i>ثلاث صفات أساسية</i>:</p><ol><li><b>المحبة الثابتة</b></li><li><b>العدل</b></li><li><b>البر</b></li></ol><p>إن كانت كل واحدة منها <i>متساوية في القيمة</i>، فعدل الله لا يقل أهمية عن محبته. والافتخار بالحكمة أو القوة أو الغنى يحل محله <b>معرفته</b>.</p>
+- id: jer-9-24-love
+  module: NASB
+  ref: Jer.9.24
+  labels: [love]
+  note: '<p>بالعبرية <i>chesed</i>: الوفاء بالعهد، محبة ثابتة لا تترك.</p>'
+- id: jer-9-24-justice
+  module: NASB
+  ref: Jer.9.24
+  labels: [justice, righteousness]
+  primaryLabel: justice
+  note: <p>قارن <b>ميخا 6:8</b> و<b>مز 89:14</b>.</p>
+- id: jer-9-25
+  module: NASB
+  ref: Jer.9.25
+  labels: [promises]
+- id: ps-33-6
+  module: NASB
+  ref: Ps.33.6
+  labels: [sermon]
+  note: '<p>الخلق بـ<b>كلمته</b>: قارن تك 1:3 ويو 1:1-3.</p>'
+- id: ps-33-18
+  module: NASB
+  ref: Ps.33.18
+  labels: [sermon, promises]
+  primaryLabel: sermon
+  note: <p>عين الرب على <i>المتكلين على رحمته</i>.</p>
+- id: ps-33-20
+  module: NASB
+  ref: Ps.33.20-Ps.33.22
+  labels: [prayer, sermon]
+  primaryLabel: prayer
+- id: ps-89-14
+  module: NASB
+  ref: Ps.89.14
+  labels: [justice, righteousness, love]
+  primaryLabel: righteousness
+  note: <p>البر والعدل هما <b>أساس</b> عرشه.</p>
+- id: mic-6-8
+  module: NASB
+  ref: Mic.6.8
+  labels: [justice]
+  note: <ul><li>اصنع العدل</li><li>أحبب الرحمة</li><li>اسلك متواضعًا مع إلهك</li></ul>
+- id: amos-5-24
+  module: NASB
+  ref: Amos.5.24
+  labels: [justice]
+- id: isa-40-31
+  module: NASB
+  ref: Isa.40.31
+  labels: [promises]
+- id: john-3-16
+  module: NASB
+  ref: John.3.16
+  labels: [love]
+  note: <p>الإنجيل كله في آية واحدة.</p>
+- id: rom-5-8
+  module: NASB
+  ref: Rom.5.8
+  labels: [love]
+- id: 1john-4-8
+  module: NASB
+  ref: 1John.4.8
+  labels: [love, character]
+  primaryLabel: love
+  note: '<p><b>الله محبة</b>: ليس أنه يحب فحسب، بل إن المحبة هي طبيعته.</p>'
+- id: phil-4-6
+  module: NASB
+  ref: Phil.4.6-Phil.4.7
+  labels: [prayer, promises]
+  primaryLabel: prayer
+- id: matt-13-3
+  module: NASB
+  ref: Matt.13.3-Matt.13.9
+  labels: [sower]
+  note: '<p>أربعة أنواع من التربة: <i>الطريق، الأماكن المحجرة، الشوك، الأرض الجيدة</i>.</p>'
+- id: matt-13-18
+  module: NASB
+  ref: Matt.13.18-Matt.13.23
+  labels: [sower]
+  note: '<p>يشرح يسوع المثل: الزرع هو <b>كلمة الملكوت</b>.</p>'
+- id: luke-8-11
+  module: NASB
+  ref: Luke.8.11-Luke.8.15
+  labels: [sower]
+  note: '<p>يضيف لوقا: يثمرون <i>بالصبر</i>.</p>'
+studypads:
+- label: sower
+  entries:
+  - {text: '<h3>مثل الزارع</h3><p>دراسة في متى 13 ومرقس 4 ولوقا 8. <b>السؤال:</b> أي نوع من التربة أنا اليوم؟</p>'}
+  - {bookmark: matt-13-3}
+  - {text: <p>البذار نفسه يقع على كل أنواع التربة. الفرق ليس في <i>البذار</i> بل في الأرض التي تستقبله.</p>}
+  - {bookmark: matt-13-18}
+  - {text: '<p><b>أربع استجابات للكلمة:</b></p><ol><li>تُخطف قبل أن تُفهم.</li><li>تُقبل بفرح لكن بلا أصل.</li><li>تخنقها الهموم وغرور الغنى.</li><li>تُسمع وتُفهم و<b>تثمر</b>.</li></ol>'}
+  - {bookmark: luke-8-11}
+  - {text: '<p>للمجموعة الصغيرة: شارك "شوكة" واحدة تخنق الكلمة في أسبوعك.</p>'}
+workspaces:
+- name: صفات الله
+  windows:
+  - {document: NASB, category: BIBLE, key: Jer.9.23}
+- name: عظة المزمور 33
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.33.6, weight: 1.2}
+  - {document: TSK, category: COMMENTARY, key: Ps.33.6}
+  textDisplaySettings: {showXrefs: true, expandXrefs: true}
+- name: خرائط الكتاب المقدس
+  windows:
+  - {document: KretzmannMaps, category: MAPS, key: Palestine}
+- name: دراسة كلمة يونانية
+  windows:
+  - {document: KJV, category: BIBLE, key: John.2.23}
+  - {document: BSB, category: BIBLE, key: John.2.23}
+  - {document: StrongsRealGreek, category: DICTIONARY, key: 03957, weight: 0.8}
+  textDisplaySettings: {strongsMode: 2}
+- name: مثل الزارع
+  windows:
+  - {document: NASB, category: BIBLE, key: Matt.13.3}
+  - {category: STUDYPAD, label: sower, weight: 1.3}
+- name: العبرية والعربية
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.23.1}
+  - {document: OSHB, category: BIBLE, key: Ps.23.1}
+  - {document: AraSVD, category: BIBLE, key: Ps.23.1}
+- name: إنجيل يوحنا
+  windows:
+  - {document: NASB, category: BIBLE, key: John.1.1}
+  - {document: MHC, category: COMMENTARY, key: John.1.1}
+- name: القراءة اليومية
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.89.14}

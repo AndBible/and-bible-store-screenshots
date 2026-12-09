@@ -1,0 +1,230 @@
+# Demo content for the AndBible 6.0 store screenshots (nl); translated from ../en/content.yaml.
+labels:
+- id: character
+  name: Karakter van God
+  color: '#FB8C00'
+  favourite: true
+- id: love
+  name: Liefde
+  color: '#E91E63'
+  favourite: true
+- id: justice
+  name: Gerechtigheid
+  color: '#3F51B5'
+- id: righteousness
+  name: Rechtvaardigheid
+  color: '#43A047'
+- id: knowing
+  name: God kennen
+  color: '#8E24AA'
+- id: promises
+  name: Beloften
+  color: '#00ACC1'
+- id: prayer
+  name: Gebed
+  color: '#FDD835'
+- id: sermon
+  name: 'Preek: Psalm 33'
+  color: '#6D4C41'
+- id: sower
+  name: Gelijkenis van de zaaier
+  color: '#7CB342'
+  favourite: true
+bookmarks:
+- id: jer-9-23
+  module: NASB
+  ref: Jer.9.23-Jer.9.24
+  labels:
+  - character
+  - knowing
+  primaryLabel: character
+  note: <p>Deze passage beschrijft het karakter van God in <i>drie wezenlijke eigenschappen</i>:</p><ol><li><b>Goedertierenheid</b></li><li><b>Gerechtigheid</b></li><li><b>Rechtvaardigheid</b></li></ol><p>Als elk hiervan <i>even zwaar weegt</i>, dan is Gods gerechtigheid even belangrijk als zijn liefde. Roemen op wijsheid, kracht of rijkdom maakt plaats voor <b>Hem kennen</b>.</p>
+- id: jer-9-24-love
+  module: NASB
+  ref: Jer.9.24
+  labels:
+  - love
+  note: '<p>Hebreeuws <i>chesed</i>: verbondstrouw, onwankelbare liefde die niet loslaat.</p>'
+- id: jer-9-24-justice
+  module: NASB
+  ref: Jer.9.24
+  labels:
+  - justice
+  - righteousness
+  primaryLabel: justice
+  note: <p>Vergelijk <b>Mi 6:8</b> en <b>Ps 89:14</b>.</p>
+- id: jer-9-25
+  module: NASB
+  ref: Jer.9.25
+  labels:
+  - promises
+- id: ps-33-6
+  module: NASB
+  ref: Ps.33.6
+  labels:
+  - sermon
+  note: '<p>Schepping door zijn <b>woord</b>: vergelijk Gen 1:3 en Joh 1:1-3.</p>'
+- id: ps-33-18
+  module: NASB
+  ref: Ps.33.18
+  labels:
+  - sermon
+  - promises
+  primaryLabel: sermon
+  note: <p>Het oog van de HEERE is gericht op wie <i>hoopt op zijn goedertierenheid</i>.</p>
+- id: ps-33-20
+  module: NASB
+  ref: Ps.33.20-Ps.33.22
+  labels:
+  - prayer
+  - sermon
+  primaryLabel: prayer
+- id: ps-89-14
+  module: NASB
+  ref: Ps.89.14
+  labels:
+  - justice
+  - righteousness
+  - love
+  primaryLabel: righteousness
+  note: <p>Gerechtigheid en recht zijn het <b>fundament</b> van zijn troon.</p>
+- id: mic-6-8
+  module: NASB
+  ref: Mic.6.8
+  labels:
+  - justice
+  note: <ul><li>recht doen</li><li>goedertierenheid liefhebben</li><li>ootmoedig wandelen met uw God</li></ul>
+- id: amos-5-24
+  module: NASB
+  ref: Amos.5.24
+  labels:
+  - justice
+- id: isa-40-31
+  module: NASB
+  ref: Isa.40.31
+  labels:
+  - promises
+- id: john-3-16
+  module: NASB
+  ref: John.3.16
+  labels:
+  - love
+  note: <p>Het hele evangelie in één vers.</p>
+- id: rom-5-8
+  module: NASB
+  ref: Rom.5.8
+  labels:
+  - love
+- id: 1john-4-8
+  module: NASB
+  ref: 1John.4.8
+  labels:
+  - love
+  - character
+  primaryLabel: love
+  note: '<p><b>God is liefde</b>: niet alleen dat Hij liefheeft, maar dat liefde zijn wezen is.</p>'
+- id: phil-4-6
+  module: NASB
+  ref: Phil.4.6-Phil.4.7
+  labels:
+  - prayer
+  - promises
+  primaryLabel: prayer
+- id: matt-13-3
+  module: NASB
+  ref: Matt.13.3-Matt.13.9
+  labels:
+  - sower
+  note: '<p>Vier soorten grond: <i>de weg, de rotsgrond, de doornen, de goede aarde</i>.</p>'
+- id: matt-13-18
+  module: NASB
+  ref: Matt.13.18-Matt.13.23
+  labels:
+  - sower
+  note: '<p>Jezus legt de gelijkenis uit: het zaad is <b>het woord van het koninkrijk</b>.</p>'
+- id: luke-8-11
+  module: NASB
+  ref: Luke.8.11-Luke.8.15
+  labels:
+  - sower
+  note: '<p>Lucas voegt toe: ze dragen vrucht <i>met volharding</i>.</p>'
+studypads:
+- label: sower
+  entries:
+  - text: <h3>De gelijkenis van de zaaier</h3><p>Een studie van Mattheüs 13, Marcus 4 en Lucas 8. <b>Vraag:</b> wat voor grond ben ik vandaag?</p>
+  - bookmark: matt-13-3
+  - text: <p>Hetzelfde zaad valt op elke grond. Het verschil is <i>niet het zaad</i>, maar de grond die het ontvangt.</p>
+  - bookmark: matt-13-18
+  - text: <p><b>Vier reacties op het woord:</b></p><ol><li>Het wordt weggerukt voordat het begrepen is.</li><li>Het wordt met blijdschap ontvangen, maar heeft geen wortel.</li><li>Het wordt verstikt door zorgen en de verleiding van rijkdom.</li><li>Het wordt gehoord, begrepen en <b>draagt vrucht</b>.</li></ol>
+  - bookmark: luke-8-11
+  - text: '<p>Voor de kleine groep: deel één "doorn" die het woord in jouw week verstikt.</p>'
+workspaces:
+- name: Karakter van God
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Jer.9.23
+- name: Preek over Psalm 33
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Ps.33.6
+    weight: 1.2
+  - document: TSK
+    category: COMMENTARY
+    key: Ps.33.6
+  textDisplaySettings:
+    showXrefs: true
+    expandXrefs: true
+- name: Bijbelkaarten
+  windows:
+  - document: KretzmannMaps
+    category: MAPS
+    key: Palestine
+- name: Griekse woordstudie
+  windows:
+  - document: KJV
+    category: BIBLE
+    key: John.2.23
+  - document: BSB
+    category: BIBLE
+    key: John.2.23
+  - document: StrongsRealGreek
+    category: DICTIONARY
+    key: 03957
+    weight: 0.8
+  textDisplaySettings:
+    strongsMode: 2
+- name: Gelijkenis van de zaaier
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Matt.13.3
+  - category: STUDYPAD
+    label: sower
+    weight: 1.3
+- name: Hebreeuws en Arabisch
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Ps.23.1
+  - document: OSHB
+    category: BIBLE
+    key: Ps.23.1
+  - document: AraSVD
+    category: BIBLE
+    key: Ps.23.1
+- name: Evangelie van Johannes
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: John.1.1
+  - document: MHC
+    category: COMMENTARY
+    key: John.1.1
+- name: Dagelijkse lezing
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Ps.89.14
+search_query: liefde

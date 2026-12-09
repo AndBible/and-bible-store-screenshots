@@ -1,0 +1,186 @@
+# iw demo content (translated from English) for the AndBible 6.0 store screenshots.
+# Every workspace is one screenshot scene (see ../../shots.yaml, field `workspace`).
+# Modules: see ../modules.yaml (en). All are freely installable from the app's own repositories.
+search_query: "אהבה"
+labels:
+  - id: character
+    name: "אופיו של אלוהים"
+    color: "#FB8C00"
+    favourite: true
+  - id: love
+    name: "אהבה"
+    color: "#E91E63"
+    favourite: true
+  - id: justice
+    name: "משפט"
+    color: "#3F51B5"
+  - id: righteousness
+    name: "צדקה"
+    color: "#43A047"
+  - id: knowing
+    name: "להכיר את אלוהים"
+    color: "#8E24AA"
+  - id: promises
+    name: "הבטחות"
+    color: "#00ACC1"
+  - id: prayer
+    name: "תפילה"
+    color: "#FDD835"
+  - id: sermon
+    name: "דרשה: תהילים 33"
+    color: "#6D4C41"
+  - id: sower
+    name: "משל הזורע"
+    color: "#7CB342"
+    favourite: true
+bookmarks:
+  - id: jer-9-23
+    module: NASB
+    ref: "Jer.9.23-Jer.9.24"
+    labels: [character, knowing]
+    primaryLabel: character
+    note: >-
+      <p>קטע זה מתאר את אופיו של אלוהים ב<i>שלוש תכונות יסוד</i>:</p>
+      <ol><li><b>חסד</b></li><li><b>משפט</b></li><li><b>צדקה</b></li></ol>
+      <p>אם לכל אחת מהן <i>ערך שווה</i>, הרי משפטו של אלוהים חשוב כאהבתו.
+      ההתהללות בחכמה, בגבורה או בעושר מוחלפת ב<b>הכרתו</b>.</p>
+  - id: jer-9-24-love
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [love]
+    note: "<p>בעברית <i>חסד</i>: נאמנות לברית, אהבה איתנה שאינה מרפה.</p>"
+  - id: jer-9-24-justice
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [justice, righteousness]
+    primaryLabel: justice
+    note: "<p>השוו <b>מיכה 6:8</b> ו<b>תהילים 89:14</b>.</p>"
+  - id: jer-9-25
+    module: NASB
+    ref: "Jer.9.25"
+    labels: [promises]
+  - id: ps-33-6
+    module: NASB
+    ref: "Ps.33.6"
+    labels: [sermon]
+    note: "<p>הבריאה ב<b>דברו</b>: השוו בראשית 1:3 ויוחנן 1:1-3.</p>"
+  - id: ps-33-18
+    module: NASB
+    ref: "Ps.33.18"
+    labels: [sermon, promises]
+    primaryLabel: sermon
+    note: "<p>עין יהוה אל <i>המיחלים לחסדו</i>.</p>"
+  - id: ps-33-20
+    module: NASB
+    ref: "Ps.33.20-Ps.33.22"
+    labels: [prayer, sermon]
+    primaryLabel: prayer
+  - id: ps-89-14
+    module: NASB
+    ref: "Ps.89.14"
+    labels: [justice, righteousness, love]
+    primaryLabel: righteousness
+    note: "<p>צדק ומשפט הם <b>מכון</b> כסאו.</p>"
+  - id: mic-6-8
+    module: NASB
+    ref: "Mic.6.8"
+    labels: [justice]
+    note: "<ul><li>עשות משפט</li><li>אהבת חסד</li><li>הצנע לכת עם אלוהיך</li></ul>"
+  - id: amos-5-24
+    module: NASB
+    ref: "Amos.5.24"
+    labels: [justice]
+  - id: isa-40-31
+    module: NASB
+    ref: "Isa.40.31"
+    labels: [promises]
+  - id: john-3-16
+    module: NASB
+    ref: "John.3.16"
+    labels: [love]
+    note: "<p>כל הבשורה בפסוק אחד.</p>"
+  - id: rom-5-8
+    module: NASB
+    ref: "Rom.5.8"
+    labels: [love]
+  - id: 1john-4-8
+    module: NASB
+    ref: "1John.4.8"
+    labels: [love, character]
+    primaryLabel: love
+    note: "<p><b>אלוהים אהבה</b>: לא רק שהוא אוהב, אלא שהאהבה היא טבעו.</p>"
+  - id: phil-4-6
+    module: NASB
+    ref: "Phil.4.6-Phil.4.7"
+    labels: [prayer, promises]
+    primaryLabel: prayer
+  - id: matt-13-3
+    module: NASB
+    ref: "Matt.13.3-Matt.13.9"
+    labels: [sower]
+    note: "<p>ארבעה סוגי קרקע: <i>הדרך, הסלעים, הקוצים, האדמה הטובה</i>.</p>"
+  - id: matt-13-18
+    module: NASB
+    ref: "Matt.13.18-Matt.13.23"
+    labels: [sower]
+    note: "<p>ישוע מסביר את המשל: הזרע הוא <b>דבר המלכות</b>.</p>"
+  - id: luke-8-11
+    module: NASB
+    ref: "Luke.8.11-Luke.8.15"
+    labels: [sower]
+    note: "<p>לוקס מוסיף: הם נושאים פרי <i>בסבלנות</i>.</p>"
+studypads:
+  - label: sower
+    entries:
+      - text: >-
+          <h3>משל הזורע</h3>
+          <p>לימוד על מתי 13, מרקוס 4 ולוקס 8. <b>שאלה:</b> איזו קרקע אני היום?</p>
+      - bookmark: matt-13-3
+      - text: >-
+          <p>אותו זרע נופל על כל קרקע. ההבדל אינו <i>בזרע</i> אלא באדמה שמקבלת אותו.</p>
+      - bookmark: matt-13-18
+      - text: >-
+          <p><b>ארבע תגובות לדבר:</b></p>
+          <ol><li>הוא נחטף לפני שהובן.</li>
+          <li>הוא מתקבל בשמחה, אך אין לו שורש.</li>
+          <li>הוא נחנק מדאגות ומתעתועי העושר.</li>
+          <li>הוא נשמע, מובן ו<b>נושא פרי</b>.</li></ol>
+      - bookmark: luke-8-11
+      - text: "<p>לקבוצה הקטנה: שתפו \"קוץ\" אחד שחונק את הדבר בשבוע שלכם.</p>"
+workspaces:
+  - name: "אופיו של אלוהים"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Jer.9.23"}
+  - name: "דרשה על תהילים 33"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.33.6", weight: 1.2}
+      - {document: TSK, category: COMMENTARY, key: "Ps.33.6"}
+    textDisplaySettings:
+      showXrefs: true
+      expandXrefs: true
+  - name: "מפות המקרא"
+    windows:
+      - {document: KretzmannMaps, category: MAPS, key: "Palestine"}
+  - name: "לימוד מילים ביוונית"
+    windows:
+      - {document: KJV, category: BIBLE, key: "John.2.23"}
+      - {document: BSB, category: BIBLE, key: "John.2.23"}
+      - {document: StrongsRealGreek, category: DICTIONARY, key: "03957", weight: 0.8}
+    textDisplaySettings:
+      strongsMode: 2
+  - name: "משל הזורע"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Matt.13.3"}
+      - {category: STUDYPAD, label: sower, weight: 1.3}
+  - name: "עברית וערבית"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.23.1"}
+      - {document: OSHB, category: BIBLE, key: "Ps.23.1"}
+      - {document: AraSVD, category: BIBLE, key: "Ps.23.1"}
+  - name: "הבשורה על פי יוחנן"
+    windows:
+      - {document: NASB, category: BIBLE, key: "John.1.1"}
+      - {document: MHC, category: COMMENTARY, key: "John.1.1"}
+  - name: "קריאה יומית"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.89.14"}

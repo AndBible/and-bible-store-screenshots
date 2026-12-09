@@ -1,0 +1,14 @@
+# Marketing captions, da (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: "Fremhæv med dine egne etiketter"
+  formatted-note: "Noter med ægte formatering"
+  label-assign: "Organisér vers med etiketter"
+  crossrefs: "Følg krydshenvisninger"
+  map: "Kort og kommentarer sammen"
+  strongs-parallel: "Grundsproget lige ved hånden"
+  studypad: "Studér med Studieblokke"
+  book-chooser: "Alle bibelbøger er ét tryk væk"
+  rtl-parallel: "Mange skriftsystemer side om side"
+  night-split: "Mørk tilstand til natlæsning"
+  workspaces: "Arbejdsområder til hvert studie"
+  search: "Søg i alle dine bibler"

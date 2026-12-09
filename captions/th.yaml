@@ -1,0 +1,14 @@
+# Marketing captions, th (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: "ไฮไลต์ด้วยป้ายกำกับของคุณเอง"
+  formatted-note: "บันทึกที่จัดรูปแบบได้จริง"
+  label-assign: "จัดระเบียบข้อด้วยป้ายกำกับ"
+  crossrefs: "ตามดูการอ้างอิงข้าม"
+  map: "แผนที่และคำอธิบายด้วยกัน"
+  strongs-parallel: "ภาษาต้นฉบับอยู่ในมือคุณ"
+  studypad: "ศึกษาด้วย StudyPad"
+  book-chooser: "ทุกหนังสือ เพียงแตะเดียว"
+  rtl-parallel: "หลากอักษร เคียงข้างกัน"
+  night-split: "โหมดกลางคืนสำหรับอ่านยามค่ำ"
+  workspaces: "พื้นที่ทำงานสำหรับทุกการศึกษา"
+  search: "ค้นหาในพระคัมภีร์ทุกฉบับ"

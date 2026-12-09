@@ -1,0 +1,186 @@
+# ta demo content for the AndBible 6.0 store screenshots (translation of the English file).
+# Every workspace is one screenshot scene (see ../../shots.yaml, field `workspace`).
+# Modules: see ../modules.yaml (en). All are freely installable from the app's own repositories.
+search_query: "அன்பு"
+labels:
+  - id: character
+    name: "கடவுளின் குணம்"
+    color: "#FB8C00"
+    favourite: true
+  - id: love
+    name: "அன்பு"
+    color: "#E91E63"
+    favourite: true
+  - id: justice
+    name: "நியாயம்"
+    color: "#3F51B5"
+  - id: righteousness
+    name: "நீதி"
+    color: "#43A047"
+  - id: knowing
+    name: "கடவுளை அறிதல்"
+    color: "#8E24AA"
+  - id: promises
+    name: "வாக்குறுதிகள்"
+    color: "#00ACC1"
+  - id: prayer
+    name: "ஜெபம்"
+    color: "#FDD835"
+  - id: sermon
+    name: "பிரசங்கம்: சங்கீதம் 33"
+    color: "#6D4C41"
+  - id: sower
+    name: "விதைப்பவன் உவமை"
+    color: "#7CB342"
+    favourite: true
+bookmarks:
+  - id: jer-9-23
+    module: NASB
+    ref: "Jer.9.23-Jer.9.24"
+    labels: [character, knowing]
+    primaryLabel: character
+    note: >-
+      <p>இந்தப் பகுதி கடவுளின் குணத்தை <i>மூன்று முக்கிய பண்புகளில்</i> விவரிக்கிறது:</p>
+      <ol><li><b>கிருபை</b></li><li><b>நியாயம்</b></li><li><b>நீதி</b></li></ol>
+      <p>இவை ஒவ்வொன்றும் <i>சம மதிப்புடையவை</i> என்றால், கடவுளின் நியாயம் அவருடைய அன்பைப் போலவே முக்கியமானது.
+      ஞானம், வல்லமை, செல்வம் பற்றிய பெருமை நீங்கி, <b>அவரை அறிவதே</b> பெருமையாகிறது.</p>
+  - id: jer-9-24-love
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [love]
+    note: "<p>எபிரெயம் <i>கெசெட்</i>: உடன்படிக்கையின் உண்மை, விடாத உறுதியான அன்பு.</p>"
+  - id: jer-9-24-justice
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [justice, righteousness]
+    primaryLabel: justice
+    note: "<p><b>மீகா 6:8</b> மற்றும் <b>சங் 89:14</b> ஐ ஒப்பிடுக.</p>"
+  - id: jer-9-25
+    module: NASB
+    ref: "Jer.9.25"
+    labels: [promises]
+  - id: ps-33-6
+    module: NASB
+    ref: "Ps.33.6"
+    labels: [sermon]
+    note: "<p>அவருடைய <b>வார்த்தையால்</b> படைப்பு: ஆதி 1:3 மற்றும் யோவா 1:1-3 ஐ ஒப்பிடுக.</p>"
+  - id: ps-33-18
+    module: NASB
+    ref: "Ps.33.18"
+    labels: [sermon, promises]
+    primaryLabel: sermon
+    note: "<p>கர்த்தரின் கண்கள் <i>அவருடைய கிருபைக்குக் காத்திருப்பவர்கள்</i> மேல் உள்ளன.</p>"
+  - id: ps-33-20
+    module: NASB
+    ref: "Ps.33.20-Ps.33.22"
+    labels: [prayer, sermon]
+    primaryLabel: prayer
+  - id: ps-89-14
+    module: NASB
+    ref: "Ps.89.14"
+    labels: [justice, righteousness, love]
+    primaryLabel: righteousness
+    note: "<p>நீதியும் நியாயமும் அவருடைய சிங்காசனத்தின் <b>அஸ்திபாரம்</b>.</p>"
+  - id: mic-6-8
+    module: NASB
+    ref: "Mic.6.8"
+    labels: [justice]
+    note: "<ul><li>நியாயம் செய்தல்</li><li>கிருபையை விரும்புதல்</li><li>உன் தேவனோடு தாழ்மையாய் நடத்தல்</li></ul>"
+  - id: amos-5-24
+    module: NASB
+    ref: "Amos.5.24"
+    labels: [justice]
+  - id: isa-40-31
+    module: NASB
+    ref: "Isa.40.31"
+    labels: [promises]
+  - id: john-3-16
+    module: NASB
+    ref: "John.3.16"
+    labels: [love]
+    note: "<p>முழு நற்செய்தியும் ஒரே வசனத்தில்.</p>"
+  - id: rom-5-8
+    module: NASB
+    ref: "Rom.5.8"
+    labels: [love]
+  - id: 1john-4-8
+    module: NASB
+    ref: "1John.4.8"
+    labels: [love, character]
+    primaryLabel: love
+    note: "<p><b>தேவன் அன்பாகவே இருக்கிறார்</b>: அவர் அன்பு செய்கிறார் என்பதல்ல, அன்பே அவருடைய இயல்பு.</p>"
+  - id: phil-4-6
+    module: NASB
+    ref: "Phil.4.6-Phil.4.7"
+    labels: [prayer, promises]
+    primaryLabel: prayer
+  - id: matt-13-3
+    module: NASB
+    ref: "Matt.13.3-Matt.13.9"
+    labels: [sower]
+    note: "<p>நான்கு வகை நிலம்: <i>வழியோரம், பாறை நிலம், முட்செடிகள், நல்ல நிலம்</i>.</p>"
+  - id: matt-13-18
+    module: NASB
+    ref: "Matt.13.18-Matt.13.23"
+    labels: [sower]
+    note: "<p>இயேசு உவமையை விளக்குகிறார்: விதை என்பது <b>ராஜ்யத்தின் வார்த்தை</b>.</p>"
+  - id: luke-8-11
+    module: NASB
+    ref: "Luke.8.11-Luke.8.15"
+    labels: [sower]
+    note: "<p>லூக்கா சேர்க்கிறார்: அவர்கள் <i>பொறுமையுடன்</i> கனி தருகிறார்கள்.</p>"
+studypads:
+  - label: sower
+    entries:
+      - text: >-
+          <h3>விதைப்பவன் உவமை</h3>
+          <p>மத்தேயு 13, மாற்கு 4, லூக்கா 8 பற்றிய படிப்பு. <b>கேள்வி:</b> இன்று நான் எந்த வகை நிலம்?</p>
+      - bookmark: matt-13-3
+      - text: >-
+          <p>ஒரே விதை எல்லா நிலத்திலும் விழுகிறது. வித்தியாசம் <i>விதையில் இல்லை</i>, அதை ஏற்கும் நிலத்தில் உள்ளது.</p>
+      - bookmark: matt-13-18
+      - text: >-
+          <p><b>வார்த்தைக்கான நான்கு பதில்கள்:</b></p>
+          <ol><li>புரிந்துகொள்வதற்குமுன் பறிக்கப்படுகிறது.</li>
+          <li>மகிழ்ச்சியுடன் ஏற்கப்படுகிறது, ஆனால் வேர் இல்லை.</li>
+          <li>கவலைகளாலும் செல்வத்தின் மயக்கத்தாலும் நெருக்கப்படுகிறது.</li>
+          <li>கேட்கப்பட்டு, புரிந்துகொள்ளப்பட்டு, <b>கனி தருகிறது</b>.</li></ol>
+      - bookmark: luke-8-11
+      - text: "<p>சிறு குழுவுக்கு: இந்த வாரம் வார்த்தையை நெருக்கும் ஒரு \"முள்ளை\" பகிருங்கள்.</p>"
+workspaces:
+  - name: "கடவுளின் குணம்"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Jer.9.23"}
+  - name: "சங்கீதம் 33 பிரசங்கம்"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.33.6", weight: 1.2}
+      - {document: TSK, category: COMMENTARY, key: "Ps.33.6"}
+    textDisplaySettings:
+      showXrefs: true
+      expandXrefs: true
+  - name: "வேதாகம வரைபடங்கள்"
+    windows:
+      - {document: KretzmannMaps, category: MAPS, key: "Palestine"}
+  - name: "கிரேக்க சொல் ஆய்வு"
+    windows:
+      - {document: KJV, category: BIBLE, key: "John.2.23"}
+      - {document: BSB, category: BIBLE, key: "John.2.23"}
+      - {document: StrongsRealGreek, category: DICTIONARY, key: "03957", weight: 0.8}
+    textDisplaySettings:
+      strongsMode: 2
+  - name: "விதைப்பவன் உவமை"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Matt.13.3"}
+      - {category: STUDYPAD, label: sower, weight: 1.3}
+  - name: "எபிரெயமும் அரபியும்"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.23.1"}
+      - {document: OSHB, category: BIBLE, key: "Ps.23.1"}
+      - {document: AraSVD, category: BIBLE, key: "Ps.23.1"}
+  - name: "யோவான் நற்செய்தி"
+    windows:
+      - {document: NASB, category: BIBLE, key: "John.1.1"}
+      - {document: MHC, category: COMMENTARY, key: "John.1.1"}
+  - name: "தினசரி வாசிப்பு"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.89.14"}

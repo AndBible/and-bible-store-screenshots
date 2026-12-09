@@ -1,0 +1,14 @@
+# Marketing captions, English source (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: "Επισήμανση με τις δικές σας ετικέτες"
+  formatted-note: "Σημειώσεις με πραγματική μορφοποίηση"
+  label-assign: "Οργανώστε στίχους με ετικέτες"
+  crossrefs: "Ακολουθήστε τις παραπομπές"
+  map: "Χάρτες και σχόλια μαζί"
+  strongs-parallel: "Η πρωτότυπη γλώσσα στα χέρια σας"
+  studypad: "Μελετήστε με StudyPads"
+  book-chooser: "Κάθε βιβλίο της Βίβλου με ένα άγγιγμα"
+  rtl-parallel: "Πολλές γραφές, δίπλα-δίπλα"
+  night-split: "Σκοτεινή λειτουργία για νυχτερινή ανάγνωση"
+  workspaces: "Χώροι εργασίας για κάθε μελέτη"
+  search: "Αναζήτηση σε όλες τις Βίβλους"

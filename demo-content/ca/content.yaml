@@ -1,0 +1,186 @@
+# Demo content (translated from English) for the AndBible 6.0 store screenshots.
+# Every workspace is one screenshot scene (see ../../shots.yaml, field `workspace`).
+# Modules: see ../modules.yaml (en). All are freely installable from the app's own repositories.
+labels:
+  - id: character
+    name: "Caràcter de Déu"
+    color: "#FB8C00"
+    favourite: true
+  - id: love
+    name: "Amor"
+    color: "#E91E63"
+    favourite: true
+  - id: justice
+    name: "Justícia"
+    color: "#3F51B5"
+  - id: righteousness
+    name: "Rectitud"
+    color: "#43A047"
+  - id: knowing
+    name: "Conèixer Déu"
+    color: "#8E24AA"
+  - id: promises
+    name: "Promeses"
+    color: "#00ACC1"
+  - id: prayer
+    name: "Oració"
+    color: "#FDD835"
+  - id: sermon
+    name: "Sermó: Salm 33"
+    color: "#6D4C41"
+  - id: sower
+    name: "Paràbola del sembrador"
+    color: "#7CB342"
+    favourite: true
+bookmarks:
+  - id: jer-9-23
+    module: NASB
+    ref: "Jer.9.23-Jer.9.24"
+    labels: [character, knowing]
+    primaryLabel: character
+    note: >-
+      <p>Aquest passatge descriu el caràcter de Déu en <i>tres atributs essencials</i>:</p>
+      <ol><li><b>Bondat amorosa</b></li><li><b>Justícia</b></li><li><b>Rectitud</b></li></ol>
+      <p>Si cadascun té <i>el mateix valor</i>, la justícia de Déu és tan important com el seu amor.
+      Gloriar-se de la saviesa, la força o les riqueses és substituït per <b>conèixer-lo a ell</b>.</p>
+  - id: jer-9-24-love
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [love]
+    note: "<p>Hebreu <i>chesed</i>: lleialtat de l'aliança, amor fidel que no deixa anar.</p>"
+  - id: jer-9-24-justice
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [justice, righteousness]
+    primaryLabel: justice
+    note: "<p>Compareu <b>Mi 6:8</b> i <b>Sl 89:14</b>.</p>"
+  - id: jer-9-25
+    module: NASB
+    ref: "Jer.9.25"
+    labels: [promises]
+  - id: ps-33-6
+    module: NASB
+    ref: "Ps.33.6"
+    labels: [sermon]
+    note: "<p>La creació per la seva <b>paraula</b>: compareu Gn 1:3 i Jn 1:1-3.</p>"
+  - id: ps-33-18
+    module: NASB
+    ref: "Ps.33.18"
+    labels: [sermon, promises]
+    primaryLabel: sermon
+    note: "<p>L'ull del SENYOR vetlla sobre els qui <i>esperen la seva bondat amorosa</i>.</p>"
+  - id: ps-33-20
+    module: NASB
+    ref: "Ps.33.20-Ps.33.22"
+    labels: [prayer, sermon]
+    primaryLabel: prayer
+  - id: ps-89-14
+    module: NASB
+    ref: "Ps.89.14"
+    labels: [justice, righteousness, love]
+    primaryLabel: righteousness
+    note: "<p>La justícia i el dret són el <b>fonament</b> del seu tron.</p>"
+  - id: mic-6-8
+    module: NASB
+    ref: "Mic.6.8"
+    labels: [justice]
+    note: "<ul><li>practicar la justícia</li><li>estimar la bondat</li><li>caminar humilment amb el teu Déu</li></ul>"
+  - id: amos-5-24
+    module: NASB
+    ref: "Amos.5.24"
+    labels: [justice]
+  - id: isa-40-31
+    module: NASB
+    ref: "Isa.40.31"
+    labels: [promises]
+  - id: john-3-16
+    module: NASB
+    ref: "John.3.16"
+    labels: [love]
+    note: "<p>Tot l'Evangeli en un sol versicle.</p>"
+  - id: rom-5-8
+    module: NASB
+    ref: "Rom.5.8"
+    labels: [love]
+  - id: 1john-4-8
+    module: NASB
+    ref: "1John.4.8"
+    labels: [love, character]
+    primaryLabel: love
+    note: "<p><b>Déu és amor</b>: no només que estima, sinó que l'amor és la seva naturalesa.</p>"
+  - id: phil-4-6
+    module: NASB
+    ref: "Phil.4.6-Phil.4.7"
+    labels: [prayer, promises]
+    primaryLabel: prayer
+  - id: matt-13-3
+    module: NASB
+    ref: "Matt.13.3-Matt.13.9"
+    labels: [sower]
+    note: "<p>Quatre tipus de terra: <i>el camí, els pedregars, els espinars, la terra bona</i>.</p>"
+  - id: matt-13-18
+    module: NASB
+    ref: "Matt.13.18-Matt.13.23"
+    labels: [sower]
+    note: "<p>Jesús explica la paràbola: la llavor és <b>la paraula del Regne</b>.</p>"
+  - id: luke-8-11
+    module: NASB
+    ref: "Luke.8.11-Luke.8.15"
+    labels: [sower]
+    note: "<p>Lluc afegeix: donen fruit <i>amb perseverança</i>.</p>"
+studypads:
+  - label: sower
+    entries:
+      - text: >-
+          <h3>La paràbola del sembrador</h3>
+          <p>Un estudi de Mateu 13, Marc 4 i Lluc 8. <b>Pregunta:</b> quin tipus de terra sóc avui?</p>
+      - bookmark: matt-13-3
+      - text: >-
+          <p>La mateixa llavor cau sobre tota mena de terra. La diferència <i>no és la llavor</i>, sinó el terreny que la rep.</p>
+      - bookmark: matt-13-18
+      - text: >-
+          <p><b>Quatre respostes a la paraula:</b></p>
+          <ol><li>Se la lleven abans que s'entengui.</li>
+          <li>Es rep amb alegria, però no té arrel.</li>
+          <li>L'ofeguen les preocupacions i l'engany de la riquesa.</li>
+          <li>S'escolta, s'entén i <b>dona fruit</b>.</li></ol>
+      - bookmark: luke-8-11
+      - text: "<p>Per al grup petit: compartiu una «espina» que ofega la paraula en la vostra setmana.</p>"
+workspaces:
+  - name: "Caràcter de Déu"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Jer.9.23"}
+  - name: "Sermó del Salm 33"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.33.6", weight: 1.2}
+      - {document: TSK, category: COMMENTARY, key: "Ps.33.6"}
+    textDisplaySettings:
+      showXrefs: true
+      expandXrefs: true
+  - name: "Mapes bíblics"
+    windows:
+      - {document: KretzmannMaps, category: MAPS, key: "Palestine"}
+  - name: "Estudi de paraules gregues"
+    windows:
+      - {document: KJV, category: BIBLE, key: "John.2.23"}
+      - {document: BSB, category: BIBLE, key: "John.2.23"}
+      - {document: StrongsRealGreek, category: DICTIONARY, key: "03957", weight: 0.8}
+    textDisplaySettings:
+      strongsMode: 2
+  - name: "Paràbola del sembrador"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Matt.13.3"}
+      - {category: STUDYPAD, label: sower, weight: 1.3}
+  - name: "Hebreu i àrab"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.23.1"}
+      - {document: OSHB, category: BIBLE, key: "Ps.23.1"}
+      - {document: AraSVD, category: BIBLE, key: "Ps.23.1"}
+  - name: "Evangeli de Joan"
+    windows:
+      - {document: NASB, category: BIBLE, key: "John.1.1"}
+      - {document: MHC, category: COMMENTARY, key: "John.1.1"}
+  - name: "Lectura diària"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.89.14"}
+search_query: "amor"

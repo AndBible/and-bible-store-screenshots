@@ -1,0 +1,14 @@
+# Marketing captions, English source (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: "Выделяйте своими метками"
+  formatted-note: "Заметки с настоящим форматированием"
+  label-assign: "Упорядочивайте стихи метками"
+  crossrefs: "Переходите по ссылкам"
+  map: "Карты и комментарии вместе"
+  strongs-parallel: "Язык оригинала под рукой"
+  studypad: "Изучайте с помощью StudyPad"
+  book-chooser: "Любая книга Библии в одно касание"
+  rtl-parallel: "Много письменностей рядом"
+  night-split: "Тёмная тема для чтения ночью"
+  workspaces: "Рабочие области для каждого изучения"
+  search: "Поиск по всем вашим Библиям"

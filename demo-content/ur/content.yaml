@@ -1,0 +1,186 @@
+# ur demo content (translated from English) for the AndBible 6.0 store screenshots.
+# Every workspace is one screenshot scene (see ../../shots.yaml, field `workspace`).
+# Modules: see ../modules.yaml (en). All are freely installable from the app's own repositories.
+search_query: "محبت"
+labels:
+  - id: character
+    name: "خدا کی صفات"
+    color: "#FB8C00"
+    favourite: true
+  - id: love
+    name: "محبت"
+    color: "#E91E63"
+    favourite: true
+  - id: justice
+    name: "انصاف"
+    color: "#3F51B5"
+  - id: righteousness
+    name: "راستبازی"
+    color: "#43A047"
+  - id: knowing
+    name: "خدا کو جاننا"
+    color: "#8E24AA"
+  - id: promises
+    name: "وعدے"
+    color: "#00ACC1"
+  - id: prayer
+    name: "دعا"
+    color: "#FDD835"
+  - id: sermon
+    name: "خطبہ: زبور 33"
+    color: "#6D4C41"
+  - id: sower
+    name: "بیج بونے والے کی تمثیل"
+    color: "#7CB342"
+    favourite: true
+bookmarks:
+  - id: jer-9-23
+    module: NASB
+    ref: "Jer.9.23-Jer.9.24"
+    labels: [character, knowing]
+    primaryLabel: character
+    note: >-
+      <p>یہ حوالہ خدا کی صفات کو <i>تین بنیادی خصوصیات</i> میں بیان کرتا ہے:</p>
+      <ol><li><b>شفقت</b></li><li><b>انصاف</b></li><li><b>راستبازی</b></li></ol>
+      <p>اگر ان میں سے ہر ایک <i>برابر اہمیت</i> رکھتی ہے تو خدا کا انصاف بھی اس کی محبت جتنا ہی اہم ہے۔
+      حکمت، طاقت یا دولت پر فخر کی جگہ <b>اسے جاننے</b> پر فخر لے لیتا ہے۔</p>
+  - id: jer-9-24-love
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [love]
+    note: "<p>عبرانی <i>حسد</i>: عہد کی وفاداری، ایسی ثابت محبت جو کبھی نہیں چھوڑتی۔</p>"
+  - id: jer-9-24-justice
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [justice, righteousness]
+    primaryLabel: justice
+    note: "<p><b>میکاہ 6:8</b> اور <b>زبور 89:14</b> سے موازنہ کریں۔</p>"
+  - id: jer-9-25
+    module: NASB
+    ref: "Jer.9.25"
+    labels: [promises]
+  - id: ps-33-6
+    module: NASB
+    ref: "Ps.33.6"
+    labels: [sermon]
+    note: "<p>اس کے <b>کلام</b> سے تخلیق: پیدائش 1:3 اور یوحنا 1:1-3 کا موازنہ کریں۔</p>"
+  - id: ps-33-18
+    module: NASB
+    ref: "Ps.33.18"
+    labels: [sermon, promises]
+    primaryLabel: sermon
+    note: "<p>خداوند کی نگاہ ان پر ہے جو <i>اس کی شفقت کی امید رکھتے ہیں</i>۔</p>"
+  - id: ps-33-20
+    module: NASB
+    ref: "Ps.33.20-Ps.33.22"
+    labels: [prayer, sermon]
+    primaryLabel: prayer
+  - id: ps-89-14
+    module: NASB
+    ref: "Ps.89.14"
+    labels: [justice, righteousness, love]
+    primaryLabel: righteousness
+    note: "<p>راستبازی اور انصاف اس کے تخت کی <b>بنیاد</b> ہیں۔</p>"
+  - id: mic-6-8
+    module: NASB
+    ref: "Mic.6.8"
+    labels: [justice]
+    note: "<ul><li>انصاف کرنا</li><li>شفقت سے محبت رکھنا</li><li>اپنے خدا کے ساتھ فروتنی سے چلنا</li></ul>"
+  - id: amos-5-24
+    module: NASB
+    ref: "Amos.5.24"
+    labels: [justice]
+  - id: isa-40-31
+    module: NASB
+    ref: "Isa.40.31"
+    labels: [promises]
+  - id: john-3-16
+    module: NASB
+    ref: "John.3.16"
+    labels: [love]
+    note: "<p>پوری انجیل ایک آیت میں۔</p>"
+  - id: rom-5-8
+    module: NASB
+    ref: "Rom.5.8"
+    labels: [love]
+  - id: 1john-4-8
+    module: NASB
+    ref: "1John.4.8"
+    labels: [love, character]
+    primaryLabel: love
+    note: "<p><b>خدا محبت ہے</b>: صرف یہ نہیں کہ وہ محبت کرتا ہے، بلکہ محبت اس کی ذات ہے۔</p>"
+  - id: phil-4-6
+    module: NASB
+    ref: "Phil.4.6-Phil.4.7"
+    labels: [prayer, promises]
+    primaryLabel: prayer
+  - id: matt-13-3
+    module: NASB
+    ref: "Matt.13.3-Matt.13.9"
+    labels: [sower]
+    note: "<p>زمین کی چار قسمیں: <i>راہ، پتھریلی جگہیں، کانٹے، اچھی زمین</i>۔</p>"
+  - id: matt-13-18
+    module: NASB
+    ref: "Matt.13.18-Matt.13.23"
+    labels: [sower]
+    note: "<p>یسوع تمثیل کی وضاحت کرتا ہے: بیج <b>بادشاہی کا کلام</b> ہے۔</p>"
+  - id: luke-8-11
+    module: NASB
+    ref: "Luke.8.11-Luke.8.15"
+    labels: [sower]
+    note: "<p>لوقا اضافہ کرتا ہے: وہ <i>صبر کے ساتھ</i> پھل لاتے ہیں۔</p>"
+studypads:
+  - label: sower
+    entries:
+      - text: >-
+          <h3>بیج بونے والے کی تمثیل</h3>
+          <p>متی 13، مرقس 4 اور لوقا 8 کا مطالعہ۔ <b>سوال:</b> آج میں کس قسم کی زمین ہوں؟</p>
+      - bookmark: matt-13-3
+      - text: >-
+          <p>ایک ہی بیج ہر زمین پر گرتا ہے۔ فرق <i>بیج میں نہیں</i> بلکہ اس زمین میں ہے جو اسے قبول کرتی ہے۔</p>
+      - bookmark: matt-13-18
+      - text: >-
+          <p><b>کلام کے چار جواب:</b></p>
+          <ol><li>سمجھنے سے پہلے ہی اسے چھین لیا جاتا ہے۔</li>
+          <li>اسے خوشی سے قبول کیا جاتا ہے، مگر اس کی جڑ نہیں ہوتی۔</li>
+          <li>اسے فکروں اور دولت کے فریب سے دبا دیا جاتا ہے۔</li>
+          <li>اسے سنا اور سمجھا جاتا ہے اور وہ <b>پھل لاتا ہے</b>۔</li></ol>
+      - bookmark: luke-8-11
+      - text: "<p>چھوٹے گروہ کے لیے: ایک \"کانٹا\" بتائیں جو آپ کے ہفتے میں کلام کو دبا دیتا ہے۔</p>"
+workspaces:
+  - name: "خدا کی صفات"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Jer.9.23"}
+  - name: "زبور 33 کا خطبہ"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.33.6", weight: 1.2}
+      - {document: TSK, category: COMMENTARY, key: "Ps.33.6"}
+    textDisplaySettings:
+      showXrefs: true
+      expandXrefs: true
+  - name: "بائبل کے نقشے"
+    windows:
+      - {document: KretzmannMaps, category: MAPS, key: "Palestine"}
+  - name: "یونانی الفاظ کا مطالعہ"
+    windows:
+      - {document: KJV, category: BIBLE, key: "John.2.23"}
+      - {document: BSB, category: BIBLE, key: "John.2.23"}
+      - {document: StrongsRealGreek, category: DICTIONARY, key: "03957", weight: 0.8}
+    textDisplaySettings:
+      strongsMode: 2
+  - name: "بیج بونے والے کی تمثیل"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Matt.13.3"}
+      - {category: STUDYPAD, label: sower, weight: 1.3}
+  - name: "عبرانی اور عربی"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.23.1"}
+      - {document: OSHB, category: BIBLE, key: "Ps.23.1"}
+      - {document: AraSVD, category: BIBLE, key: "Ps.23.1"}
+  - name: "انجیلِ یوحنا"
+    windows:
+      - {document: NASB, category: BIBLE, key: "John.1.1"}
+      - {document: MHC, category: COMMENTARY, key: "John.1.1"}
+  - name: "روزانہ مطالعہ"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.89.14"}

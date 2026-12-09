@@ -1,0 +1,14 @@
+# Marketing captions, cs (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: Zvýrazňujte vlastními štítky
+  formatted-note: Poznámky se skutečným formátováním
+  label-assign: Třiďte verše pomocí štítků
+  crossrefs: Sledujte křížové odkazy
+  map: Mapy a komentář pohromadě
+  strongs-parallel: Původní jazyky na dosah ruky
+  studypad: Studujte ve Studijní složce
+  book-chooser: Každá biblická kniha na jedno klepnutí
+  rtl-parallel: Mnoho písem vedle sebe
+  night-split: Tmavý režim pro noční čtení
+  workspaces: Pracovní plochy pro každé studium
+  search: Hledejte ve všech Biblích

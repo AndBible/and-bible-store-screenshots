@@ -1,0 +1,14 @@
+# Marketing captions, Lithuanian (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: Žymėkite savo etiketėmis
+  formatted-note: Pastabos su tikru formatavimu
+  label-assign: Tvarkykite eilutes etiketėmis
+  crossrefs: Sekite kryžmines nuorodas
+  map: Žemėlapiai ir komentarai kartu
+  strongs-parallel: Originalo kalba po ranka
+  studypad: Studijuokite su bloknotais
+  book-chooser: Bet kuri Biblijos knyga vienu palietimu
+  rtl-parallel: Daug rašmenų greta
+  night-split: Tamsus režimas skaitymui naktį
+  workspaces: Darbo sritys kiekvienai studijai
+  search: Ieškokite visose savo Biblijose

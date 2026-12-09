@@ -1,0 +1,14 @@
+# Marketing captions, hr (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: Istaknite vlastitim oznakama
+  formatted-note: Bilješke s pravim oblikovanjem
+  label-assign: Organizirajte retke oznakama
+  crossrefs: Pratite unakrsne reference
+  map: Karte i komentar zajedno
+  strongs-parallel: Izvorni jezici na dohvat ruke
+  studypad: Proučavajte u radnoj bilježnici
+  book-chooser: Svaka biblijska knjiga jednim dodirom
+  rtl-parallel: Mnoga pisma, jedno uz drugo
+  night-split: Tamni način za noćno čitanje
+  workspaces: Radne površine za svako proučavanje
+  search: Pretražite sve svoje Biblije

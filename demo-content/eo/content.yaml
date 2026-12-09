@@ -1,0 +1,230 @@
+# Demo content for the AndBible 6.0 store screenshots (eo); translated from ../en/content.yaml.
+labels:
+- id: character
+  name: Karaktero de Dio
+  color: '#FB8C00'
+  favourite: true
+- id: love
+  name: Amo
+  color: '#E91E63'
+  favourite: true
+- id: justice
+  name: Justeco
+  color: '#3F51B5'
+- id: righteousness
+  name: Virteco
+  color: '#43A047'
+- id: knowing
+  name: Koni Dion
+  color: '#8E24AA'
+- id: promises
+  name: Promesoj
+  color: '#00ACC1'
+- id: prayer
+  name: Preĝo
+  color: '#FDD835'
+- id: sermon
+  name: 'Prediko: Psalmo 33'
+  color: '#6D4C41'
+- id: sower
+  name: Parabolo pri la semanto
+  color: '#7CB342'
+  favourite: true
+bookmarks:
+- id: jer-9-23
+  module: NASB
+  ref: Jer.9.23-Jer.9.24
+  labels:
+  - character
+  - knowing
+  primaryLabel: character
+  note: <p>Ĉi tiu trairejo priskribas la karakteron de Dio per <i>tri esencaj ecoj</i>:</p><ol><li><b>Boneco</b></li><li><b>Justeco</b></li><li><b>Virteco</b></li></ol><p>Se ĉiu el ili havas <i>egalan valoron</i>, tiam la justeco de Dio estas same grava kiel Lia amo. Fanfaronado pri saĝo, forto aŭ riĉaĵo cedas lokon al <b>koni Lin</b>.</p>
+- id: jer-9-24-love
+  module: NASB
+  ref: Jer.9.24
+  labels:
+  - love
+  note: '<p>Hebrea <i>ĥesed</i>: interligia fideleco, konstanta amo, kiu ne lasas.</p>'
+- id: jer-9-24-justice
+  module: NASB
+  ref: Jer.9.24
+  labels:
+  - justice
+  - righteousness
+  primaryLabel: justice
+  note: <p>Komparu <b>Mik 6:8</b> kaj <b>Psalmo 89:14</b>.</p>
+- id: jer-9-25
+  module: NASB
+  ref: Jer.9.25
+  labels:
+  - promises
+- id: ps-33-6
+  module: NASB
+  ref: Ps.33.6
+  labels:
+  - sermon
+  note: '<p>Kreo per Lia <b>vorto</b>: komparu Gen 1:3 kaj Joh 1:1-3.</p>'
+- id: ps-33-18
+  module: NASB
+  ref: Ps.33.18
+  labels:
+  - sermon
+  - promises
+  primaryLabel: sermon
+  note: <p>La okulo de la ETERNULO estas sur tiuj, kiuj <i>esperas pri Lia boneco</i>.</p>
+- id: ps-33-20
+  module: NASB
+  ref: Ps.33.20-Ps.33.22
+  labels:
+  - prayer
+  - sermon
+  primaryLabel: prayer
+- id: ps-89-14
+  module: NASB
+  ref: Ps.89.14
+  labels:
+  - justice
+  - righteousness
+  - love
+  primaryLabel: righteousness
+  note: <p>Justeco kaj juĝo estas la <b>fundamento</b> de Lia trono.</p>
+- id: mic-6-8
+  module: NASB
+  ref: Mic.6.8
+  labels:
+  - justice
+  note: <ul><li>fari justaĵon</li><li>ami bonecon</li><li>iri humile kun via Dio</li></ul>
+- id: amos-5-24
+  module: NASB
+  ref: Amos.5.24
+  labels:
+  - justice
+- id: isa-40-31
+  module: NASB
+  ref: Isa.40.31
+  labels:
+  - promises
+- id: john-3-16
+  module: NASB
+  ref: John.3.16
+  labels:
+  - love
+  note: <p>La tuta Evangelio en unu verso.</p>
+- id: rom-5-8
+  module: NASB
+  ref: Rom.5.8
+  labels:
+  - love
+- id: 1john-4-8
+  module: NASB
+  ref: 1John.4.8
+  labels:
+  - love
+  - character
+  primaryLabel: love
+  note: '<p><b>Dio estas amo</b>: ne nur ke Li amas, sed ke amo estas Lia naturo.</p>'
+- id: phil-4-6
+  module: NASB
+  ref: Phil.4.6-Phil.4.7
+  labels:
+  - prayer
+  - promises
+  primaryLabel: prayer
+- id: matt-13-3
+  module: NASB
+  ref: Matt.13.3-Matt.13.9
+  labels:
+  - sower
+  note: '<p>Kvar specoj de grundo: <i>la vojo, la ŝtonaj lokoj, la dornoj, la bona tero</i>.</p>'
+- id: matt-13-18
+  module: NASB
+  ref: Matt.13.18-Matt.13.23
+  labels:
+  - sower
+  note: '<p>Jesuo klarigas la parabolon: la semo estas <b>la vorto de la regno</b>.</p>'
+- id: luke-8-11
+  module: NASB
+  ref: Luke.8.11-Luke.8.15
+  labels:
+  - sower
+  note: '<p>Luko aldonas: ili donas fruktojn <i>kun persisto</i>.</p>'
+studypads:
+- label: sower
+  entries:
+  - text: <h3>La parabolo pri la semanto</h3><p>Studo de Mateo 13, Marko 4 kaj Luko 8. <b>Demando:</b> kia grundo mi estas hodiaŭ?</p>
+  - bookmark: matt-13-3
+  - text: <p>La sama semo falas sur ĉiun grundon. La diferenco estas <i>ne la semo</i>, sed la tero, kiu ĝin ricevas.</p>
+  - bookmark: matt-13-18
+  - text: <p><b>Kvar reagoj al la vorto:</b></p><ol><li>Ĝi estas forrabita antaŭ ol ĝi estas komprenita.</li><li>Ĝi estas akceptita kun ĝojo, sed ne havas radikon.</li><li>Ĝi estas sufokita de zorgoj kaj la trompo de riĉaĵo.</li><li>Ĝi estas aŭdita, komprenita kaj <b>donas frukton</b>.</li></ol>
+  - bookmark: luke-8-11
+  - text: '<p>Por la malgranda grupo: diru unu "dornon", kiu sufokas la vorton en via semajno.</p>'
+workspaces:
+- name: Karaktero de Dio
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Jer.9.23
+- name: Prediko pri Psalmo 33
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Ps.33.6
+    weight: 1.2
+  - document: TSK
+    category: COMMENTARY
+    key: Ps.33.6
+  textDisplaySettings:
+    showXrefs: true
+    expandXrefs: true
+- name: Bibliaj mapoj
+  windows:
+  - document: KretzmannMaps
+    category: MAPS
+    key: Palestine
+- name: Studo de greka vorto
+  windows:
+  - document: KJV
+    category: BIBLE
+    key: John.2.23
+  - document: BSB
+    category: BIBLE
+    key: John.2.23
+  - document: StrongsRealGreek
+    category: DICTIONARY
+    key: 03957
+    weight: 0.8
+  textDisplaySettings:
+    strongsMode: 2
+- name: Parabolo pri la semanto
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Matt.13.3
+  - category: STUDYPAD
+    label: sower
+    weight: 1.3
+- name: Hebrea kaj araba
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Ps.23.1
+  - document: OSHB
+    category: BIBLE
+    key: Ps.23.1
+  - document: AraSVD
+    category: BIBLE
+    key: Ps.23.1
+- name: Evangelio laŭ Johano
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: John.1.1
+  - document: MHC
+    category: COMMENTARY
+    key: John.1.1
+- name: Ĉiutaga legado
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Ps.89.14
+search_query: amo

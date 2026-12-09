@@ -1,0 +1,186 @@
+# English demo content for the AndBible 6.0 store screenshots.
+# Every workspace is one screenshot scene (see ../../shots.yaml, field `workspace`).
+# Modules: see ../modules.yaml (en). All are freely installable from the app's own repositories.
+search_query: "ljubav"
+labels:
+  - id: character
+    name: "Božji karakter"
+    color: "#FB8C00"
+    favourite: true
+  - id: love
+    name: "Ljubav"
+    color: "#E91E63"
+    favourite: true
+  - id: justice
+    name: "Pravda"
+    color: "#3F51B5"
+  - id: righteousness
+    name: "Pravednost"
+    color: "#43A047"
+  - id: knowing
+    name: "Poznavanje Boga"
+    color: "#8E24AA"
+  - id: promises
+    name: "Obećanja"
+    color: "#00ACC1"
+  - id: prayer
+    name: "Molitva"
+    color: "#FDD835"
+  - id: sermon
+    name: "Propovijed: Psalam 33"
+    color: "#6D4C41"
+  - id: sower
+    name: "Prispodoba o sijaču"
+    color: "#7CB342"
+    favourite: true
+bookmarks:
+  - id: jer-9-23
+    module: NASB
+    ref: "Jer.9.23-Jer.9.24"
+    labels: [character, knowing]
+    primaryLabel: character
+    note: >-
+      <p>Ovaj ulomak opisuje Božji karakter u <i>tri bitna svojstva</i>:</p>
+      <ol><li><b>Milosrđe</b></li><li><b>Pravda</b></li><li><b>Pravednost</b></li></ol>
+      <p>Ako je svako od njih <i>jednako vrijedno</i>, onda je Božja pravda jednako važna kao i Njegova ljubav.
+      Hvaljenje mudrošću, snagom ili bogatstvom zamjenjuje se <b>poznavanjem Njega</b>.</p>
+  - id: jer-9-24-love
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [love]
+    note: "<p>Hebrejski <i>chesed</i>: vjernost savezu, postojana ljubav koja ne popušta.</p>"
+  - id: jer-9-24-justice
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [justice, righteousness]
+    primaryLabel: justice
+    note: "<p>Usporedi <b>Mih 6,8</b> i <b>Ps 89,14</b>.</p>"
+  - id: jer-9-25
+    module: NASB
+    ref: "Jer.9.25"
+    labels: [promises]
+  - id: ps-33-6
+    module: NASB
+    ref: "Ps.33.6"
+    labels: [sermon]
+    note: "<p>Stvaranje Njegovom <b>riječju</b>: usporedi Post 1,3 i Iv 1,1-3.</p>"
+  - id: ps-33-18
+    module: NASB
+    ref: "Ps.33.18"
+    labels: [sermon, promises]
+    primaryLabel: sermon
+    note: "<p>Oko Gospodnje bdije nad onima koji <i>se uzdaju u Njegovo milosrđe</i>.</p>"
+  - id: ps-33-20
+    module: NASB
+    ref: "Ps.33.20-Ps.33.22"
+    labels: [prayer, sermon]
+    primaryLabel: prayer
+  - id: ps-89-14
+    module: NASB
+    ref: "Ps.89.14"
+    labels: [justice, righteousness, love]
+    primaryLabel: righteousness
+    note: "<p>Pravednost i pravda su <b>temelj</b> Njegova prijestolja.</p>"
+  - id: mic-6-8
+    module: NASB
+    ref: "Mic.6.8"
+    labels: [justice]
+    note: "<ul><li>činiti pravdu</li><li>ljubiti milosrđe</li><li>ponizno hoditi sa svojim Bogom</li></ul>"
+  - id: amos-5-24
+    module: NASB
+    ref: "Amos.5.24"
+    labels: [justice]
+  - id: isa-40-31
+    module: NASB
+    ref: "Isa.40.31"
+    labels: [promises]
+  - id: john-3-16
+    module: NASB
+    ref: "John.3.16"
+    labels: [love]
+    note: "<p>Cijelo Evanđelje u jednom retku.</p>"
+  - id: rom-5-8
+    module: NASB
+    ref: "Rom.5.8"
+    labels: [love]
+  - id: 1john-4-8
+    module: NASB
+    ref: "1John.4.8"
+    labels: [love, character]
+    primaryLabel: love
+    note: "<p><b>Bog je ljubav</b>: ne samo da voli, nego je ljubav Njegova bit.</p>"
+  - id: phil-4-6
+    module: NASB
+    ref: "Phil.4.6-Phil.4.7"
+    labels: [prayer, promises]
+    primaryLabel: prayer
+  - id: matt-13-3
+    module: NASB
+    ref: "Matt.13.3-Matt.13.9"
+    labels: [sower]
+    note: "<p>Četiri vrste tla: <i>put, kamenito tlo, trnje, dobra zemlja</i>.</p>"
+  - id: matt-13-18
+    module: NASB
+    ref: "Matt.13.18-Matt.13.23"
+    labels: [sower]
+    note: "<p>Isus tumači prispodobu: sjeme je <b>riječ o kraljevstvu</b>.</p>"
+  - id: luke-8-11
+    module: NASB
+    ref: "Luke.8.11-Luke.8.15"
+    labels: [sower]
+    note: "<p>Luka dodaje: donose plod <i>ustrajno</i>.</p>"
+studypads:
+  - label: sower
+    entries:
+      - text: >-
+          <h3>Prispodoba o sijaču</h3>
+          <p>Proučavanje Matejeva 13., Markova 4. i Lukina 8. poglavlja. <b>Pitanje:</b> kakvo sam ja danas tlo?</p>
+      - bookmark: matt-13-3
+      - text: >-
+          <p>Isto sjeme pada na svako tlo. Razlika <i>nije u sjemenu</i>, nego u zemlji koja ga prima.</p>
+      - bookmark: matt-13-18
+      - text: >-
+          <p><b>Četiri odgovora na riječ:</b></p>
+          <ol><li>Otme se prije nego što se razumije.</li>
+          <li>Primi se s radošću, ali nema korijena.</li>
+          <li>Uguše je brige i prijevara bogatstva.</li>
+          <li>Čuje se, razumije i <b>donosi plod</b>.</li></ol>
+      - bookmark: luke-8-11
+      - text: "<p>Za malu skupinu: podijelite jedno „trnje“ koje u vašem tjednu guši riječ.</p>"
+workspaces:
+  - name: "Božji karakter"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Jer.9.23"}
+  - name: "Propovijed o Psalmu 33"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.33.6", weight: 1.2}
+      - {document: TSK, category: COMMENTARY, key: "Ps.33.6"}
+    textDisplaySettings:
+      showXrefs: true
+      expandXrefs: true
+  - name: "Biblijske karte"
+    windows:
+      - {document: KretzmannMaps, category: MAPS, key: "Palestine"}
+  - name: "Proučavanje grčkih riječi"
+    windows:
+      - {document: KJV, category: BIBLE, key: "John.2.23"}
+      - {document: BSB, category: BIBLE, key: "John.2.23"}
+      - {document: StrongsRealGreek, category: DICTIONARY, key: "03957", weight: 0.8}
+    textDisplaySettings:
+      strongsMode: 2
+  - name: "Prispodoba o sijaču"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Matt.13.3"}
+      - {category: STUDYPAD, label: sower, weight: 1.3}
+  - name: "Hebrejski i arapski"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.23.1"}
+      - {document: OSHB, category: BIBLE, key: "Ps.23.1"}
+      - {document: AraSVD, category: BIBLE, key: "Ps.23.1"}
+  - name: "Evanđelje po Ivanu"
+    windows:
+      - {document: NASB, category: BIBLE, key: "John.1.1"}
+      - {document: MHC, category: COMMENTARY, key: "John.1.1"}
+  - name: "Dnevno čitanje"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.89.14"}

@@ -1,0 +1,14 @@
+# Marketing captions, fi (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: "Korosta jakeet omilla ryhmillä"
+  formatted-note: "Muistiinpanot oikealla muotoilulla"
+  label-assign: "Järjestä jakeet ryhmiin"
+  crossrefs: "Seuraa ristiviitteitä"
+  map: "Kartat ja kommentaari yhdessä"
+  strongs-parallel: "Alkukieli käden ulottuvilla"
+  studypad: "Opiskele StudyPadien avulla"
+  book-chooser: "Jokainen kirja yhden napautuksen päässä"
+  rtl-parallel: "Monta kirjoitusjärjestelmää rinnakkain"
+  night-split: "Yötila iltalukemiseen"
+  workspaces: "Työtila jokaiseen opiskeluun"
+  search: "Etsi kaikista Raamatuistasi"

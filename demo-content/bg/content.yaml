@@ -1,0 +1,230 @@
+# Demo content for the AndBible 6.0 store screenshots (bg); translated from ../en/content.yaml.
+labels:
+- id: character
+  name: Характер на Бога
+  color: '#FB8C00'
+  favourite: true
+- id: love
+  name: Любов
+  color: '#E91E63'
+  favourite: true
+- id: justice
+  name: Справедливост
+  color: '#3F51B5'
+- id: righteousness
+  name: Праведност
+  color: '#43A047'
+- id: knowing
+  name: Познаване на Бога
+  color: '#8E24AA'
+- id: promises
+  name: Обещания
+  color: '#00ACC1'
+- id: prayer
+  name: Молитва
+  color: '#FDD835'
+- id: sermon
+  name: 'Проповед: Псалм 33'
+  color: '#6D4C41'
+- id: sower
+  name: Притча за сеяча
+  color: '#7CB342'
+  favourite: true
+bookmarks:
+- id: jer-9-23
+  module: NASB
+  ref: Jer.9.23-Jer.9.24
+  labels:
+  - character
+  - knowing
+  primaryLabel: character
+  note: <p>Този пасаж описва характера на Бога чрез <i>три основни качества</i>:</p><ol><li><b>Милост</b></li><li><b>Справедливост</b></li><li><b>Праведност</b></li></ol><p>Ако всяко от тях е с <i>равна стойност</i>, то Божията справедливост е също толкова важна, колкото и Неговата любов. Хвалбата с мъдрост, сила или богатство отстъпва място на <b>познаването на Него</b>.</p>
+- id: jer-9-24-love
+  module: NASB
+  ref: Jer.9.24
+  labels:
+  - love
+  note: '<p>Еврейското <i>хесед</i>: верност по завета, непреклонна любов, която не изоставя.</p>'
+- id: jer-9-24-justice
+  module: NASB
+  ref: Jer.9.24
+  labels:
+  - justice
+  - righteousness
+  primaryLabel: justice
+  note: <p>Сравнете с <b>Мих 6:8</b> и <b>Пс 89:14</b>.</p>
+- id: jer-9-25
+  module: NASB
+  ref: Jer.9.25
+  labels:
+  - promises
+- id: ps-33-6
+  module: NASB
+  ref: Ps.33.6
+  labels:
+  - sermon
+  note: '<p>Сътворение чрез Неговото <b>слово</b>: сравнете Бит 1:3 и Йоан 1:1-3.</p>'
+- id: ps-33-18
+  module: NASB
+  ref: Ps.33.18
+  labels:
+  - sermon
+  - promises
+  primaryLabel: sermon
+  note: <p>Окото на ГОСПОДА е върху онези, които <i>се надяват на Неговата милост</i>.</p>
+- id: ps-33-20
+  module: NASB
+  ref: Ps.33.20-Ps.33.22
+  labels:
+  - prayer
+  - sermon
+  primaryLabel: prayer
+- id: ps-89-14
+  module: NASB
+  ref: Ps.89.14
+  labels:
+  - justice
+  - righteousness
+  - love
+  primaryLabel: righteousness
+  note: <p>Правдата и справедливостта са <b>основата</b> на Неговия престол.</p>
+- id: mic-6-8
+  module: NASB
+  ref: Mic.6.8
+  labels:
+  - justice
+  note: <ul><li>да вършиш правда</li><li>да обичаш милостта</li><li>да ходиш смирено пред своя Бог</li></ul>
+- id: amos-5-24
+  module: NASB
+  ref: Amos.5.24
+  labels:
+  - justice
+- id: isa-40-31
+  module: NASB
+  ref: Isa.40.31
+  labels:
+  - promises
+- id: john-3-16
+  module: NASB
+  ref: John.3.16
+  labels:
+  - love
+  note: <p>Цялото Евангелие в един стих.</p>
+- id: rom-5-8
+  module: NASB
+  ref: Rom.5.8
+  labels:
+  - love
+- id: 1john-4-8
+  module: NASB
+  ref: 1John.4.8
+  labels:
+  - love
+  - character
+  primaryLabel: love
+  note: '<p><b>Бог е любов</b>: не само че обича, но че любовта е Неговата природа.</p>'
+- id: phil-4-6
+  module: NASB
+  ref: Phil.4.6-Phil.4.7
+  labels:
+  - prayer
+  - promises
+  primaryLabel: prayer
+- id: matt-13-3
+  module: NASB
+  ref: Matt.13.3-Matt.13.9
+  labels:
+  - sower
+  note: '<p>Четири вида почва: <i>пътят, каменистите места, тръните, добрата почва</i>.</p>'
+- id: matt-13-18
+  module: NASB
+  ref: Matt.13.18-Matt.13.23
+  labels:
+  - sower
+  note: '<p>Исус обяснява притчата: семето е <b>словото на царството</b>.</p>'
+- id: luke-8-11
+  module: NASB
+  ref: Luke.8.11-Luke.8.15
+  labels:
+  - sower
+  note: '<p>Лука добавя: те дават плод <i>с търпение</i>.</p>'
+studypads:
+- label: sower
+  entries:
+  - text: <h3>Притчата за сеяча</h3><p>Изследване на Матей 13, Марко 4 и Лука 8. <b>Въпрос:</b> каква почва съм днес?</p>
+  - bookmark: matt-13-3
+  - text: <p>Едно и също семе пада върху всяка почва. Разликата е <i>не в семето</i>, а в земята, която го приема.</p>
+  - bookmark: matt-13-18
+  - text: <p><b>Четири отговора на словото:</b></p><ol><li>Грабва се, преди да бъде разбрано.</li><li>Приема се с радост, но няма корен.</li><li>Задушава се от грижи и измамата на богатството.</li><li>Чува се, разбира се и <b>дава плод</b>.</li></ol>
+  - bookmark: luke-8-11
+  - text: '<p>За малката група: споделете един "трън", който задушава словото през вашата седмица.</p>'
+workspaces:
+- name: Характер на Бога
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Jer.9.23
+- name: Проповед по Псалм 33
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Ps.33.6
+    weight: 1.2
+  - document: TSK
+    category: COMMENTARY
+    key: Ps.33.6
+  textDisplaySettings:
+    showXrefs: true
+    expandXrefs: true
+- name: Библейски карти
+  windows:
+  - document: KretzmannMaps
+    category: MAPS
+    key: Palestine
+- name: Изследване на гръцка дума
+  windows:
+  - document: KJV
+    category: BIBLE
+    key: John.2.23
+  - document: BSB
+    category: BIBLE
+    key: John.2.23
+  - document: StrongsRealGreek
+    category: DICTIONARY
+    key: 03957
+    weight: 0.8
+  textDisplaySettings:
+    strongsMode: 2
+- name: Притча за сеяча
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Matt.13.3
+  - category: STUDYPAD
+    label: sower
+    weight: 1.3
+- name: Иврит и арабски
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Ps.23.1
+  - document: OSHB
+    category: BIBLE
+    key: Ps.23.1
+  - document: AraSVD
+    category: BIBLE
+    key: Ps.23.1
+- name: Евангелие от Йоан
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: John.1.1
+  - document: MHC
+    category: COMMENTARY
+    key: John.1.1
+- name: Ежедневно четене
+  windows:
+  - document: NASB
+    category: BIBLE
+    key: Ps.89.14
+search_query: любов

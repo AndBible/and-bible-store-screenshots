@@ -1,0 +1,14 @@
+# Marketing captions, English source (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: "اپنے لیبل سے نشان زد کریں"
+  formatted-note: "حقیقی فارمیٹنگ کے ساتھ نوٹس"
+  label-assign: "لیبل سے آیات کو ترتیب دیں"
+  crossrefs: "حوالہ جات کی پیروی کریں"
+  map: "نقشے اور تفسیر ایک ساتھ"
+  strongs-parallel: "اصل زبان آپ کی انگلیوں پر"
+  studypad: "StudyPad کے ساتھ مطالعہ کریں"
+  book-chooser: "بائبل کی ہر کتاب ایک ٹیپ دور"
+  rtl-parallel: "کئی رسم الخط، ساتھ ساتھ"
+  night-split: "رات کے مطالعے کے لیے ڈارک موڈ"
+  workspaces: "ہر مطالعے کے لیے ورک اسپیس"
+  search: "اپنی تمام بائبلوں میں تلاش کریں"

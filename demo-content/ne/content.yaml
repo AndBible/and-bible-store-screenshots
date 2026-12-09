@@ -1,0 +1,148 @@
+# ne demo content for the AndBible 6.0 store screenshots (translation of ../en/content.yaml).
+search_query: प्रेम
+labels:
+- {id: character, name: परमेश्वरको चरित्र, color: '#FB8C00', favourite: true}
+- {id: love, name: प्रेम, color: '#E91E63', favourite: true}
+- {id: justice, name: न्याय, color: '#3F51B5'}
+- {id: righteousness, name: धार्मिकता, color: '#43A047'}
+- {id: knowing, name: परमेश्वरलाई चिन्नु, color: '#8E24AA'}
+- {id: promises, name: प्रतिज्ञाहरू, color: '#00ACC1'}
+- {id: prayer, name: प्रार्थना, color: '#FDD835'}
+- {id: sermon, name: 'प्रवचन: भजनसंग्रह ३३', color: '#6D4C41'}
+- {id: sower, name: बीउ छर्नेको दृष्टान्त, color: '#7CB342', favourite: true}
+bookmarks:
+- id: jer-9-23
+  module: NASB
+  ref: Jer.9.23-Jer.9.24
+  labels: [character, knowing]
+  primaryLabel: character
+  note: <p>यो खण्डले परमेश्वरको चरित्रलाई <i>तीन आवश्यक गुणहरूमा</i> वर्णन गर्छ:</p><ol><li><b>अटल प्रेम</b></li><li><b>न्याय</b></li><li><b>धार्मिकता</b></li></ol><p>यीमध्ये प्रत्येक <i>बराबर मूल्यवान</i> हुन् भने परमेश्वरको न्याय उहाँको प्रेम जत्तिकै महत्त्वपूर्ण छ। बुद्धि, शक्ति वा धनको घमण्डको ठाउँमा <b>उहाँलाई चिन्नु</b> आउँछ।</p>
+- id: jer-9-24-love
+  module: NASB
+  ref: Jer.9.24
+  labels: [love]
+  note: '<p>हिब्रू <i>chesed</i>: करारप्रतिको वफादारी, नछोड्ने अटल प्रेम।</p>'
+- id: jer-9-24-justice
+  module: NASB
+  ref: Jer.9.24
+  labels: [justice, righteousness]
+  primaryLabel: justice
+  note: <p><b>मीका ६:८</b> र <b>भज ८९:१४</b> तुलना गर्नुहोस्।</p>
+- id: jer-9-25
+  module: NASB
+  ref: Jer.9.25
+  labels: [promises]
+- id: ps-33-6
+  module: NASB
+  ref: Ps.33.6
+  labels: [sermon]
+  note: '<p>उहाँको <b>वचन</b>द्वारा सृष्टि: उत्पत्ति १:३ र यूहन्ना १:१-३ तुलना गर्नुहोस्।</p>'
+- id: ps-33-18
+  module: NASB
+  ref: Ps.33.18
+  labels: [sermon, promises]
+  primaryLabel: sermon
+  note: <p>परमप्रभुको दृष्टि <i>उहाँको अटल प्रेममा आशा राख्नेहरू</i> माथि छ।</p>
+- id: ps-33-20
+  module: NASB
+  ref: Ps.33.20-Ps.33.22
+  labels: [prayer, sermon]
+  primaryLabel: prayer
+- id: ps-89-14
+  module: NASB
+  ref: Ps.89.14
+  labels: [justice, righteousness, love]
+  primaryLabel: righteousness
+  note: <p>धार्मिकता र न्याय उहाँको सिंहासनको <b>जग</b> हुन्।</p>
+- id: mic-6-8
+  module: NASB
+  ref: Mic.6.8
+  labels: [justice]
+  note: <ul><li>न्याय गर्नु</li><li>कृपालाई प्रेम गर्नु</li><li>नम्रतासाथ आफ्ना परमेश्वरसँग हिँड्नु</li></ul>
+- id: amos-5-24
+  module: NASB
+  ref: Amos.5.24
+  labels: [justice]
+- id: isa-40-31
+  module: NASB
+  ref: Isa.40.31
+  labels: [promises]
+- id: john-3-16
+  module: NASB
+  ref: John.3.16
+  labels: [love]
+  note: <p>एउटै पदमा सम्पूर्ण सुसमाचार।</p>
+- id: rom-5-8
+  module: NASB
+  ref: Rom.5.8
+  labels: [love]
+- id: 1john-4-8
+  module: NASB
+  ref: 1John.4.8
+  labels: [love, character]
+  primaryLabel: love
+  note: '<p><b>परमेश्वर प्रेम हुनुहुन्छ</b>: उहाँले प्रेम गर्नुहुन्छ भन्ने मात्र होइन, प्रेम नै उहाँको स्वभाव हो।</p>'
+- id: phil-4-6
+  module: NASB
+  ref: Phil.4.6-Phil.4.7
+  labels: [prayer, promises]
+  primaryLabel: prayer
+- id: matt-13-3
+  module: NASB
+  ref: Matt.13.3-Matt.13.9
+  labels: [sower]
+  note: '<p>चार किसिमका माटो: <i>बाटो, ढुङ्गाले भरिएको ठाउँ, काँडाहरू, असल माटो</i>।</p>'
+- id: matt-13-18
+  module: NASB
+  ref: Matt.13.18-Matt.13.23
+  labels: [sower]
+  note: '<p>येशूले दृष्टान्त बुझाउनुहुन्छ: बीउ <b>राज्यको वचन</b> हो।</p>'
+- id: luke-8-11
+  module: NASB
+  ref: Luke.8.11-Luke.8.15
+  labels: [sower]
+  note: '<p>लूका थप्छन्: तिनीहरूले <i>धैर्यसाथ</i> फल फलाउँछन्।</p>'
+studypads:
+- label: sower
+  entries:
+  - {text: '<h3>बीउ छर्नेको दृष्टान्त</h3><p>मत्ती १३, मर्कूस ४ र लूका ८ को अध्ययन। <b>प्रश्न:</b> आज म कस्तो माटो हुँ?</p>'}
+  - {bookmark: matt-13-3}
+  - {text: '<p>उही बीउ सबै किसिमका माटोमा पर्छ। फरक <i>बीउमा होइन</i>, त्यसलाई ग्रहण गर्ने भूमिमा हुन्छ।</p>'}
+  - {bookmark: matt-13-18}
+  - {text: '<p><b>वचनप्रति चार प्रतिक्रिया:</b></p><ol><li>बुझ्नुअघि नै खोसिन्छ।</li><li>आनन्दसाथ ग्रहण गरिन्छ, तर जरा हुँदैन।</li><li>चिन्ता र धनको छलले निस्सास्सिन्छ।</li><li>सुनिन्छ, बुझिन्छ र <b>फल फल्छ</b>।</li></ol>'}
+  - {bookmark: luke-8-11}
+  - {text: '<p>सानो समूहका लागि: यस हप्ता वचनलाई निसास्ने एउटा "काँडा" बाँड्नुहोस्।</p>'}
+workspaces:
+- name: परमेश्वरको चरित्र
+  windows:
+  - {document: NASB, category: BIBLE, key: Jer.9.23}
+- name: भजनसंग्रह ३३ को प्रवचन
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.33.6, weight: 1.2}
+  - {document: TSK, category: COMMENTARY, key: Ps.33.6}
+  textDisplaySettings: {showXrefs: true, expandXrefs: true}
+- name: बाइबलका नक्साहरू
+  windows:
+  - {document: KretzmannMaps, category: MAPS, key: Palestine}
+- name: ग्रीक शब्द अध्ययन
+  windows:
+  - {document: KJV, category: BIBLE, key: John.2.23}
+  - {document: BSB, category: BIBLE, key: John.2.23}
+  - {document: StrongsRealGreek, category: DICTIONARY, key: 03957, weight: 0.8}
+  textDisplaySettings: {strongsMode: 2}
+- name: बीउ छर्नेको दृष्टान्त
+  windows:
+  - {document: NASB, category: BIBLE, key: Matt.13.3}
+  - {category: STUDYPAD, label: sower, weight: 1.3}
+- name: हिब्रू र अरबी
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.23.1}
+  - {document: OSHB, category: BIBLE, key: Ps.23.1}
+  - {document: AraSVD, category: BIBLE, key: Ps.23.1}
+- name: यूहन्नाको सुसमाचार
+  windows:
+  - {document: NASB, category: BIBLE, key: John.1.1}
+  - {document: MHC, category: COMMENTARY, key: John.1.1}
+- name: दैनिक पढाइ
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.89.14}

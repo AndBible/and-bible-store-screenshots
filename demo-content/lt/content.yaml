@@ -1,0 +1,186 @@
+# Demo content (lt) for the AndBible 6.0 store screenshots.
+# Every workspace is one screenshot scene (see ../../shots.yaml, field `workspace`).
+# Modules: see ../modules.yaml (en). All are freely installable from the app's own repositories.
+labels:
+  - id: character
+    name: "Dievo charakteris"
+    color: "#FB8C00"
+    favourite: true
+  - id: love
+    name: "Meilė"
+    color: "#E91E63"
+    favourite: true
+  - id: justice
+    name: "Teisingumas"
+    color: "#3F51B5"
+  - id: righteousness
+    name: "Teisumas"
+    color: "#43A047"
+  - id: knowing
+    name: "Dievo pažinimas"
+    color: "#8E24AA"
+  - id: promises
+    name: "Pažadai"
+    color: "#00ACC1"
+  - id: prayer
+    name: "Malda"
+    color: "#FDD835"
+  - id: sermon
+    name: "Pamokslas: 33 psalmė"
+    color: "#6D4C41"
+  - id: sower
+    name: "Palyginimas apie sėjėją"
+    color: "#7CB342"
+    favourite: true
+bookmarks:
+  - id: jer-9-23
+    module: NASB
+    ref: "Jer.9.23-Jer.9.24"
+    labels: [character, knowing]
+    primaryLabel: character
+    note: >-
+      <p>Ši ištrauka apibūdina Dievo charakterį <i>trimis esminėmis savybėmis</i>:</p>
+      <ol><li><b>Gerumas</b></li><li><b>Teisingumas</b></li><li><b>Teisumas</b></li></ol>
+      <p>Jei kiekviena iš jų yra <i>vienodai svarbi</i>, tai Dievo teisingumas yra toks pat svarbus kaip Jo meilė.
+      Pasigyrimą išmintimi, galia ar turtais pakeičia <b>Jo pažinimas</b>.</p>
+  - id: jer-9-24-love
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [love]
+    note: "<p>Hebrajiškai <i>chesed</i>: ištikimybė sandorai, tvirta meilė, kuri nepaleidžia.</p>"
+  - id: jer-9-24-justice
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [justice, righteousness]
+    primaryLabel: justice
+    note: "<p>Palyginkite <b>Mch 6,8</b> ir <b>Ps 89,14</b>.</p>"
+  - id: jer-9-25
+    module: NASB
+    ref: "Jer.9.25"
+    labels: [promises]
+  - id: ps-33-6
+    module: NASB
+    ref: "Ps.33.6"
+    labels: [sermon]
+    note: "<p>Kūrinija per Jo <b>žodį</b>: palyginkite Pr 1,3 ir Jn 1,1-3.</p>"
+  - id: ps-33-18
+    module: NASB
+    ref: "Ps.33.18"
+    labels: [sermon, promises]
+    primaryLabel: sermon
+    note: "<p>VIEŠPATIES akys žvelgia į tuos, kurie <i>tikisi Jo gerumo</i>.</p>"
+  - id: ps-33-20
+    module: NASB
+    ref: "Ps.33.20-Ps.33.22"
+    labels: [prayer, sermon]
+    primaryLabel: prayer
+  - id: ps-89-14
+    module: NASB
+    ref: "Ps.89.14"
+    labels: [justice, righteousness, love]
+    primaryLabel: righteousness
+    note: "<p>Teisumas ir teisingumas yra Jo sosto <b>pagrindas</b>.</p>"
+  - id: mic-6-8
+    module: NASB
+    ref: "Mic.6.8"
+    labels: [justice]
+    note: "<ul><li>vykdyti teisingumą</li><li>mylėti gailestingumą</li><li>nuolankiai vaikščioti su savo Dievu</li></ul>"
+  - id: amos-5-24
+    module: NASB
+    ref: "Amos.5.24"
+    labels: [justice]
+  - id: isa-40-31
+    module: NASB
+    ref: "Isa.40.31"
+    labels: [promises]
+  - id: john-3-16
+    module: NASB
+    ref: "John.3.16"
+    labels: [love]
+    note: "<p>Visa Evangelija vienoje eilutėje.</p>"
+  - id: rom-5-8
+    module: NASB
+    ref: "Rom.5.8"
+    labels: [love]
+  - id: 1john-4-8
+    module: NASB
+    ref: "1John.4.8"
+    labels: [love, character]
+    primaryLabel: love
+    note: "<p><b>Dievas yra meilė</b>: ne tik tai, kad Jis myli, bet kad meilė yra Jo prigimtis.</p>"
+  - id: phil-4-6
+    module: NASB
+    ref: "Phil.4.6-Phil.4.7"
+    labels: [prayer, promises]
+    primaryLabel: prayer
+  - id: matt-13-3
+    module: NASB
+    ref: "Matt.13.3-Matt.13.9"
+    labels: [sower]
+    note: "<p>Keturios dirvos rūšys: <i>kelias, uolėta vieta, erškėčiai, gera žemė</i>.</p>"
+  - id: matt-13-18
+    module: NASB
+    ref: "Matt.13.18-Matt.13.23"
+    labels: [sower]
+    note: "<p>Jėzus paaiškina palyginimą: sėkla yra <b>karalystės žodis</b>.</p>"
+  - id: luke-8-11
+    module: NASB
+    ref: "Luke.8.11-Luke.8.15"
+    labels: [sower]
+    note: "<p>Lukas priduria: jie neša vaisių <i>ištvermingai</i>.</p>"
+studypads:
+  - label: sower
+    entries:
+      - text: >-
+          <h3>Palyginimas apie sėjėją</h3>
+          <p>Mato 13, Morkaus 4 ir Luko 8 skyrių studija. <b>Klausimas:</b> kokia dirva esu šiandien?</p>
+      - bookmark: matt-13-3
+      - text: >-
+          <p>Ta pati sėkla krinta į bet kokią dirvą. Skirtumas yra <i>ne sėkloje</i>, o žemėje, kuri ją priima.</p>
+      - bookmark: matt-13-18
+      - text: >-
+          <p><b>Keturi atsakai į žodį:</b></p>
+          <ol><li>Jis išplėšiamas, kol dar nesuprastas.</li>
+          <li>Priimamas su džiaugsmu, bet neturi šaknų.</li>
+          <li>Jį užgniaužia rūpesčiai ir turto klastingumas.</li>
+          <li>Jis išgirstamas, suprantamas ir <b>neša vaisių</b>.</li></ol>
+      - bookmark: luke-8-11
+      - text: "<p>Mažajai grupei: pasidalykite vienu „erškėčiu\", kuris šią savaitę užgniaužia žodį.</p>"
+workspaces:
+  - name: "Dievo charakteris"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Jer.9.23"}
+  - name: "33 psalmės pamokslas"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.33.6", weight: 1.2}
+      - {document: TSK, category: COMMENTARY, key: "Ps.33.6"}
+    textDisplaySettings:
+      showXrefs: true
+      expandXrefs: true
+  - name: "Biblijos žemėlapiai"
+    windows:
+      - {document: KretzmannMaps, category: MAPS, key: "Palestine"}
+  - name: "Graikiškų žodžių studija"
+    windows:
+      - {document: KJV, category: BIBLE, key: "John.2.23"}
+      - {document: BSB, category: BIBLE, key: "John.2.23"}
+      - {document: StrongsRealGreek, category: DICTIONARY, key: "03957", weight: 0.8}
+    textDisplaySettings:
+      strongsMode: 2
+  - name: "Palyginimas apie sėjėją"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Matt.13.3"}
+      - {category: STUDYPAD, label: sower, weight: 1.3}
+  - name: "Hebrajų ir arabų kalbos"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.23.1"}
+      - {document: OSHB, category: BIBLE, key: "Ps.23.1"}
+      - {document: AraSVD, category: BIBLE, key: "Ps.23.1"}
+  - name: "Evangelija pagal Joną"
+    windows:
+      - {document: NASB, category: BIBLE, key: "John.1.1"}
+      - {document: MHC, category: COMMENTARY, key: "John.1.1"}
+  - name: "Kasdienis skaitymas"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.89.14"}
+search_query: "meilė"

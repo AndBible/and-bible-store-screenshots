@@ -1,0 +1,148 @@
+# th demo content for the AndBible 6.0 store screenshots (translation of ../en/content.yaml).
+search_query: รัก
+labels:
+- {id: character, name: พระลักษณะของพระเจ้า, color: '#FB8C00', favourite: true}
+- {id: love, name: ความรัก, color: '#E91E63', favourite: true}
+- {id: justice, name: ความยุติธรรม, color: '#3F51B5'}
+- {id: righteousness, name: ความชอบธรรม, color: '#43A047'}
+- {id: knowing, name: การรู้จักพระเจ้า, color: '#8E24AA'}
+- {id: promises, name: พระสัญญา, color: '#00ACC1'}
+- {id: prayer, name: การอธิษฐาน, color: '#FDD835'}
+- {id: sermon, name: 'เทศนา: สดุดี 33', color: '#6D4C41'}
+- {id: sower, name: คำอุปมาเรื่องผู้หว่าน, color: '#7CB342', favourite: true}
+bookmarks:
+- id: jer-9-23
+  module: NASB
+  ref: Jer.9.23-Jer.9.24
+  labels: [character, knowing]
+  primaryLabel: character
+  note: <p>ข้อความนี้บรรยายพระลักษณะของพระเจ้าใน<i>สามคุณลักษณะสำคัญ</i>:</p><ol><li><b>ความรักมั่นคง</b></li><li><b>ความยุติธรรม</b></li><li><b>ความชอบธรรม</b></li></ol><p>ถ้าแต่ละอย่าง<i>มีค่าเท่ากัน</i> ความยุติธรรมของพระเจ้าก็สำคัญเท่ากับความรักของพระองค์ การอวดในปัญญา กำลัง หรือความมั่งคั่ง ถูกแทนที่ด้วย<b>การรู้จักพระองค์</b></p>
+- id: jer-9-24-love
+  module: NASB
+  ref: Jer.9.24
+  labels: [love]
+  note: '<p>ภาษาฮีบรู <i>chesed</i>: ความซื่อสัตย์ต่อพันธสัญญา ความรักมั่นคงที่ไม่ทอดทิ้ง</p>'
+- id: jer-9-24-justice
+  module: NASB
+  ref: Jer.9.24
+  labels: [justice, righteousness]
+  primaryLabel: justice
+  note: <p>เปรียบเทียบ <b>มีคาห์ 6:8</b> และ <b>สดุดี 89:14</b></p>
+- id: jer-9-25
+  module: NASB
+  ref: Jer.9.25
+  labels: [promises]
+- id: ps-33-6
+  module: NASB
+  ref: Ps.33.6
+  labels: [sermon]
+  note: '<p>การทรงสร้างด้วย<b>พระวจนะ</b>ของพระองค์: เปรียบเทียบ ปฐมกาล 1:3 และ ยอห์น 1:1-3</p>'
+- id: ps-33-18
+  module: NASB
+  ref: Ps.33.18
+  labels: [sermon, promises]
+  primaryLabel: sermon
+  note: <p>พระเนตรของพระเจ้าจับจ้องผู้ที่<i>วางใจในความรักมั่นคงของพระองค์</i></p>
+- id: ps-33-20
+  module: NASB
+  ref: Ps.33.20-Ps.33.22
+  labels: [prayer, sermon]
+  primaryLabel: prayer
+- id: ps-89-14
+  module: NASB
+  ref: Ps.89.14
+  labels: [justice, righteousness, love]
+  primaryLabel: righteousness
+  note: <p>ความชอบธรรมและความยุติธรรมเป็น<b>รากฐาน</b>แห่งพระที่นั่งของพระองค์</p>
+- id: mic-6-8
+  module: NASB
+  ref: Mic.6.8
+  labels: [justice]
+  note: <ul><li>กระทำความยุติธรรม</li><li>รักความเมตตา</li><li>ดำเนินกับพระเจ้าของเจ้าด้วยใจถ่อม</li></ul>
+- id: amos-5-24
+  module: NASB
+  ref: Amos.5.24
+  labels: [justice]
+- id: isa-40-31
+  module: NASB
+  ref: Isa.40.31
+  labels: [promises]
+- id: john-3-16
+  module: NASB
+  ref: John.3.16
+  labels: [love]
+  note: <p>ข่าวประเสริฐทั้งหมดในข้อเดียว</p>
+- id: rom-5-8
+  module: NASB
+  ref: Rom.5.8
+  labels: [love]
+- id: 1john-4-8
+  module: NASB
+  ref: 1John.4.8
+  labels: [love, character]
+  primaryLabel: love
+  note: '<p><b>พระเจ้าทรงเป็นความรัก</b>: ไม่ใช่เพียงว่าพระองค์ทรงรัก แต่ความรักคือพระลักษณะของพระองค์</p>'
+- id: phil-4-6
+  module: NASB
+  ref: Phil.4.6-Phil.4.7
+  labels: [prayer, promises]
+  primaryLabel: prayer
+- id: matt-13-3
+  module: NASB
+  ref: Matt.13.3-Matt.13.9
+  labels: [sower]
+  note: '<p>ดินสี่ชนิด: <i>ริมทาง ที่ดินปนหิน ท่ามกลางหนาม ดินดี</i></p>'
+- id: matt-13-18
+  module: NASB
+  ref: Matt.13.18-Matt.13.23
+  labels: [sower]
+  note: '<p>พระเยซูทรงอธิบายคำอุปมา: เมล็ดพืชคือ<b>พระวจนะแห่งอาณาจักร</b></p>'
+- id: luke-8-11
+  module: NASB
+  ref: Luke.8.11-Luke.8.15
+  labels: [sower]
+  note: '<p>ลูกากล่าวเพิ่ม: เขาเกิดผล<i>ด้วยความเพียรพยายาม</i></p>'
+studypads:
+- label: sower
+  entries:
+  - {text: '<h3>คำอุปมาเรื่องผู้หว่าน</h3><p>การศึกษามัทธิว 13 มาระโก 4 และลูกา 8 <b>คำถาม:</b> วันนี้ฉันเป็นดินแบบไหน?</p>'}
+  - {bookmark: matt-13-3}
+  - {text: <p>เมล็ดพืชเดียวกันตกลงบนดินทุกชนิด ความต่างอยู่ที่<i>ไม่ใช่เมล็ด</i> แต่อยู่ที่ดินที่รับมัน</p>}
+  - {bookmark: matt-13-18}
+  - {text: '<p><b>สี่การตอบสนองต่อพระวจนะ:</b></p><ol><li>ถูกชิงไปก่อนที่จะเข้าใจ</li><li>รับด้วยความยินดี แต่ไม่มีราก</li><li>ถูกความกังวลและความหลอกลวงของทรัพย์สมบัติรัดไว้</li><li>ได้ยิน เข้าใจ และ<b>เกิดผล</b></li></ol>'}
+  - {bookmark: luke-8-11}
+  - {text: '<p>สำหรับกลุ่มย่อย: แบ่งปัน "หนาม" หนึ่งอย่างที่รัดพระวจนะในสัปดาห์ของคุณ</p>'}
+workspaces:
+- name: พระลักษณะของพระเจ้า
+  windows:
+  - {document: NASB, category: BIBLE, key: Jer.9.23}
+- name: เทศนาสดุดี 33
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.33.6, weight: 1.2}
+  - {document: TSK, category: COMMENTARY, key: Ps.33.6}
+  textDisplaySettings: {showXrefs: true, expandXrefs: true}
+- name: แผนที่พระคัมภีร์
+  windows:
+  - {document: KretzmannMaps, category: MAPS, key: Palestine}
+- name: ศึกษาคำภาษากรีก
+  windows:
+  - {document: KJV, category: BIBLE, key: John.2.23}
+  - {document: BSB, category: BIBLE, key: John.2.23}
+  - {document: StrongsRealGreek, category: DICTIONARY, key: 03957, weight: 0.8}
+  textDisplaySettings: {strongsMode: 2}
+- name: คำอุปมาเรื่องผู้หว่าน
+  windows:
+  - {document: NASB, category: BIBLE, key: Matt.13.3}
+  - {category: STUDYPAD, label: sower, weight: 1.3}
+- name: ฮีบรูและอาหรับ
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.23.1}
+  - {document: OSHB, category: BIBLE, key: Ps.23.1}
+  - {document: AraSVD, category: BIBLE, key: Ps.23.1}
+- name: พระกิตติคุณยอห์น
+  windows:
+  - {document: NASB, category: BIBLE, key: John.1.1}
+  - {document: MHC, category: COMMENTARY, key: John.1.1}
+- name: การอ่านประจำวัน
+  windows:
+  - {document: NASB, category: BIBLE, key: Ps.89.14}

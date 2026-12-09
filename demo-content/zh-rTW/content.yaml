@@ -1,0 +1,186 @@
+# Demo content (zh-rTW) for the AndBible 6.0 store screenshots.
+# Every workspace is one screenshot scene (see ../../shots.yaml, field `workspace`).
+# Modules: see ../modules.yaml (en). All are freely installable from the app's own repositories.
+labels:
+  - id: character
+    name: "神的屬性"
+    color: "#FB8C00"
+    favourite: true
+  - id: love
+    name: "愛"
+    color: "#E91E63"
+    favourite: true
+  - id: justice
+    name: "公義"
+    color: "#3F51B5"
+  - id: righteousness
+    name: "義"
+    color: "#43A047"
+  - id: knowing
+    name: "認識神"
+    color: "#8E24AA"
+  - id: promises
+    name: "應許"
+    color: "#00ACC1"
+  - id: prayer
+    name: "禱告"
+    color: "#FDD835"
+  - id: sermon
+    name: "講道：詩篇 33 篇"
+    color: "#6D4C41"
+  - id: sower
+    name: "撒種的比喻"
+    color: "#7CB342"
+    favourite: true
+bookmarks:
+  - id: jer-9-23
+    module: NASB
+    ref: "Jer.9.23-Jer.9.24"
+    labels: [character, knowing]
+    primaryLabel: character
+    note: >-
+      <p>這段經文以<i>三個基本屬性</i>描述神的屬性：</p>
+      <ol><li><b>慈愛</b></li><li><b>公平</b></li><li><b>公義</b></li></ol>
+      <p>若這三者<i>同等重要</i>，那麼神的公平就和祂的慈愛一樣重要。
+      對智慧、勇力或財富的誇耀，被<b>認識祂</b>所取代。</p>
+  - id: jer-9-24-love
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [love]
+    note: "<p>希伯來文 <i>chesed</i>：約的忠誠，不放手的堅定慈愛。</p>"
+  - id: jer-9-24-justice
+    module: NASB
+    ref: "Jer.9.24"
+    labels: [justice, righteousness]
+    primaryLabel: justice
+    note: "<p>比較<b>彌 6:8</b> 和<b>詩 89:14</b>。</p>"
+  - id: jer-9-25
+    module: NASB
+    ref: "Jer.9.25"
+    labels: [promises]
+  - id: ps-33-6
+    module: NASB
+    ref: "Ps.33.6"
+    labels: [sermon]
+    note: "<p>藉祂的<b>話語</b>創造：比較創 1:3 和約 1:1-3。</p>"
+  - id: ps-33-18
+    module: NASB
+    ref: "Ps.33.18"
+    labels: [sermon, promises]
+    primaryLabel: sermon
+    note: "<p>耶和華的眼目看顧那些<i>盼望祂慈愛</i>的人。</p>"
+  - id: ps-33-20
+    module: NASB
+    ref: "Ps.33.20-Ps.33.22"
+    labels: [prayer, sermon]
+    primaryLabel: prayer
+  - id: ps-89-14
+    module: NASB
+    ref: "Ps.89.14"
+    labels: [justice, righteousness, love]
+    primaryLabel: righteousness
+    note: "<p>公義和公平是祂寶座的<b>根基</b>。</p>"
+  - id: mic-6-8
+    module: NASB
+    ref: "Mic.6.8"
+    labels: [justice]
+    note: "<ul><li>行公義</li><li>好憐憫</li><li>存謙卑的心與你的神同行</li></ul>"
+  - id: amos-5-24
+    module: NASB
+    ref: "Amos.5.24"
+    labels: [justice]
+  - id: isa-40-31
+    module: NASB
+    ref: "Isa.40.31"
+    labels: [promises]
+  - id: john-3-16
+    module: NASB
+    ref: "John.3.16"
+    labels: [love]
+    note: "<p>整本福音濃縮在一節經文裡。</p>"
+  - id: rom-5-8
+    module: NASB
+    ref: "Rom.5.8"
+    labels: [love]
+  - id: 1john-4-8
+    module: NASB
+    ref: "1John.4.8"
+    labels: [love, character]
+    primaryLabel: love
+    note: "<p><b>神就是愛</b>：不只是祂愛人，而是愛就是祂的本性。</p>"
+  - id: phil-4-6
+    module: NASB
+    ref: "Phil.4.6-Phil.4.7"
+    labels: [prayer, promises]
+    primaryLabel: prayer
+  - id: matt-13-3
+    module: NASB
+    ref: "Matt.13.3-Matt.13.9"
+    labels: [sower]
+    note: "<p>四種土壤：<i>路旁、石頭地、荊棘、好土</i>。</p>"
+  - id: matt-13-18
+    module: NASB
+    ref: "Matt.13.18-Matt.13.23"
+    labels: [sower]
+    note: "<p>耶穌解釋這個比喻：種子就是<b>天國的道</b>。</p>"
+  - id: luke-8-11
+    module: NASB
+    ref: "Luke.8.11-Luke.8.15"
+    labels: [sower]
+    note: "<p>路加補充說：他們<i>忍耐</i>結實。</p>"
+studypads:
+  - label: sower
+    entries:
+      - text: >-
+          <h3>撒種的比喻</h3>
+          <p>研讀馬太福音 13 章、馬可福音 4 章和路加福音 8 章。<b>問題：</b>今天的我是哪一種土壤？</p>
+      - bookmark: matt-13-3
+      - text: >-
+          <p>同樣的種子落在每一種土壤上。差別<i>不在種子</i>，而在接受種子的土地。</p>
+      - bookmark: matt-13-18
+      - text: >-
+          <p><b>對道的四種回應：</b></p>
+          <ol><li>還沒領會就被奪去了。</li>
+          <li>歡喜領受，卻沒有根。</li>
+          <li>被憂慮和錢財的迷惑所蒙蔽。</li>
+          <li>聽見、明白並且<b>結出果實</b>。</li></ol>
+      - bookmark: luke-8-11
+      - text: "<p>給小組：分享本週一根擠壓了神話語的「荊棘」。</p>"
+workspaces:
+  - name: "神的屬性"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Jer.9.23"}
+  - name: "詩篇 33 篇講道"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.33.6", weight: 1.2}
+      - {document: TSK, category: COMMENTARY, key: "Ps.33.6"}
+    textDisplaySettings:
+      showXrefs: true
+      expandXrefs: true
+  - name: "聖經地圖"
+    windows:
+      - {document: KretzmannMaps, category: MAPS, key: "Palestine"}
+  - name: "希臘文字詞研究"
+    windows:
+      - {document: KJV, category: BIBLE, key: "John.2.23"}
+      - {document: BSB, category: BIBLE, key: "John.2.23"}
+      - {document: StrongsRealGreek, category: DICTIONARY, key: "03957", weight: 0.8}
+    textDisplaySettings:
+      strongsMode: 2
+  - name: "撒種的比喻"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Matt.13.3"}
+      - {category: STUDYPAD, label: sower, weight: 1.3}
+  - name: "希伯來文與阿拉伯文"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.23.1"}
+      - {document: OSHB, category: BIBLE, key: "Ps.23.1"}
+      - {document: AraSVD, category: BIBLE, key: "Ps.23.1"}
+  - name: "約翰福音"
+    windows:
+      - {document: NASB, category: BIBLE, key: "John.1.1"}
+      - {document: MHC, category: COMMENTARY, key: "John.1.1"}
+  - name: "每日讀經"
+    windows:
+      - {document: NASB, category: BIBLE, key: "Ps.89.14"}
+search_query: "愛"

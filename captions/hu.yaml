@@ -1,0 +1,14 @@
+# Marketing captions, hu (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: "Kiemelés saját címkékkel"
+  formatted-note: "Valódi formázású jegyzetek"
+  label-assign: "Rendszerezd a verseket címkékkel"
+  crossrefs: "Kövesd a kereszthivatkozásokat"
+  map: "Térkép és kommentár együtt"
+  strongs-parallel: "Az eredeti nyelv karnyújtásnyira"
+  studypad: "Tanulj Jegyzetlapokkal"
+  book-chooser: "Minden bibliai könyv egy érintésre"
+  rtl-parallel: "Sok írásrendszer egymás mellett"
+  night-split: "Sötét mód az esti olvasáshoz"
+  workspaces: "Munkaterület minden tanulmányhoz"
+  search: "Keresés az összes Bibliádban"

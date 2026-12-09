@@ -1,0 +1,230 @@
+# nb demo content for the AndBible 6.0 store screenshots (translated from ../en/content.yaml).
+search_query: kjærlighet
+bookmarks:
+- id: jer-9-23
+  labels:
+  - character
+  - knowing
+  module: NASB
+  note: <p>Denne teksten beskriver Guds karakter gjennom <i>tre vesentlige egenskaper</i>:</p> <ol><li><b>Miskunn</b></li><li><b>Rett</b></li><li><b>Rettferd</b></li></ol> <p>Hvis hver av dem har <i>samme verdi</i>, er Guds rett like viktig som hans kjærlighet. Å rose seg av visdom, styrke eller rikdom blir erstattet av å <b>kjenne ham</b>.</p>
+  primaryLabel: character
+  ref: Jer.9.23-Jer.9.24
+- id: jer-9-24-love
+  labels:
+  - love
+  module: NASB
+  note: '<p>Hebraisk <i>chesed</i>: paktstrofasthet, en trofast kjærlighet som ikke slipper taket.</p>'
+  ref: Jer.9.24
+- id: jer-9-24-justice
+  labels:
+  - justice
+  - righteousness
+  module: NASB
+  note: <p>Sammenlign <b>Mika 6:8</b> og <b>Sal 89:14</b>.</p>
+  primaryLabel: justice
+  ref: Jer.9.24
+- id: jer-9-25
+  labels:
+  - promises
+  module: NASB
+  ref: Jer.9.25
+- id: ps-33-6
+  labels:
+  - sermon
+  module: NASB
+  note: '<p>Skapelsen ved hans <b>ord</b>: sammenlign 1 Mos 1:3 og Joh 1:1-3.</p>'
+  ref: Ps.33.6
+- id: ps-33-18
+  labels:
+  - sermon
+  - promises
+  module: NASB
+  note: <p>Herrens øye hviler på dem som <i>håper på hans miskunn</i>.</p>
+  primaryLabel: sermon
+  ref: Ps.33.18
+- id: ps-33-20
+  labels:
+  - prayer
+  - sermon
+  module: NASB
+  primaryLabel: prayer
+  ref: Ps.33.20-Ps.33.22
+- id: ps-89-14
+  labels:
+  - justice
+  - righteousness
+  - love
+  module: NASB
+  note: <p>Rettferd og rett er <b>grunnvollen</b> for hans trone.</p>
+  primaryLabel: righteousness
+  ref: Ps.89.14
+- id: mic-6-8
+  labels:
+  - justice
+  module: NASB
+  note: <ul><li>gjøre rett</li><li>elske miskunn</li><li>vandre ydmykt med din Gud</li></ul>
+  ref: Mic.6.8
+- id: amos-5-24
+  labels:
+  - justice
+  module: NASB
+  ref: Amos.5.24
+- id: isa-40-31
+  labels:
+  - promises
+  module: NASB
+  ref: Isa.40.31
+- id: john-3-16
+  labels:
+  - love
+  module: NASB
+  note: <p>Hele evangeliet i ett eneste vers.</p>
+  ref: John.3.16
+- id: rom-5-8
+  labels:
+  - love
+  module: NASB
+  ref: Rom.5.8
+- id: 1john-4-8
+  labels:
+  - love
+  - character
+  module: NASB
+  note: '<p><b>Gud er kjærlighet</b>: ikke bare at han elsker, men at kjærligheten er hans vesen.</p>'
+  primaryLabel: love
+  ref: 1John.4.8
+- id: phil-4-6
+  labels:
+  - prayer
+  - promises
+  module: NASB
+  primaryLabel: prayer
+  ref: Phil.4.6-Phil.4.7
+- id: matt-13-3
+  labels:
+  - sower
+  module: NASB
+  note: '<p>Fire slags jordsmonn: <i>veien, steingrunn, torner, god jord</i>.</p>'
+  ref: Matt.13.3-Matt.13.9
+- id: matt-13-18
+  labels:
+  - sower
+  module: NASB
+  note: '<p>Jesus forklarer lignelsen: sæden er <b>ordet om riket</b>.</p>'
+  ref: Matt.13.18-Matt.13.23
+- id: luke-8-11
+  labels:
+  - sower
+  module: NASB
+  note: '<p>Lukas legger til: de bærer frukt <i>med utholdenhet</i>.</p>'
+  ref: Luke.8.11-Luke.8.15
+labels:
+- color: '#FB8C00'
+  favourite: true
+  id: character
+  name: Guds karakter
+- color: '#E91E63'
+  favourite: true
+  id: love
+  name: Kjærlighet
+- color: '#3F51B5'
+  id: justice
+  name: Rettferd
+- color: '#43A047'
+  id: righteousness
+  name: Rettferdighet
+- color: '#8E24AA'
+  id: knowing
+  name: Å kjenne Gud
+- color: '#00ACC1'
+  id: promises
+  name: Løfter
+- color: '#FDD835'
+  id: prayer
+  name: Bønn
+- color: '#6D4C41'
+  id: sermon
+  name: 'Preken: Salme 33'
+- color: '#7CB342'
+  favourite: true
+  id: sower
+  name: Lignelsen om sæmannen
+studypads:
+- entries:
+  - text: <h3>Lignelsen om sæmannen</h3> <p>Et studium av Matteus 13, Markus 4 og Lukas 8. <b>Spørsmål:</b> hva slags jordsmonn er jeg i dag?</p>
+  - bookmark: matt-13-3
+  - text: <p>Den samme sæden faller på alt slags jordsmonn. Forskjellen er <i>ikke sæden</i>, men jorden som tar imot den.</p>
+  - bookmark: matt-13-18
+  - text: <p><b>Fire svar på ordet:</b></p> <ol><li>Det rykkes bort før det er forstått.</li> <li>Det tas imot med glede, men har ingen rot.</li> <li>Det kveles av bekymringer og rikdommens forførelse.</li> <li>Det høres, forstås og <b>bærer frukt</b>.</li></ol>
+  - bookmark: luke-8-11
+  - text: '<p>Til smågruppen: del én "torn" som kveler ordet i uken din.</p>'
+  label: sower
+workspaces:
+- name: Guds karakter
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Jer.9.23
+- name: Preken over Salme 33
+  textDisplaySettings:
+    expandXrefs: true
+    showXrefs: true
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Ps.33.6
+    weight: 1.2
+  - category: COMMENTARY
+    document: TSK
+    key: Ps.33.6
+- name: Bibelkart
+  windows:
+  - category: MAPS
+    document: KretzmannMaps
+    key: Palestine
+- name: Studium av greske ord
+  textDisplaySettings:
+    strongsMode: 2
+  windows:
+  - category: BIBLE
+    document: KJV
+    key: John.2.23
+  - category: BIBLE
+    document: BSB
+    key: John.2.23
+  - category: DICTIONARY
+    document: StrongsRealGreek
+    key: 03957
+    weight: 0.8
+- name: Lignelsen om sæmannen
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Matt.13.3
+  - category: STUDYPAD
+    label: sower
+    weight: 1.3
+- name: Hebraisk og arabisk
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Ps.23.1
+  - category: BIBLE
+    document: OSHB
+    key: Ps.23.1
+  - category: BIBLE
+    document: AraSVD
+    key: Ps.23.1
+- name: Johannesevangeliet
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: John.1.1
+  - category: COMMENTARY
+    document: MHC
+    key: John.1.1
+- name: Daglig lesning
+  windows:
+  - category: BIBLE
+    document: NASB
+    key: Ps.89.14

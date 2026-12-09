@@ -1,0 +1,14 @@
+# Marketing captions, Telugu (at most 40 characters each). Keys are the shots' caption_key.
+captions:
+  bookmarks-labels: మీ స్వంత లేబుల్స్‌తో హైలైట్ చేయండి
+  formatted-note: నిజమైన ఫార్మాటింగ్‌తో నోట్స్
+  label-assign: లేబుల్స్‌తో వచనాలను క్రమపరచండి
+  crossrefs: క్రాస్ రిఫరెన్సెస్‌ను అనుసరించండి
+  map: మ్యాప్‌లు, వ్యాఖ్యానం ఒకేచోట
+  strongs-parallel: మూల భాష మీ చేతిలోనే
+  studypad: స్టడీ ప్యాడ్‌తో అధ్యయనం
+  book-chooser: ప్రతి బైబిల్ పుస్తకం ఒక్క ట్యాప్‌లో
+  rtl-parallel: అనేక లిపులు, పక్కపక్కనే
+  night-split: రాత్రి చదువుకు డార్క్ మోడ్
+  workspaces: ప్రతి అధ్యయనానికీ కార్యస్థలం
+  search: మీ అన్ని బైబిళ్లలో వెతకండి
