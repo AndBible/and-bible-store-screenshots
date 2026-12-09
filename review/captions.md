@@ -1,23 +1,9 @@
 # Caption spot check (phase 2, Task 1)
 
-AI translations of the screenshot captions (source: captions/en.yaml). Captions are drawn on at most 2 lines;
-the demo content (labels, notes, StudyPad text) is translated too, see demo-content/<lang>/content.yaml. Only the 8 core keys
-appear on the shots (App Store adds label-assign, rtl-parallel); map and workspaces are not captured.
+AI translations of the screenshot captions (source: captions/en.yaml). A caption naming a feature (labels, StudyPads, cross references) uses the app's own term from values-<lang>/strings.xml (`check-text` enforces it). Maintainer-checked natively: fi, en only.
 
-## English source
 
-- `bookmarks-labels`: Highlight with your own labels
-- `formatted-note`: Notes with real formatting
-- `crossrefs`: Follow cross references
-- `strongs-parallel`: Original language at your fingertips
-- `studypad`: Study with StudyPads
-- `book-chooser`: Every Bible book a tap away
-- `night-split`: Dark mode for night reading
-- `search`: Search all your Bibles
-- `label-assign`: Organize verses with labels
-- `rtl-parallel`: Many scripts, side by side
-
-## ar (search word: محبة)
+## ar
 
 | key | English | translation |
 |---|---|---|
@@ -25,20 +11,20 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | formatted-note | Notes with real formatting | ملاحظات بتنسيق حقيقي |
 | crossrefs | Follow cross references | تتبّع المراجع المتقاطعة |
 | strongs-parallel | Original language at your fingertips | اللغات الأصلية بين يديك |
-| studypad | Study with StudyPads | ادرس مع StudyPad |
+| studypad | Study with StudyPads | ادرس مع لوحات الدراسة |
 | book-chooser | Every Bible book a tap away | أي سفر بنقرة واحدة |
 | night-split | Dark mode for night reading | الوضع الليلي للقراءة ليلًا |
 | search | Search all your Bibles | ابحث في كل كتبك المقدسة |
 | label-assign | Organize verses with labels | نظّم الآيات بالتسميات |
 | rtl-parallel | Many scripts, side by side | لغات وخطوط عديدة جنبًا إلى جنب |
 
-## bg (search word: любов)
+## bg
 
 | key | English | translation |
 |---|---|---|
 | bookmarks-labels | Highlight with your own labels | Маркирайте със свои етикети |
 | formatted-note | Notes with real formatting | Бележки с истинско форматиране |
-| crossrefs | Follow cross references | Следвайте препратките |
+| crossrefs | Follow cross references | Следвайте кръстосани препратки |
 | strongs-parallel | Original language at your fingertips | Оригиналният език под ръка |
 | studypad | Study with StudyPads | Учете с Бележници |
 | book-chooser | Every Bible book a tap away | Всяка книга на един допир |
@@ -47,7 +33,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Подреждайте стиховете с етикети |
 | rtl-parallel | Many scripts, side by side | Много писмености, една до друга |
 
-## ca (search word: amor)
+## ca
 
 | key | English | translation |
 |---|---|---|
@@ -62,7 +48,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Organitza versicles amb etiquetes |
 | rtl-parallel | Many scripts, side by side | Molts alfabets, un al costat de l'altre |
 
-## cs (search word: láska)
+## cs
 
 | key | English | translation |
 |---|---|---|
@@ -77,7 +63,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Třiďte verše pomocí štítků |
 | rtl-parallel | Many scripts, side by side | Mnoho písem vedle sebe |
 
-## da (search word: kærlighed)
+## da
 
 | key | English | translation |
 |---|---|---|
@@ -92,7 +78,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Organisér vers med etiketter |
 | rtl-parallel | Many scripts, side by side | Mange skriftsystemer side om side |
 
-## de (search word: Liebe)
+## de
 
 | key | English | translation |
 |---|---|---|
@@ -107,7 +93,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Verse mit Kategorien ordnen |
 | rtl-parallel | Many scripts, side by side | Viele Schriften nebeneinander |
 
-## el (search word: αγάπη)
+## el
 
 | key | English | translation |
 |---|---|---|
@@ -115,14 +101,14 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | formatted-note | Notes with real formatting | Σημειώσεις με πραγματική μορφοποίηση |
 | crossrefs | Follow cross references | Ακολουθήστε τις παραπομπές |
 | strongs-parallel | Original language at your fingertips | Η πρωτότυπη γλώσσα στα χέρια σας |
-| studypad | Study with StudyPads | Μελετήστε με StudyPads |
+| studypad | Study with StudyPads | Μελετήστε με Μπλοκ Μελέτης |
 | book-chooser | Every Bible book a tap away | Κάθε βιβλίο της Βίβλου με ένα άγγιγμα |
 | night-split | Dark mode for night reading | Σκοτεινή λειτουργία για νυχτερινή ανάγνωση |
 | search | Search all your Bibles | Αναζήτηση σε όλες τις Βίβλους |
 | label-assign | Organize verses with labels | Οργανώστε στίχους με ετικέτες |
 | rtl-parallel | Many scripts, side by side | Πολλές γραφές, δίπλα-δίπλα |
 
-## es (search word: amor)
+## es
 
 | key | English | translation |
 |---|---|---|
@@ -137,7 +123,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Organiza versículos con etiquetas |
 | rtl-parallel | Many scripts, side by side | Muchas escrituras, lado a lado |
 
-## fi (search word: rakkaus)
+## fi
 
 | key | English | translation |
 |---|---|---|
@@ -145,14 +131,14 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | formatted-note | Notes with real formatting | Muistiinpanot oikealla muotoilulla |
 | crossrefs | Follow cross references | Seuraa ristiviitteitä |
 | strongs-parallel | Original language at your fingertips | Alkukieli käden ulottuvilla |
-| studypad | Study with StudyPads | Opiskele StudyPadien avulla |
+| studypad | Study with StudyPads | Opiskele opintoalustoilla |
 | book-chooser | Every Bible book a tap away | Jokainen kirja yhden napautuksen päässä |
 | night-split | Dark mode for night reading | Yötila iltalukemiseen |
 | search | Search all your Bibles | Etsi kaikista Raamatuistasi |
 | label-assign | Organize verses with labels | Järjestä jakeet ryhmiin |
 | rtl-parallel | Many scripts, side by side | Monta kirjoitusjärjestelmää rinnakkain |
 
-## fr (search word: amour)
+## fr
 
 | key | English | translation |
 |---|---|---|
@@ -167,13 +153,13 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Classez les versets par étiquettes |
 | rtl-parallel | Many scripts, side by side | Plusieurs écritures côte à côte |
 
-## hi (search word: प्रेम)
+## hi
 
 | key | English | translation |
 |---|---|---|
 | bookmarks-labels | Highlight with your own labels | अपने लेबल से हाइलाइट करें |
 | formatted-note | Notes with real formatting | असली फ़ॉर्मेटिंग वाले नोट्स |
-| crossrefs | Follow cross references | क्रॉस रेफ़रेंस का अनुसरण करें |
+| crossrefs | Follow cross references | क्रॉस रेफरेन्सेस का अनुसरण करें |
 | strongs-parallel | Original language at your fingertips | मूल भाषा बस एक टैप में |
 | studypad | Study with StudyPads | स्टडी पैड से अध्ययन करें |
 | book-chooser | Every Bible book a tap away | बाइबल की हर पुस्तक एक टैप में |
@@ -182,7 +168,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | लेबल से पदों को व्यवस्थित करें |
 | rtl-parallel | Many scripts, side by side | कई लिपियाँ, साथ-साथ |
 
-## hr (search word: ljubav)
+## hr
 
 | key | English | translation |
 |---|---|---|
@@ -197,7 +183,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Organizirajte retke oznakama |
 | rtl-parallel | Many scripts, side by side | Mnoga pisma, jedno uz drugo |
 
-## hu (search word: szeretet)
+## hu
 
 | key | English | translation |
 |---|---|---|
@@ -212,7 +198,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Rendszerezd a verseket címkékkel |
 | rtl-parallel | Many scripts, side by side | Sok írásrendszer egymás mellett |
 
-## it (search word: amore)
+## it
 
 | key | English | translation |
 |---|---|---|
@@ -227,7 +213,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Organizza i versetti con etichette |
 | rtl-parallel | Many scripts, side by side | Tante scritture, affiancate |
 
-## iw (search word: אהבה)
+## iw
 
 | key | English | translation |
 |---|---|---|
@@ -235,14 +221,14 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | formatted-note | Notes with real formatting | הערות עם עיצוב אמיתי |
 | crossrefs | Follow cross references | עקבו אחר מראי מקום |
 | strongs-parallel | Original language at your fingertips | השפה המקורית בהישג יד |
-| studypad | Study with StudyPads | למדו עם StudyPad |
+| studypad | Study with StudyPads | למדו עם פנקסי לימוד |
 | book-chooser | Every Bible book a tap away | כל ספר במקרא במרחק נגיעה |
 | night-split | Dark mode for night reading | מצב כהה לקריאה בלילה |
 | search | Search all your Bibles | חיפוש בכל התרגומים שלכם |
 | label-assign | Organize verses with labels | ארגנו פסוקים בעזרת תוויות |
-| rtl-parallel | Many scripts, side by side | כתבים רבים, זה לצד זה |
+| rtl-parallel | Many scripts, side by side | כתבים רבים זה לצד זה |
 
-## ja (search word: 愛)
+## ja
 
 | key | English | translation |
 |---|---|---|
@@ -257,7 +243,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | ラベルで聖句を整理 |
 | rtl-parallel | Many scripts, side by side | 多様な文字を並べて表示 |
 
-## ko (search word: 사랑)
+## ko
 
 | key | English | translation |
 |---|---|---|
@@ -265,14 +251,14 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | formatted-note | Notes with real formatting | 서식이 살아 있는 메모 |
 | crossrefs | Follow cross references | 상호 참조 따라가기 |
 | strongs-parallel | Original language at your fingertips | 원어를 손끝에서 |
-| studypad | Study with StudyPads | StudyPad로 성경 공부 |
+| studypad | Study with StudyPads | 스터디 패드로 성경 공부 |
 | book-chooser | Every Bible book a tap away | 모든 성경책이 한 번의 탭으로 |
 | night-split | Dark mode for night reading | 밤에 읽기 좋은 야간 모드 |
 | search | Search all your Bibles | 모든 성경을 한 번에 검색 |
 | label-assign | Organize verses with labels | 레이블로 구절 정리하기 |
 | rtl-parallel | Many scripts, side by side | 다양한 문자를 나란히 |
 
-## nl (search word: liefde)
+## nl
 
 | key | English | translation |
 |---|---|---|
@@ -287,13 +273,13 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Orden verzen met labels |
 | rtl-parallel | Many scripts, side by side | Veel schriften naast elkaar |
 
-## pl (search word: miłość)
+## pl
 
 | key | English | translation |
 |---|---|---|
 | bookmarks-labels | Highlight with your own labels | Zaznaczaj własnymi etykietami |
 | formatted-note | Notes with real formatting | Notatki z prawdziwym formatowaniem |
-| crossrefs | Follow cross references | Podążaj za odnośnikami |
+| crossrefs | Follow cross references | Podążaj za odsyłaczami wewnętrznymi |
 | strongs-parallel | Original language at your fingertips | Język oryginału na wyciągnięcie ręki |
 | studypad | Study with StudyPads | Studiuj z bloczkami notatek |
 | book-chooser | Every Bible book a tap away | Każda księga Biblii jednym dotknięciem |
@@ -302,7 +288,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Porządkuj wersety etykietami |
 | rtl-parallel | Many scripts, side by side | Wiele pism, obok siebie |
 
-## pt (search word: amor)
+## pt
 
 | key | English | translation |
 |---|---|---|
@@ -317,7 +303,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Organize versículos com etiquetas |
 | rtl-parallel | Many scripts, side by side | Muitas escritas, lado a lado |
 
-## pt-rBR (search word: amor)
+## pt-rBR
 
 | key | English | translation |
 |---|---|---|
@@ -332,7 +318,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Organize versículos com etiquetas |
 | rtl-parallel | Many scripts, side by side | Vários alfabetos lado a lado |
 
-## ro (search word: dragoste)
+## ro
 
 | key | English | translation |
 |---|---|---|
@@ -347,22 +333,22 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Organizează versetele cu etichete |
 | rtl-parallel | Many scripts, side by side | Multe scrieri, una lângă alta |
 
-## ru (search word: любовь)
+## ru
 
 | key | English | translation |
 |---|---|---|
 | bookmarks-labels | Highlight with your own labels | Выделяйте своими метками |
 | formatted-note | Notes with real formatting | Заметки с настоящим форматированием |
-| crossrefs | Follow cross references | Переходите по ссылкам |
+| crossrefs | Follow cross references | Переходите по перекрестным ссылкам |
 | strongs-parallel | Original language at your fingertips | Язык оригинала под рукой |
-| studypad | Study with StudyPads | Изучайте с помощью StudyPad |
+| studypad | Study with StudyPads | Изучайте с помощью блокнотов |
 | book-chooser | Every Bible book a tap away | Любая книга Библии в одно касание |
 | night-split | Dark mode for night reading | Тёмная тема для чтения ночью |
 | search | Search all your Bibles | Поиск по всем вашим Библиям |
 | label-assign | Organize verses with labels | Упорядочивайте стихи метками |
 | rtl-parallel | Many scripts, side by side | Много письменностей рядом |
 
-## sv (search word: kärlek)
+## sv
 
 | key | English | translation |
 |---|---|---|
@@ -377,7 +363,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Ordna verser med etiketter |
 | rtl-parallel | Many scripts, side by side | Många skriftsystem sida vid sida |
 
-## th (search word: รัก)
+## th
 
 | key | English | translation |
 |---|---|---|
@@ -385,14 +371,14 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | formatted-note | Notes with real formatting | บันทึกที่จัดรูปแบบได้จริง |
 | crossrefs | Follow cross references | ตามดูการอ้างอิงข้าม |
 | strongs-parallel | Original language at your fingertips | ภาษาต้นฉบับอยู่ในมือคุณ |
-| studypad | Study with StudyPads | ศึกษาด้วย StudyPad |
+| studypad | Study with StudyPads | ศึกษาด้วยแผ่นบันทึกการศึกษา |
 | book-chooser | Every Bible book a tap away | ทุกหนังสือ เพียงแตะเดียว |
 | night-split | Dark mode for night reading | โหมดกลางคืนสำหรับอ่านยามค่ำ |
 | search | Search all your Bibles | ค้นหาในพระคัมภีร์ทุกฉบับ |
 | label-assign | Organize verses with labels | จัดระเบียบข้อด้วยป้ายกำกับ |
 | rtl-parallel | Many scripts, side by side | หลากอักษร เคียงข้างกัน |
 
-## tr (search word: sevgi)
+## tr
 
 | key | English | translation |
 |---|---|---|
@@ -407,7 +393,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Ayetleri etiketlerle düzenleyin |
 | rtl-parallel | Many scripts, side by side | Birçok yazı, yan yana |
 
-## uk (search word: любов)
+## uk
 
 | key | English | translation |
 |---|---|---|
@@ -422,7 +408,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Впорядковуйте вірші мітками |
 | rtl-parallel | Many scripts, side by side | Багато писемностей поруч |
 
-## vi (search word: yêu)
+## vi
 
 | key | English | translation |
 |---|---|---|
@@ -437,7 +423,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Sắp xếp câu Kinh Thánh bằng nhãn |
 | rtl-parallel | Many scripts, side by side | Nhiều hệ chữ, cạnh nhau |
 
-## zh-rCN (search word: 爱)
+## zh-rCN
 
 | key | English | translation |
 |---|---|---|
@@ -452,7 +438,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | 用标签整理经文 |
 | rtl-parallel | Many scripts, side by side | 多种文字并排对照 |
 
-## zh-rTW (search word: 愛)
+## zh-rTW
 
 | key | English | translation |
 |---|---|---|
@@ -467,7 +453,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | 用標籤整理經文 |
 | rtl-parallel | Many scripts, side by side | 多種文字並排顯示 |
 
-## af (search word: liefde)
+## af
 
 | key | English | translation |
 |---|---|---|
@@ -482,7 +468,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Organiseer verse met etikette |
 | rtl-parallel | Many scripts, side by side | Baie skrifte, langs mekaar |
 
-## b+sr+RS (search word: љубав)
+## b+sr+RS
 
 | key | English | translation |
 |---|---|---|
@@ -497,7 +483,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Средите стихове помоћу ознака |
 | rtl-parallel | Many scripts, side by side | Много писама једно до другог |
 
-## bn (search word: ভালবাসা)
+## bn
 
 | key | English | translation |
 |---|---|---|
@@ -505,20 +491,20 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | formatted-note | Notes with real formatting | আসল ফরম্যাটিংসহ নোট |
 | crossrefs | Follow cross references | ক্রস রেফারেন্স অনুসরণ করুন |
 | strongs-parallel | Original language at your fingertips | মূল ভাষা হাতের মুঠোয় |
-| studypad | Study with StudyPads | StudyPad দিয়ে অধ্যয়ন করুন |
+| studypad | Study with StudyPads | স্টাডিপ্যাড দিয়ে অধ্যয়ন করুন |
 | book-chooser | Every Bible book a tap away | প্রতিটি পুস্তক এক ট্যাপেই |
 | night-split | Dark mode for night reading | রাতে পড়ার জন্য নাইট মোড |
 | search | Search all your Bibles | আপনার সব বাইবেলে অনুসন্ধান |
 | label-assign | Organize verses with labels | লেবেল দিয়ে পদ সাজান |
 | rtl-parallel | Many scripts, side by side | নানা লিপি পাশাপাশি |
 
-## eo (search word: amo)
+## eo
 
 | key | English | translation |
 |---|---|---|
 | bookmarks-labels | Highlight with your own labels | Substrekiĝu per viaj etikedoj |
 | formatted-note | Notes with real formatting | Notoj kun vera formatado |
-| crossrefs | Follow cross references | Sekvu la referencojn |
+| crossrefs | Follow cross references | Sekvu internajn referencojn |
 | strongs-parallel | Original language at your fingertips | La originala lingvo ĉe viaj fingroj |
 | studypad | Study with StudyPads | Studu per Notblokoj |
 | book-chooser | Every Bible book a tap away | Ĉiu biblia libro je unu tuŝo |
@@ -527,7 +513,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Ordigu versojn per etikedoj |
 | rtl-parallel | Many scripts, side by side | Multaj skriboj apud si |
 
-## et (search word: armastus)
+## et
 
 | key | English | translation |
 |---|---|---|
@@ -542,13 +528,13 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Korrasta salmid siltidega |
 | rtl-parallel | Many scripts, side by side | Palju kirjasüsteeme kõrvuti |
 
-## fil (search word: pag-ibig)
+## fil
 
 | key | English | translation |
 |---|---|---|
 | bookmarks-labels | Highlight with your own labels | I-highlight gamit ang sarili mong label |
 | formatted-note | Notes with real formatting | Mga tala na may tunay na format |
-| crossrefs | Follow cross references | Sundan ang mga cross reference |
+| crossrefs | Follow cross references | Sundan ang mga cross-reference |
 | strongs-parallel | Original language at your fingertips | Orihinal na wika, abot-kamay |
 | studypad | Study with StudyPads | Mag-aral gamit ang Study Pad |
 | book-chooser | Every Bible book a tap away | Bawat aklat ng Bibliya, isang tap lang |
@@ -557,7 +543,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Ayusin ang mga talata gamit ang label |
 | rtl-parallel | Many scripts, side by side | Maraming sulat, magkatabi |
 
-## in (search word: kasih)
+## in
 
 | key | English | translation |
 |---|---|---|
@@ -572,7 +558,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Atur ayat dengan label |
 | rtl-parallel | Many scripts, side by side | Banyak aksara berdampingan |
 
-## lt (search word: meilė)
+## lt
 
 | key | English | translation |
 |---|---|---|
@@ -587,7 +573,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Tvarkykite eilutes etiketėmis |
 | rtl-parallel | Many scripts, side by side | Daug rašmenų greta |
 
-## ms (search word: kasih)
+## ms
 
 | key | English | translation |
 |---|---|---|
@@ -595,14 +581,14 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | formatted-note | Notes with real formatting | Nota dengan pemformatan sebenar |
 | crossrefs | Follow cross references | Ikuti rujukan silang |
 | strongs-parallel | Original language at your fingertips | Bahasa asal di hujung jari |
-| studypad | Study with StudyPads | Belajar dengan StudyPad |
+| studypad | Study with StudyPads | Belajar dengan Pad Kajian |
 | book-chooser | Every Bible book a tap away | Setiap kitab Alkitab hanya satu ketikan |
 | night-split | Dark mode for night reading | Mod gelap untuk bacaan malam |
 | search | Search all your Bibles | Cari dalam semua Alkitab anda |
 | label-assign | Organize verses with labels | Susun ayat dengan label |
 | rtl-parallel | Many scripts, side by side | Pelbagai tulisan, sebelah-menyebelah |
 
-## nb (search word: kjærlighet)
+## nb
 
 | key | English | translation |
 |---|---|---|
@@ -617,7 +603,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Organiser vers med grupper |
 | rtl-parallel | Many scripts, side by side | Mange skrifttyper side om side |
 
-## ne (search word: प्रेम)
+## ne
 
 | key | English | translation |
 |---|---|---|
@@ -625,20 +611,20 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | formatted-note | Notes with real formatting | ढाँचासहित टिप्पणीहरू |
 | crossrefs | Follow cross references | अन्तरसन्दर्भ पछ्याउनुहोस् |
 | strongs-parallel | Original language at your fingertips | मूल भाषा तपाईंको हातमा |
-| studypad | Study with StudyPads | StudyPad सँग अध्ययन गर्नुहोस् |
+| studypad | Study with StudyPads | अध्ययन प्याडसँग अध्ययन गर्नुहोस् |
 | book-chooser | Every Bible book a tap away | बाइबलका सबै पुस्तक एक ट्यापमा |
 | night-split | Dark mode for night reading | रात्रि पढाइका लागि रात्रि मोड |
 | search | Search all your Bibles | आफ्ना सबै बाइबलमा खोज्नुहोस् |
 | label-assign | Organize verses with labels | लेबलले पदहरू व्यवस्थित गर्नुहोस् |
 | rtl-parallel | Many scripts, side by side | थुप्रै लिपि, छेउछाउ |
 
-## sk (search word: láska)
+## sk
 
 | key | English | translation |
 |---|---|---|
 | bookmarks-labels | Highlight with your own labels | Zvýraznite vlastnými štítkami |
 | formatted-note | Notes with real formatting | Poznámky so skutočným formátovaním |
-| crossrefs | Follow cross references | Sledujte krížové odkazy |
+| crossrefs | Follow cross references | Sledujte krížové referencie |
 | strongs-parallel | Original language at your fingertips | Pôvodný jazyk na dosah ruky |
 | studypad | Study with StudyPads | Študujte so Študijnými zložkami |
 | book-chooser | Every Bible book a tap away | Každá biblická kniha na ťuknutie |
@@ -647,7 +633,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Usporiadajte verše štítkami |
 | rtl-parallel | Many scripts, side by side | Mnoho písiem vedľa seba |
 
-## sl (search word: ljubezen)
+## sl
 
 | key | English | translation |
 |---|---|---|
@@ -662,7 +648,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Razvrsti verze z oznakami |
 | rtl-parallel | Many scripts, side by side | Številne pisave, ena ob drugi |
 
-## sw (search word: upendo)
+## sw
 
 | key | English | translation |
 |---|---|---|
@@ -677,7 +663,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | Panga mistari kwa lebo |
 | rtl-parallel | Many scripts, side by side | Maandishi mengi, bega kwa bega |
 
-## ta (search word: அன்பு)
+## ta
 
 | key | English | translation |
 |---|---|---|
@@ -692,7 +678,7 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | லேபிள்களால் வசனங்களை ஒழுங்குபடுத்துங்கள் |
 | rtl-parallel | Many scripts, side by side | பல எழுத்துகள் அருகருகே |
 
-## te (search word: ప్రేమ)
+## te
 
 | key | English | translation |
 |---|---|---|
@@ -707,15 +693,15 @@ appear on the shots (App Store adds label-assign, rtl-parallel); map and workspa
 | label-assign | Organize verses with labels | లేబుల్స్‌తో వచనాలను క్రమపరచండి |
 | rtl-parallel | Many scripts, side by side | అనేక లిపులు, పక్కపక్కనే |
 
-## ur (search word: محبت)
+## ur
 
 | key | English | translation |
 |---|---|---|
 | bookmarks-labels | Highlight with your own labels | اپنے لیبل سے نشان زد کریں |
 | formatted-note | Notes with real formatting | حقیقی فارمیٹنگ کے ساتھ نوٹس |
-| crossrefs | Follow cross references | حوالہ جات کی پیروی کریں |
+| crossrefs | Follow cross references | کراس حوالہ جات کی پیروی کریں |
 | strongs-parallel | Original language at your fingertips | اصل زبان آپ کی انگلیوں پر |
-| studypad | Study with StudyPads | StudyPad کے ساتھ مطالعہ کریں |
+| studypad | Study with StudyPads | مطالعہ پیڈ کے ساتھ مطالعہ کریں |
 | book-chooser | Every Bible book a tap away | بائبل کی ہر کتاب ایک ٹیپ دور |
 | night-split | Dark mode for night reading | رات کے مطالعے کے لیے ڈارک موڈ |
 | search | Search all your Bibles | اپنی تمام بائبلوں میں تلاش کریں |

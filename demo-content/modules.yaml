@@ -3,14 +3,1108 @@
 # every module listed here is freely installable from that repository.
 # Phase 2 fills the other languages from demo-content/modules-table.md after the maintainer's review.
 en:
-  - {initials: NASB, repo: "Lockman (CrossWire)"}
-  - {initials: KJV, repo: CrossWire}
-  - {initials: BSB, repo: CrossWire}
-  - {initials: TSK, repo: CrossWire}
-  - {initials: MHC, repo: CrossWire}
-  - {initials: OSHB, repo: CrossWire}
-  - {initials: AraSVD, repo: CrossWire}
-  - {initials: StrongsRealGreek, repo: AndBible}
-  - {initials: StrongsRealHebrew, repo: AndBible}
-  - {initials: Robinson, repo: CrossWire}
-  - {initials: KretzmannMaps, repo: "AndBible Extra"}
+- initials: NASB
+  repo: Lockman (CrossWire)
+- initials: KJV
+  repo: CrossWire
+- initials: BSB
+  repo: CrossWire
+- initials: TSK
+  repo: CrossWire
+- initials: MHC
+  repo: CrossWire
+- initials: OSHB
+  repo: CrossWire
+- initials: AraSVD
+  repo: CrossWire
+- initials: StrongsRealGreek
+  repo: AndBible
+- initials: StrongsRealHebrew
+  repo: AndBible
+- initials: Robinson
+  repo: CrossWire
+- initials: KretzmannMaps
+  repo: AndBible Extra
+af:
+  slots:
+    NASB: Afr1953
+    BSB: Afr1953
+  modules:
+  - initials: Afr1953
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+ar:
+  slots:
+    NASB: AraSVD
+    BSB: AraSVD
+  modules:
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+b+sr+Latn:
+  slots:
+    NASB: srp1865eb
+    BSB: srp1865eb
+  modules:
+  - initials: srp1865eb
+    repo: eBible
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+b+sr+RS:
+  slots:
+    NASB: srp1868eb
+    BSB: srp1868eb
+  modules:
+  - initials: srp1868eb
+    repo: eBible
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+bg:
+  slots:
+    NASB: BulVeren
+    BSB: BulVeren
+  modules:
+  - initials: BulVeren
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+bn:
+  slots:
+    NASB: benirv2019eb
+    BSB: benirv2019eb
+  modules:
+  - initials: benirv2019eb
+    repo: eBible
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+cs:
+  slots:
+    NASB: CzeCSP
+    BSB: CzeCSP
+  modules:
+  - initials: CzeCSP
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+da:
+  slots:
+    NASB: DaOT1871NT1907
+    BSB: DaOT1871NT1907
+  modules:
+  - initials: DaOT1871NT1907
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+de:
+  slots:
+    NASB: GerSch
+    BSB: GerSch
+  modules:
+  - initials: GerSch
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+el:
+  slots:
+    NASB: GreVamvas
+    BSB: GreVamvas
+  modules:
+  - initials: GreVamvas
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+eo:
+  slots:
+    NASB: Esperanto
+    BSB: Esperanto
+  modules:
+  - initials: Esperanto
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+es:
+  slots:
+    NASB: SpaRV
+    BSB: SpaRV
+  modules:
+  - initials: SpaRV
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+et:
+  slots:
+    NASB: Est
+    BSB: Est
+  modules:
+  - initials: Est
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+fi:
+  slots:
+    NASB: FinSTLK2017
+    BSB: FinSTLK2017
+  modules:
+  - initials: FinSTLK2017
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+fil:
+  slots:
+    NASB: TagAngBiblia
+    BSB: TagAngBiblia
+  modules:
+  - initials: TagAngBiblia
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+fr:
+  slots:
+    NASB: FreJND
+    BSB: FreJND
+  modules:
+  - initials: FreJND
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+hi:
+  slots:
+    NASB: HinERV
+    BSB: HinERV
+  modules:
+  - initials: HinERV
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+hr:
+  slots:
+    NASB: CroSaric
+    BSB: CroSaric
+  modules:
+  - initials: CroSaric
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+hu:
+  slots:
+    NASB: HunIMIT
+    BSB: HunIMIT
+  modules:
+  - initials: HunIMIT
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+in:
+  slots:
+    NASB: ind2015eb
+    BSB: ind2015eb
+  modules:
+  - initials: ind2015eb
+    repo: eBible
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+it:
+  slots:
+    NASB: ItaRive
+    BSB: ItaRive
+  modules:
+  - initials: ItaRive
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+iw:
+  slots:
+    NASB: HebModern
+    BSB: HebModern
+  modules:
+  - initials: HebModern
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+ja:
+  slots:
+    NASB: JapKougo
+    BSB: JapKougo
+  modules:
+  - initials: JapKougo
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+ko:
+  slots:
+    NASB: KorRV
+    BSB: KorRV
+  modules:
+  - initials: KorRV
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+lt:
+  slots:
+    NASB: LtKBB
+    BSB: LtKBB
+  modules:
+  - initials: LtKBB
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+ms:
+  slots:
+    NASB: zlmKSZI2013eb
+    BSB: zlmKSZI2013eb
+  modules:
+  - initials: zlmKSZI2013eb
+    repo: eBible
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+  english_books:
+  - Jer
+nb:
+  slots:
+    NASB: Norsk
+    BSB: Norsk
+  modules:
+  - initials: Norsk
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+ne:
+  slots:
+    NASB: npioncb2024eb
+    BSB: npioncb2024eb
+  modules:
+  - initials: npioncb2024eb
+    repo: eBible
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+nl:
+  slots:
+    NASB: DutSVV
+    BSB: DutSVV
+  modules:
+  - initials: DutSVV
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+pl:
+  slots:
+    NASB: PolGdanska
+    BSB: PolGdanska
+  modules:
+  - initials: PolGdanska
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+pt:
+  slots:
+    NASB: PorBLivre
+    BSB: PorBLivre
+  modules:
+  - initials: PorBLivre
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+pt-rBR:
+  slots:
+    NASB: PorBLivre
+    BSB: PorBLivre
+  modules:
+  - initials: PorBLivre
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+ro:
+  slots:
+    NASB: RomCor
+    BSB: RomCor
+  modules:
+  - initials: RomCor
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+ru:
+  slots:
+    NASB: RusSynodalLIO
+    BSB: RusSynodalLIO
+  modules:
+  - initials: RusSynodalLIO
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+sk:
+  slots:
+    NASB: slk2023eb
+    BSB: slk2023eb
+  modules:
+  - initials: slk2023eb
+    repo: eBible
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+sl:
+  slots:
+    NASB: SloChraska
+    BSB: SloChraska
+  modules:
+  - initials: SloChraska
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+sv:
+  slots:
+    NASB: Swe1917
+    BSB: Swe1917
+  modules:
+  - initials: Swe1917
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+sw:
+  slots:
+    NASB: swh1850eb
+    BSB: swh1850eb
+  modules:
+  - initials: swh1850eb
+    repo: eBible
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+ta:
+  slots:
+    NASB: tamirv2019eb
+    BSB: tamirv2019eb
+  modules:
+  - initials: tamirv2019eb
+    repo: eBible
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+te:
+  slots:
+    NASB: TelGM
+    BSB: TelGM
+  modules:
+  - initials: TelGM
+    repo: AndBible
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+th:
+  slots:
+    NASB: thaKJV2003eb
+    BSB: thaKJV2003eb
+  modules:
+  - initials: thaKJV2003eb
+    repo: eBible
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+tr:
+  slots:
+    NASB: TurHADI
+    BSB: TurHADI
+  modules:
+  - initials: TurHADI
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+uk:
+  slots:
+    NASB: UkrOgienko
+    BSB: UkrOgienko
+  modules:
+  - initials: UkrOgienko
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+ur:
+  slots:
+    NASB: UrduGeo
+    BSB: UrduGeo
+  modules:
+  - initials: UrduGeo
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+vi:
+  slots:
+    NASB: Viet
+    BSB: Viet
+  modules:
+  - initials: Viet
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+zh-rCN:
+  slots:
+    NASB: ChiUns
+    BSB: ChiUns
+  modules:
+  - initials: ChiUns
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
+zh-rTW:
+  slots:
+    NASB: ChiUn
+    BSB: ChiUn
+  modules:
+  - initials: ChiUn
+    repo: CrossWire
+  - initials: KJV
+    repo: CrossWire
+  - initials: TSK
+    repo: CrossWire
+  - initials: MHC
+    repo: CrossWire
+  - initials: OSHB
+    repo: CrossWire
+  - initials: AraSVD
+    repo: CrossWire
+  - initials: StrongsRealGreek
+    repo: AndBible
+  - initials: StrongsRealHebrew
+    repo: AndBible
+  - initials: Robinson
+    repo: CrossWire
