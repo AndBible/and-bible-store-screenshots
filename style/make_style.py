@@ -125,18 +125,18 @@ def main():
     titan, titan_edge = (52, 53, 57, 255), (122, 123, 128, 255)
     frames = {}
     specs = {
-        # name: (image, hints). max_width: frame width as fraction of the image width;
-        # max_overflow: how much of the frame height may run off the bottom edge.
-        "phone": (device("phone", (900, 1950), 34, 120, 88, black, black_edge), 0.86, 0.08),
-        "tablet": (device("tablet", (1600, 1000), 48, 64, 24, black, black_edge), 0.94, 0.16),
-        "iphone": (device("iphone", (880, 1912), 20, 120, 100, titan, titan_edge), 0.86, 0.08),
-        "ipad": (device("ipad", (1032, 1376), 26, 62, 40, titan, titan_edge), 0.86, 0.06),
-        "ipad_land": (device("ipad_land", (1376, 1032), 26, 62, 40, titan, titan_edge), 0.94, 0.16),
-        "desktop": (desktop(), 0.92, 0.0),
+        # name: (image, hints). max_width: frame width as fraction of the image width. The bezel may run off
+        # the bottom edge; the screen area may not (frame.device_scale).
+        "phone": (device("phone", (900, 1950), 34, 120, 88, black, black_edge), 0.86),
+        "tablet": (device("tablet", (1600, 1000), 48, 64, 24, black, black_edge), 0.94),
+        "iphone": (device("iphone", (880, 1912), 20, 120, 100, titan, titan_edge), 0.86),
+        "ipad": (device("ipad", (1032, 1376), 26, 62, 40, titan, titan_edge), 0.86),
+        "ipad_land": (device("ipad_land", (1376, 1032), 26, 62, 40, titan, titan_edge), 0.94),
+        "desktop": (desktop(), 0.92),
     }
-    for name, ((img, meta), max_width, overflow) in specs.items():
+    for name, ((img, meta), max_width) in specs.items():
         img.save(HERE / "frames" / f"{name}.png", optimize=True)
-        meta.update(max_width=max_width, max_overflow=overflow)
+        meta.update(max_width=max_width)
         frames[name] = meta
     (HERE / "frames.yaml").write_text(yaml.safe_dump(frames, sort_keys=True))
 

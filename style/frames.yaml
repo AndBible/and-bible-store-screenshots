@@ -1,5 +1,4 @@
 desktop:
-  max_overflow: 0.0
   max_width: 0.92
   radius: 0
   screen:
@@ -11,7 +10,6 @@ desktop:
   - 1616
   - 1064
 ipad:
-  max_overflow: 0.06
   max_width: 0.86
   radius: 40
   screen:
@@ -23,7 +21,6 @@ ipad:
   - 1084
   - 1428
 ipad_land:
-  max_overflow: 0.16
   max_width: 0.94
   radius: 40
   screen:
@@ -35,7 +32,6 @@ ipad_land:
   - 1428
   - 1084
 iphone:
-  max_overflow: 0.08
   max_width: 0.86
   radius: 100
   screen:
@@ -47,7 +43,6 @@ iphone:
   - 920
   - 1952
 phone:
-  max_overflow: 0.08
   max_width: 0.86
   radius: 88
   screen:
@@ -59,7 +54,6 @@ phone:
   - 968
   - 2018
 tablet:
-  max_overflow: 0.16
   max_width: 0.94
   radius: 24
   screen:
