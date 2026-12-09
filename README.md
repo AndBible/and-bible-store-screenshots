@@ -107,6 +107,50 @@ battery and signal (SystemUI demo mode, `simctl status_bar`). Dark shots use the
 `fastlane/metadata/android/<locale>/images/{phone,sevenInch,tenInch}Screenshots/` before `supply`; `--check` lists
 per-locale counts and fails on a partial locale. The text metadata in `fastlane/metadata/android/` is not touched.
 
+## Phase 2: many languages
+
+One core set of 8 shots on every store target; the App Store adds `label-assign` and `rtl-parallel` (10). `map` is not
+captured. 47 non-English Play languages (`demo-content/<lang>/`, `captions/<lang>.yaml`) and the 11 non-English App
+Store languages (a subset of the same), English as the fallback elsewhere.
+
+**Text.** `content.yaml` and the captions are AI translations (the `update-translations` route). English stays the
+structural source: `run.sh check-text --lang <l>` fails when a translation changes ids, references, windows or HTML tags,
+leaves a note or caption in English, has a caption that does not fit the frame at its minimum font size, or names a
+feature (labels, StudyPads, cross references) differently from the app's own `values-<l>/strings.xml`. Each content file also
+has `search_query`, the word typed into the search shot (it must occur in the language's Bible).
+
+**Bibles.** `demo-content/modules.yaml`: per language `slots` (English `NASB`/`BSB` -> the language's Bible), `modules`
+(everything to install) and, for a partial Bible, `english_books` (scenes in those books keep the English Bible; `ms`:
+Jeremiah). `prepare-lang.sh` writes `content.resolved.yaml` with the slots filled and `check-modules` fails when the
+Bible lacks a testament the content uses. Commentaries (TSK, MHC), KJV with Strong's and the Strong's dictionaries stay English
+(no translated equivalents in the repositories): they show in the Strong's, cross reference and night shots.
+Verse numbering differs between Bibles (Schlachter numbers KJV Jer 9:23 as 9:22): the drivers read the toolbar's
+reference after the workspace switch and tap the shifted verse number.
+
+**UI texts.** The drivers find controls by the app's own texts in the capture language: `storeshots/ui_text.py`
+resolves each anchor from the app's string resources (`run.sh ui-text --lang <l>` prints them and fails on an English
+fallback); the plan JSON carries them to the Android driver and the XCUITest.
+
+**Sweeps.** `sweep-android.sh [--langs a,b | --tier 1|2|all] [--targets ...] [--shots ...] [--force] [--until HH:MM]`
+runs overnight (one AVD boot per target, resumable: a recorded shot is never captured again, a recorded shot with a
+failed check only with `--force`; stops between languages at `--until` (Helsinki) or when `.local/store-shots/STOP`
+exists). `sweep-ios.sh` does the same on the Mac in sessions of 4 languages and always ends with `mac-remote.sh
+cleanup`. `run.sh status --all` prints language x target and the size budget; `run.sh sweep-plan` shows what is pending.
+
+**Checks on shots.** The drivers save `<shot>.xml` (uiautomator dump), `<shot>.web.txt` (every WebView's text) and, on iOS,
+`<shot>.tree.txt` next to the raws; `run.sh check-shots --lang <l>` reads them: an English UI string, English demo text, clipped
+text, a search word missing from the results (errors/warnings in `.local/store-shots/<lang>/checks.json`) and caption glyphs
+missing from the Noto font (tofu).
+
+**Budget.** The whole submodule stays under 800 MiB (`status --all` exits 1 and names the largest folders above it). Raw
+captures are never committed; to shrink, lower `JPEG_QUALITY` for the tablet targets and re-frame (no re-capture).
+
+**Adding a language.** Add the locale to `storeshots/locales.py`, translate captions and `content.yaml`
+(`check-text`), pick a Bible in `demo-content/modules.yaml` (`modules-fill` writes entries from `modules-table.md`),
+then `prepare-lang.sh <l>`, `sweep-android.sh --langs <l>`, review `review/<l>/` (`run.sh promote --lang <l> --review`,
+`contact`), `promote --lang <l>`, `fastlane-images.sh --check`. After a UI change, rerun one language or one shot with
+`--langs`/`--shots` (and `--force` to replace recorded ones).
+
 ## Not automated
 
 - `web-mac`: the build Mac cannot launch the unsigned "Designed for iPad" build as a Mac app (LaunchServices -10668),
