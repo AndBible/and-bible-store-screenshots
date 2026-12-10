@@ -814,6 +814,8 @@ ru:
   - initials: Robinson
     repo: CrossWire
 sk:
+  english_books:
+  - Jer
   slots:
     NASB: slk2023eb
     BSB: slk2023eb
