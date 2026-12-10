@@ -148,10 +148,10 @@ labels:
 - color: '#7CB342'
   favourite: true
   id: sower
-  name: Lignelsen om sæmannen
+  name: Lignelsen om såmannen
 studypads:
 - entries:
-  - text: <h3>Lignelsen om sæmannen</h3> <p>Et studium av Matteus 13, Markus 4 og Lukas 8. <b>Spørsmål:</b> hva slags jordsmonn er jeg i dag?</p>
+  - text: <h3>Lignelsen om såmannen</h3> <p>Et studium av Matteus 13, Markus 4 og Lukas 8. <b>Spørsmål:</b> hva slags jordsmonn er jeg i dag?</p>
   - bookmark: matt-13-3
   - text: <p>Den samme sæden faller på alt slags jordsmonn. Forskjellen er <i>ikke sæden</i>, men jorden som tar imot den.</p>
   - bookmark: matt-13-18
@@ -196,7 +196,7 @@ workspaces:
     document: StrongsRealGreek
     key: 03957
     weight: 0.8
-- name: Lignelsen om sæmannen
+- name: Lignelsen om såmannen
   windows:
   - category: BIBLE
     document: NASB

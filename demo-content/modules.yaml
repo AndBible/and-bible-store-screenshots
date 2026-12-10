@@ -304,6 +304,7 @@ es:
 et:
   english_books:
   - Jer
+  - Ps
   slots:
     NASB: Est
     BSB: Est
@@ -467,6 +468,7 @@ hu:
 in:
   english_books:
   - Jer
+  - Ps
   slots:
     NASB: ind2015eb
     BSB: ind2015eb
@@ -816,6 +818,7 @@ ru:
 sk:
   english_books:
   - Jer
+  - Ps
   slots:
     NASB: slk2023eb
     BSB: slk2023eb
