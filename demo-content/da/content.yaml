@@ -1,7 +1,7 @@
 # da demo content for the AndBible 6.0 store screenshots (translation of the English file).
 # Every workspace is one screenshot scene (see ../../shots.yaml, field `workspace`).
 # Modules: see ../modules.yaml (en). All are freely installable from the app's own repositories.
-search_query: "kjærlighed"
+search_query: "Naade"
 labels:
   - id: character
     name: "Guds karakter"
