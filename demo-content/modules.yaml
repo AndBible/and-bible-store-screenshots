@@ -302,6 +302,8 @@ es:
   - initials: Robinson
     repo: CrossWire
 et:
+  english_books:
+  - Jer
   slots:
     NASB: Est
     BSB: Est
@@ -463,6 +465,8 @@ hu:
   - initials: Robinson
     repo: CrossWire
 in:
+  english_books:
+  - Jer
   slots:
     NASB: ind2015eb
     BSB: ind2015eb
@@ -880,10 +884,10 @@ sv:
     repo: CrossWire
 sw:
   slots:
-    NASB: swh1850eb
-    BSB: swh1850eb
+    NASB: swhonen2018eb
+    BSB: swhonen2018eb
   modules:
-  - initials: swh1850eb
+  - initials: swhonen2018eb
     repo: eBible
   - initials: KJV
     repo: CrossWire
@@ -972,10 +976,10 @@ th:
     repo: CrossWire
 tr:
   slots:
-    NASB: TurHADI
-    BSB: TurHADI
+    NASB: TurNTB
+    BSB: TurNTB
   modules:
-  - initials: TurHADI
+  - initials: TurNTB
     repo: CrossWire
   - initials: KJV
     repo: CrossWire

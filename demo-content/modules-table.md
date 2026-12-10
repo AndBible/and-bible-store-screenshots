@@ -32,7 +32,7 @@ Catalog source: `catalog.json` built 2026-11-07 from the mods.d.tar.gz of the re
 | `ru` | ru-RU | — | 1 | RusSynodalLIO (CrossWire): Russian Synodal Bible, Licht im Osten Edition | RusMakarij (CrossWire): The Pentateuch of Moses in Russian; RusSynodal (CrossWire): Синодального Перевода Библии | — |
 | `sv` | sv-SE | sv | 1 | Swe1917 (CrossWire): Swedish Bible (1917) | SweKarlXII1873 (CrossWire): Svenska Karl XII:s Bibel (1873); SweKarlXII (CrossWire): Svenska Karl XII:s Bibel (1703) | — |
 | `th` | th | — | 1 | thaKJV2003eb (eBible): พระคัมภีร์ภาษาไทยฉบับ KJV | thantv2020eb (eBible): ใหม่ฉบับภาษาไทย | — |
-| `tr` | tr-TR | — | 1 | TurHADI (CrossWire): Turkish Easy-to-Read Translation (HADI) | TurNTB (CrossWire): Kutsal Kitap (New Turkish Bible); turytc2024eb (eBible): Yorumsuz Türkçe Çeviri (YTC) | — |
+| `tr` | tr-TR | — | 1 | TurNTB (CrossWire): Kutsal Kitap (New Turkish Bible) | TurHADI (CrossWire): Turkish Easy-to-Read Translation (HADI; NT only: no Jeremiah); turytc2024eb (eBible): Yorumsuz Türkçe Çeviri (YTC) | — |
 | `uk` | uk | — | 1 | UkrOgienko (CrossWire): Українська Біблія. Переклад Івана Огієнка. | UkrKulish (CrossWire): Новий Завіт. Переклад П. Куліша (1871); ukrfb2024eb (eBible): Біблія свободи | — |
 | `vi` | vi | — | 1 | Viet (CrossWire): Kinh Thánh Tiếng Việt (1934) | VietNVB (CrossWire): New Vietnamese Bible (2002); VieLCCMN (CrossWire): Lời Chúa Cho Mọi Người | — |
 | `zh-rCN` | zh-CN | zh-Hans | 1 | ChiUns (CrossWire): 和合本 (简体字) | ChiNCVs (CrossWire): 新译本; cmnCUs889eb (eBible): 新标点和合本 | — |
@@ -51,7 +51,7 @@ Catalog source: `catalog.json` built 2026-11-07 from the mods.d.tar.gz of the re
 | `ne` | ne-NP | — | 2 | npioncb2024eb (eBible): Biblica® नेपाली समकालीन सर्वसुलभ संस्करण | npiulb2019eb (eBible): पवित्र बाइबल; npi2010eb (eBible): The Holy Bible, Easy Reading Version, in Nepali | — |
 | `sk` | sk | — | 2 | slk2023eb (eBible): Biblica® Nádej pre každého, verejne dostupné | — | — |
 | `sl` | sl | — | 2 | SloChraska (CrossWire): Sveto pismo Starega in Novega zakona (1925) – SloChraska | SloOjacano (CrossWire): Slovenian Amplified Bile (Ps, Song, Gal, 2Tim) | — |
-| `sw` | sw | — | 2 | swh1850eb (eBible): Biblia Takatifu | swhonen2018eb (eBible): Biblica® Toleo Wazi Neno: Bibilia Takatifu™; swhonmm2024eb (eBible): Biblica® Toleo Wazi Neno: Maandiko Matakatifu | — |
+| `sw` | sw | — | 2 | swhonen2018eb (eBible): Biblica® Toleo Wazi Neno: Bibilia Takatifu™ | swh1850eb (eBible): Biblia Takatifu (NT only: no Jeremiah); swhonmm2024eb (eBible): Biblica® Toleo Wazi Neno: Maandiko Matakatifu | — |
 | `ta` | ta-IN | — | 2 | tamirv2019eb (eBible): இண்டியன் ரிவைஸ்டு வெர்ஸன் (IRV) - தமிழ் | tamtcv2022eb (eBible): Biblica® திறந்தநிலை தமிழ் சமகால பதிப்பு; tam2008eb (eBible): புனித பைபிள் படிக்க எளிதாக | — |
 | `te` | te-IN | — | 2 | TelGM (AndBible): Grace Ministries Contemporary language Telugu Bible Scriptures | TeluguOV (AndBible): Holy Bible: Telugu (OV); telirv2019eb (eBible): ఇండియన్ రివైజ్డ్ వెర్షన్ (IRV) - తెలుగు -2019 | — |
 | `ur` | ur | — | 2 | UrduGeo (CrossWire): Urdu Geo Version (UGV) | urdgvr2019eb (eBible): Kitab-i Muqaddas; urdgvu2019eb (eBible): کتابِ مقدّس | — |
