@@ -607,6 +607,9 @@ lt:
   - initials: Robinson
     repo: CrossWire
 ms:
+  english_books:
+  - Jer
+  - Ps
   slots:
     NASB: zlmKSZI2013eb
     BSB: zlmKSZI2013eb

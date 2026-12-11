@@ -183,4 +183,4 @@ workspaces:
   - name: "Igapäevane lugemine"
     windows:
       - {document: NASB, category: BIBLE, key: "Ps.89.14"}
-search_query: "armastus"
+search_query: "Jumal"
