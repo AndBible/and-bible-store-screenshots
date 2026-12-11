@@ -1,7 +1,7 @@
 # ms demo content (translated from English) for the AndBible 6.0 store screenshots.
 # Every workspace is one screenshot scene (see ../../shots.yaml, field `workspace`).
 # Modules: see ../modules.yaml (en). All are freely installable from the app's own repositories.
-search_query: "kasih"
+search_query: "love"
 labels:
   - id: character
     name: "Sifat Tuhan"
