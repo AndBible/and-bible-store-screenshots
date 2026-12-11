@@ -632,8 +632,6 @@ ms:
     repo: AndBible
   - initials: Robinson
     repo: CrossWire
-  english_books:
-  - Jer
 nb:
   slots:
     NASB: Norsk
