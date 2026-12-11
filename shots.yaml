@@ -14,6 +14,7 @@ shots:
     action: verse_menu
     action_arg: jer-9-24-love
     targets: [play-phone, web-phone, play-seven, play-ten, ios-iphone-69, ios-iphone-65, ios-ipad-13]
+    skip_langs: [tr]            # TurNTB's poetry layout: the verse-number tap opens a cross-reference popup (maintainer accepted 7/8, 2026-12-11)
   - id: formatted-note          # a note with list and emphasis, open on a verse
     workspace: "Character of God"
     action: note
