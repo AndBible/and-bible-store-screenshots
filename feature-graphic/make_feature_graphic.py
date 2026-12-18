@@ -73,8 +73,11 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", type=Path, default=OUT)
     ap.add_argument("--variant", choices=sorted(VARIANTS), default="three")
+    ap.add_argument("--size", default="1024x500",
+                    help="output WxH; 1200x630 is the andbible.org blog feature image (saved as WebP by extension)")
     args = ap.parse_args()
     out = args.out
+    size = tuple(int(v) for v in args.size.split("x"))
     background, roles, lines, title_size = VARIANTS[args.variant]
     shots = {"desktop": lambda: Image.open(DESKTOP_SHOT),
              "phone": lambda: Image.open(PHONE_SHOT).crop(PHONE_SCREEN_IN_SHOT),
@@ -103,9 +106,10 @@ def main() -> int:
     for i, line in enumerate(lines):
         draw.text((x0, round(312 * s + i * 44 * s)), line, font=line_font, fill=INK)
 
-    result = ImageOps.fit(photo, SIZE, Image.LANCZOS)
+    # a narrower ratio than the photo's crops both sides equally: the phone at the right edge stays whole
+    result = ImageOps.fit(photo, size, Image.LANCZOS)
     out.parent.mkdir(parents=True, exist_ok=True)
-    result.save(out, optimize=True)
+    result.save(out, quality=88, method=6) if out.suffix == ".webp" else result.save(out, optimize=True)
     print(f"{out} {result.size}")
     return 0
 
